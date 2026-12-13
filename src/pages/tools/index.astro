@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../config/site';
+const tools = [
+  ['/venture-map/', 'Venture Lab Map', 'Interactive map of Nepal with seven case dossiers.'],
+  ['/quizzes/', 'Chapter Quizzes', 'Random MCQ sets with study and exam modes.'],
+  ['/tools/feasibility-calculator/', 'Feasibility & Unit Economics Simulator', 'Revenue, RevPAR, GOP, break-even and payback with a 3-year cash flow.'],
+  ['/tools/business-canvas/', 'Business Model Canvas Builder', 'Nine-block hospitality canvas that autosaves and prints.'],
+  ['/tools/pitch-simulator/', 'Pitch the Investor: Decision Simulator', 'Branching scenarios with cash and reputation consequences.'],
+  ['/tools/flashcards/', 'PU Exam Flashcards', 'Glossary, theories, formulas and registration steps.'],
+];
+---
+<BaseLayout title="Interactive Tools" description="Interactive entrepreneurship tools for BHM students: Nepal venture map, quizzes, feasibility calculator, business model canvas, pitch simulator and flashcards.">
+  <h1 class="mt-8 font-serif text-4xl font-semibold text-dusk">Interactive tools</h1>
+  <div class="mt-6 grid gap-4 sm:grid-cols-2">
+    {tools.map(([h, t, d]) => <a href={url(h)} class="card group p-5 hover:border-ember"><span class="font-serif text-xl font-semibold group-hover:text-ember-dark">{t}</span><span class="mt-1 block text-sm text-muted">{d}</span></a>)}
+  </div>
+</BaseLayout>

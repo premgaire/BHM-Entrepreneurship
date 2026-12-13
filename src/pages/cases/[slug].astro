@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { cases, CASE_DISCLAIMER, formatNPR, type NepalCase } from '../../data/cases';
+import { findSubunit } from '../../lib/book';
+import { url } from '../../config/site';
+export function getStaticPaths() {
+  return cases.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: NepalCase };
+const swot = [['Strengths', c.swot.s, 'bg-dusk-soft'], ['Weaknesses', c.swot.w, 'bg-sand'], ['Opportunities', c.swot.o, 'bg-[#EAF4F7]'], ['Threats', c.swot.t, 'bg-ember-soft']] as const;
+---
+<BaseLayout title={c.title} description={`${c.tagline} An illustrative MGT 312 hospitality entrepreneurship case set in ${c.sites.map((s) => s.name.split(',')[0]).join(' and ')}.`} type="article">
+  <div class="mt-6"><Breadcrumbs items={[{ label: 'Nepal Cases', href: url('/cases/') }, { label: c.venture }]} /></div>
+  <article class="mx-auto mt-6 max-w-3xl">
+    <p class="eyebrow">{c.zone} zone · illustrative case</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold leading-tight text-dusk">{c.title}</h1>
+    <p class="mt-2 text-lg text-muted">{c.tagline}</p>
+    <p class="mt-4 rounded-lg bg-sand px-4 py-3 text-sm">{CASE_DISCLAIMER}</p>
+    <div class="book-prose mt-8">{c.story.map((p) => <p>{p}</p>)}</div>
+    <section class="mt-10 card p-5" aria-labelledby="dossier">
+      <h2 id="dossier" class="font-sans text-lg font-semibold text-dusk">Case dossier</h2>
+      <dl class="mt-3 grid gap-4 text-sm sm:grid-cols-2">
+        <div><dt class="font-semibold">Sites and elevation</dt><dd>{c.sites.map((s) => <span class="block">{s.name} · {s.elevation}</span>)}</dd></div>
+        <div><dt class="font-semibold">Climate and season</dt><dd>{c.climate}</dd></div>
+        <div><dt class="font-semibold">Target guests</dt><dd>{c.guests}</dd></div>
+        <div><dt class="font-semibold">Estimated start-up capital</dt><dd><span class="font-semibold text-ember-dark">{formatNPR(c.capitalNPR)}</span>. {c.capitalNote}</dd></div>
+      </dl>
+      <h3 class="mt-5 font-semibold">Permits and authorities</h3>
+      <ul class="mt-1 list-disc space-y-1 pl-5 text-sm">{c.permits.map((p) => <li>{p}</li>)}</ul>
+      <h3 class="mt-5 font-semibold">SWOT summary</h3>
+      <div class="mt-2 grid gap-2 text-sm sm:grid-cols-2">
+        {swot.map(([h, items, bg]) => <div class={`rounded-lg p-3 ${bg}`}><p class="font-bold">{h}</p><ul class="mt-1 list-disc space-y-0.5 pl-5">{items.map((i) => <li>{i}</li>)}</ul></div>)}
+      </div>
+    </section>
+    <section class="mt-8" aria-labelledby="links">
+      <h2 id="links" class="font-sans text-lg font-semibold text-dusk">Where this case is analysed</h2>
+      <ul class="mt-3 space-y-2">
+        {c.links.map((l) => { const s = findSubunit(l.code); return s && (
+          <li class="card p-3"><a class="font-semibold text-ember-dark underline" href={url(s.url)}>{l.code} {s.title}</a><span class="block text-sm text-muted">{l.angle}</span></li>
+        ); })}
+      </ul>
+    </section>
+    <section class="mt-8 rounded-xl border-l-4 border-ember bg-paper p-5" aria-labelledby="qs">
+      <h2 id="qs" class="font-sans text-lg font-semibold text-dusk">Discussion questions</h2>
+      <ol class="mt-2 list-decimal space-y-2 pl-5 font-serif">{c.questions.map((q) => <li>{q}</li>)}</ol>
+    </section>
+    {c.preset && <a href={url('/tools/feasibility-calculator/')} class="btn btn-primary mt-8">Test this venture in the feasibility calculator</a>}
+  </article>
+</BaseLayout>

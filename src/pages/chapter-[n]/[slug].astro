@@ -1,0 +1,66 @@
+---
+import { getCollection, render } from 'astro:content';
+import BookLayout from '../../layouts/BookLayout.astro';
+import ExamQuestions from '../../components/ExamQuestions.astro';
+import CaseLinks from '../../components/CaseLinks.astro';
+import { getChapter } from '../../lib/book';
+import { casesForSubunit } from '../../data/cases';
+import { questionsForSubunit } from '../../lib/past-questions';
+import { SITE_CONFIG, url } from '../../config/site';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('book', (e) => e.data.order > 0 && e.data.order < 999);
+  const additions = await getCollection('additions');
+  return entries.map((entry) => ({
+    params: { n: String(entry.data.chapter), slug: entry.data.page },
+    props: { entry, additions: additions.filter((a) => a.data.code === entry.data.code).sort((a, b) => a.data.order - b.data.order) },
+  }));
+}
+
+const { entry, additions } = Astro.props;
+const { Content, headings } = await render(entry);
+const extra = await Promise.all(additions.map(async (a) => ({ a, ...(await render(a)) })));
+const chapter = getChapter(entry.data.chapter);
+const allHeadings = [...headings, ...extra.flatMap((x) => x.headings)];
+const cases = casesForSubunit(entry.data.code);
+const questions = questionsForSubunit(entry.data.code);
+const title = `${entry.data.code} ${entry.data.title}`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LearningResource',
+  name: title,
+  description: entry.data.description,
+  learningResourceType: 'Textbook section',
+  educationalLevel: 'Undergraduate',
+  inLanguage: 'en',
+  author: { '@type': 'Person', name: SITE_CONFIG.author },
+  isPartOf: { '@type': 'Book', name: SITE_CONFIG.title },
+  about: `${SITE_CONFIG.course.code} ${chapter.title}`,
+};
+---
+<BookLayout
+  title={title}
+  description={entry.data.description}
+  chapter={chapter.number}
+  progressKey={entry.data.code}
+  headings={allHeadings}
+  jsonLd={jsonLd}
+  crumbs={[{ label: `Chapter ${chapter.number}`, href: url(`/chapter-${chapter.number}/`) }, { label: `${entry.data.code} ${entry.data.title}` }]}
+>
+  <header slot="header" class="mb-8 mt-5">
+    <p class="eyebrow">Chapter {chapter.number} · {chapter.title}</p>
+    <h1 class="mt-2 font-serif text-3xl font-semibold leading-tight text-dusk sm:text-[2.35rem]">
+      <span class="text-ember-dark">{entry.data.code}</span> {entry.data.title}
+    </h1>
+  </header>
+  <div class="book-prose">
+    <Content />
+    {extra.map(({ a, Content: Extra }) => (
+      <section class="addition" data-reason={a.data.reason}>
+        <Extra />
+      </section>
+    ))}
+  </div>
+  <CaseLinks items={cases} />
+  <ExamQuestions questions={questions} />
+</BookLayout>

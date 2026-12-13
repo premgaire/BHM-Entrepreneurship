@@ -1,0 +1,53 @@
+---
+import type { ReadingStop } from '../lib/book';
+import { url } from '../config/site';
+interface Props { prev?: ReadingStop; next?: ReadingStop; progressKey: string }
+const { prev, next, progressKey } = Astro.props;
+---
+<div class="no-print mt-12 border-t border-line pt-6" data-progress-key={progressKey}>
+  <div class="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-dusk-soft px-4 py-3">
+    <p class="text-sm text-dusk" data-read-status>Finished this section?</p>
+    <button type="button" class="btn btn-primary" data-mark-read>Mark as read</button>
+  </div>
+  <nav aria-label="Previous and next sections" class="grid gap-3 sm:grid-cols-2">
+    {prev ? (
+      <a href={prev.href} rel="prev" class="card group p-4 hover:border-dusk">
+        <span class="text-xs font-semibold uppercase tracking-wider text-muted">← Previous · {prev.label}</span>
+        <span class="mt-1 block font-serif text-lg leading-snug text-ink group-hover:text-dusk">{prev.title}</span>
+      </a>
+    ) : <span />}
+    {next ? (
+      <a href={next.href} rel="next" class="card group p-4 text-right hover:border-dusk">
+        <span class="text-xs font-semibold uppercase tracking-wider text-muted">Next · {next.label} →</span>
+        <span class="mt-1 block font-serif text-lg leading-snug text-ink group-hover:text-dusk">{next.title}</span>
+      </a>
+    ) : (
+      <a href={url('/quizzes/')} class="card p-4 text-right hover:border-dusk">
+        <span class="text-xs font-semibold uppercase tracking-wider text-muted">You reached the end</span>
+        <span class="mt-1 block font-serif text-lg text-ink">Test yourself with the chapter quizzes →</span>
+      </a>
+    )}
+  </nav>
+</div>
+<script>
+  import { readProgress, setRead } from '../lib/progress';
+  const box = document.querySelector<HTMLElement>('[data-progress-key]');
+  if (box) {
+    const key = box.dataset.progressKey!;
+    const btn = box.querySelector<HTMLButtonElement>('[data-mark-read]')!;
+    const status = box.querySelector<HTMLElement>('[data-read-status]')!;
+    const render = () => {
+      const read = !!readProgress()[key];
+      btn.textContent = read ? 'Mark as unread' : 'Mark as read';
+      btn.setAttribute('aria-pressed', String(read));
+      status.textContent = read ? '✓ You have read this section.' : 'Finished this section?';
+    };
+    btn.addEventListener('click', () => { setRead(key, !readProgress()[key]); render(); });
+    // Reaching the end of the page counts as reading it.
+    const io = new IntersectionObserver((es) => {
+      if (es.some((e) => e.isIntersecting) && !readProgress()[key]) { setRead(key); render(); io.disconnect(); }
+    });
+    io.observe(box);
+    render();
+  }
+</script>

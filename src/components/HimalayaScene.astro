@@ -1,0 +1,92 @@
+---
+/**
+ * Stylised Himalayan sunrise: three ridges (far snow peaks with alpenglow, a violet middle
+ * range and a near-black foothill) under a dusk-to-dawn sky.
+ *   variant="hero"     full colour with sky and sun (home and chapter banners)
+ *   variant="backdrop" mountains and sun glow only; the page CSS fades it behind content
+ *   variant="ridge"    foothill silhouettes only, for the top edge of the footer
+ */
+interface Props {
+  variant?: 'hero' | 'backdrop' | 'ridge'; class?: string; id?: string;
+  /** hero only: extra sky above the peaks (viewBox units) so wide banners keep the glow visible */
+  skyHeight?: number;
+  /** stretch to the box instead of cropping (for very wide, short banners) */
+  stretch?: boolean;
+}
+const { variant = 'hero', class: cls, id = variant, skyHeight = 360, stretch = false } = Astro.props;
+const top = variant === 'hero' ? -skyHeight : 0;
+const box = `0 ${top} 1600 ${600 - top}`;
+// sky stops are placed relative to the horizon (y≈300) whatever the extra sky height
+const at = (y: number) => ((y - top) / (600 - top)).toFixed(3);
+
+type Pt = [number, number];
+// Far range, west to east: Dhaulagiri, the Annapurnas, Machhapuchhre's fishtail, Manaslu.
+const far: Pt[] = [[0, 360], [70, 318], [130, 336], [215, 232], [262, 262], [300, 248], [380, 188], [430, 228],
+  [470, 214], [540, 150], [585, 186], [622, 112], [640, 138], [662, 96], [700, 164], [760, 140], [835, 214],
+  [905, 186], [985, 246], [1060, 196], [1130, 228], [1210, 148], [1262, 190], [1330, 170], [1410, 236],
+  [1490, 206], [1600, 268]];
+const mid: Pt[] = [[0, 430], [110, 372], [210, 410], [330, 338], [440, 392], [545, 326], [665, 398], [790, 346],
+  [905, 404], [1030, 336], [1160, 392], [1285, 328], [1415, 380], [1515, 350], [1600, 372]];
+
+const path = (pts: Pt[]) => `M${pts.map((p) => p.join(' ')).join(' L')} L1600 600 L0 600 Z`;
+
+// Snow caps: below every peak higher than y=260, follow the ridge down `depth` px and close
+// with a jagged lower edge.
+function caps(pts: Pt[], depth = 34): string[] {
+  const out: string[] = [];
+  const at = (a: Pt, b: Pt, y: number): Pt => [a[0] + ((y - a[1]) / (b[1] - a[1])) * (b[0] - a[0]), y];
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [x, y] = pts[i];
+    if (y > 260 || y > pts[i - 1][1] || y > pts[i + 1][1]) continue;
+    const yb = y + depth * (y < 160 ? 1.35 : 1);
+    const l = pts[i - 1][1] > yb ? at(pts[i], pts[i - 1], yb) : pts[i - 1];
+    const r = pts[i + 1][1] > yb ? at(pts[i], pts[i + 1], yb) : pts[i + 1];
+    const w = r[0] - l[0];
+    const jag: Pt[] = [[r[0] - w * 0.2, yb - 9], [x + w * 0.08, yb + 6], [x - w * 0.12, yb - 7], [l[0] + w * 0.22, yb + 4]];
+    out.push(`M${[l, [x, y] as Pt, r, ...jag].map((p) => p.map((n) => n.toFixed(1)).join(' ')).join(' L')} Z`);
+  }
+  return out;
+}
+const near = 'M0 600 L0 488 C120 452 210 470 330 486 C450 502 520 456 650 462 C780 468 850 500 980 492 C1110 484 1190 450 1320 456 C1430 461 1520 482 1600 470 L1600 600 Z';
+const g = (name: string) => `${id}-${name}`;
+---
+{variant === 'ridge' ? (
+  <svg class={cls} viewBox="0 380 1600 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d={path(mid)} fill="#3B2A5E" opacity="0.7" />
+    <path d={near} fill="#231A38" />
+  </svg>
+) : (
+  <svg class={cls} viewBox={box} preserveAspectRatio={stretch ? 'none' : 'xMidYMax slice'} aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id={g('sky')} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1D1830" />
+        <stop offset={at(-60)} stop-color="#2E2250" />
+        <stop offset={at(110)} stop-color="#5A3270" />
+        <stop offset={at(210)} stop-color="#B04E5E" />
+        <stop offset={at(280)} stop-color="#E9773A" />
+        <stop offset={at(360)} stop-color="#F6B46A" />
+      </linearGradient>
+      <radialGradient id={g('sun')} cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#FFE3A8" />
+        <stop offset="0.55" stop-color="#F7B24F" />
+        <stop offset="1" stop-color="#F7B24F" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id={g('far')} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#7A5A9E" />
+        <stop offset="0.6" stop-color="#553D80" />
+      </linearGradient>
+      <linearGradient id={g('snow')} x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFF1E8" />
+        <stop offset="0.55" stop-color="#F9CDB6" />
+        <stop offset="1" stop-color="#E9967E" />
+      </linearGradient>
+    </defs>
+    {variant === 'hero' && <rect y={top} width="1600" height={600 - top} fill={`url(#${g('sky')})`} />}
+    <circle cx="1185" cy="300" r={variant === 'hero' ? 150 : 190} fill={`url(#${g('sun')})`} opacity={variant === 'hero' ? 0.85 : 1} />
+    {variant === 'hero' && <circle cx="1185" cy="300" r="46" fill="#FFD891" />}
+    <path d={path(far)} fill={`url(#${g('far')})`} />
+    {caps(far).map((d) => <path d={d} fill={`url(#${g('snow')})`} />)}
+    <path d={path(mid)} fill="#3B2A5E" />
+    <path d={near} fill="#1F1733" />
+  </svg>
+)}

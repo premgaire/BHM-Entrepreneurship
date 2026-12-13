@@ -1,0 +1,75 @@
+---
+import { chapters } from '../lib/book';
+import { url } from '../config/site';
+interface Props { current?: string; currentChapter?: number }
+const { current, currentChapter } = Astro.props;
+---
+<nav aria-label="Textbook outline" class="text-sm" data-outline>
+  <div class="mb-3 flex items-center justify-between">
+    <p class="eyebrow">Book outline</p>
+    <p class="text-xs text-muted"><span data-total-pct>0</span>% read</p>
+  </div>
+  <div class="mb-4 h-1.5 overflow-hidden rounded-full bg-sand" aria-hidden="true"><div class="h-full w-0 bg-dusk transition-all" data-total-bar></div></div>
+  <ol class="space-y-1">
+    {chapters.map((c) => (
+      <li>
+        <details open={c.number === currentChapter} class="group" data-chapter={c.number}>
+          <summary class="flex cursor-pointer list-none items-start gap-2 rounded-md px-2 py-2 hover:bg-sand">
+            <svg class="mt-1 h-3 w-3 shrink-0 transition-transform group-open:rotate-90" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <span class="flex-1">
+              <span class="block text-[0.7rem] font-bold uppercase tracking-wider text-ember-dark">Chapter {c.number}</span>
+              <span class="block font-medium leading-snug">{c.title}</span>
+            </span>
+            <span class="mt-0.5 text-[0.7rem] tabular-nums text-muted" data-chapter-pct={c.number}>0%</span>
+          </summary>
+          <ol class="mb-2 ml-3 border-l border-line pl-2">
+            <li>
+              <a href={url(`/chapter-${c.number}/`)} data-key={`chapter-${c.number}`}
+                 class:list={['flex gap-2 rounded px-2 py-1.5 hover:bg-sand', current === `chapter-${c.number}` && 'bg-dusk-soft font-semibold text-dusk']}
+                 aria-current={current === `chapter-${c.number}` ? 'page' : undefined}>
+                <span class="w-9 shrink-0 text-muted">Intro</span><span class="flex-1">Overview & opening case</span><span class="read-mark" aria-hidden="true"></span>
+              </a>
+            </li>
+            {c.subunits.map((s) => (
+              <li>
+                <a href={url(s.url)} data-key={s.code}
+                   class:list={['flex gap-2 rounded px-2 py-1.5 hover:bg-sand', current === s.code && 'bg-dusk-soft font-semibold text-dusk']}
+                   aria-current={current === s.code ? 'page' : undefined}>
+                  <span class="w-9 shrink-0 tabular-nums text-muted">{s.code}</span><span class="flex-1 leading-snug">{s.title}</span><span class="read-mark" aria-hidden="true"></span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </li>
+    ))}
+  </ol>
+</nav>
+<style>
+  [data-read='true'] .read-mark::after { content: '✓'; color: var(--color-dusk); font-weight: 700; }
+</style>
+<script>
+  import { readProgress } from '../lib/progress';
+  function paint() {
+    const done = readProgress();
+    let total = 0, read = 0;
+    document.querySelectorAll<HTMLElement>('[data-outline] details[data-chapter]').forEach((d) => {
+      const links = d.querySelectorAll<HTMLAnchorElement>('a[data-key]');
+      let r = 0;
+      links.forEach((a) => {
+        const isRead = !!done[a.dataset.key!];
+        a.dataset.read = String(isRead);
+        if (isRead) r++;
+      });
+      total += links.length; read += r;
+      const pct = Math.round((r / links.length) * 100);
+      document.querySelectorAll(`[data-chapter-pct="${d.dataset.chapter}"]`).forEach((el) => (el.textContent = `${pct}%`));
+    });
+    const pct = total ? Math.round((read / total) * 100) : 0;
+    document.querySelectorAll('[data-total-pct]').forEach((el) => (el.textContent = String(pct)));
+    document.querySelectorAll<HTMLElement>('[data-total-bar]').forEach((el) => (el.style.width = `${pct}%`));
+  }
+  paint();
+  window.addEventListener('progress-changed', paint);
+  window.addEventListener('storage', paint);
+</script>

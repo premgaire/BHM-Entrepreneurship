@@ -1,0 +1,1577 @@
+[
+ {
+  "id": "g5-a",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them”?",
+  "options": [
+   "Bootstrapping",
+   "Hybrid organisation",
+   "Green entrepreneurship",
+   "Trade association"
+  ],
+  "answer": 0,
+  "explanation": "Bootstrapping: Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g5-b",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "What does “Bootstrapping” mean?",
+  "options": [
+   "Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them",
+   "An organisation that combines social and commercial objectives and methods",
+   "Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits",
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing"
+  ],
+  "answer": 0,
+  "explanation": "Bootstrapping: Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g21-a",
+  "chapter": 1,
+  "subunit": "1.5",
+  "type": "glossary",
+  "q": "Which term is best described as: “An accommodation arrangement in which several households of a community host tourists in their homes under a common management system”?",
+  "options": [
+   "Community homestay",
+   "Tourism cluster",
+   "Staying within the fence",
+   "Effectuation"
+  ],
+  "answer": 0,
+  "explanation": "Community homestay: An accommodation arrangement in which several households of a community host tourists in their homes under a common management system. See 1.5 Social Entrepreneurship."
+ },
+ {
+  "id": "g21-b",
+  "chapter": 1,
+  "subunit": "1.5",
+  "type": "glossary",
+  "q": "What does “Community homestay” mean?",
+  "options": [
+   "An accommodation arrangement in which several households of a community host tourists in their homes under a common management system",
+   "A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara",
+   "The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values",
+   "A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders"
+  ],
+  "answer": 0,
+  "explanation": "Community homestay: An accommodation arrangement in which several households of a community host tourists in their homes under a common management system. See 1.5 Social Entrepreneurship."
+ },
+ {
+  "id": "g22-a",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "glossary",
+  "q": "Which term is best described as: “A form of rural tourism in which several households of a community host visitors in their homes under a common management system and share part of the income through a community fund”?",
+  "options": [
+   "Community-based homestay (CBH)",
+   "Tourism cluster",
+   "Social enterprise",
+   "Opportunity"
+  ],
+  "answer": 0,
+  "explanation": "Community-based homestay (CBH): A form of rural tourism in which several households of a community host visitors in their homes under a common management system and share part of the income through a community fund. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "g22-b",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "glossary",
+  "q": "What does “Community-based homestay (CBH)” mean?",
+  "options": [
+   "A form of rural tourism in which several households of a community host visitors in their homes under a common management system and share part of the income through a community fund",
+   "A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara",
+   "An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives",
+   "An idea with commercial potential, backed by market demand, feasibility and appropriate timing"
+  ],
+  "answer": 0,
+  "explanation": "Community-based homestay (CBH): A form of rural tourism in which several households of a community host visitors in their homes under a common management system and share part of the income through a community fund. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "g30-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “Schumpeter's term for the process by which innovations by entrepreneurs replace existing products, firms and industries”?",
+  "options": [
+   "Creative destruction",
+   "Entrepreneurial ecosystem",
+   "Staying within the fence",
+   "Entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Creative destruction: Schumpeter's term for the process by which innovations by entrepreneurs replace existing products, firms and industries. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g30-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Creative destruction” mean?",
+  "options": [
+   "Schumpeter's term for the process by which innovations by entrepreneurs replace existing products, firms and industries",
+   "The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010)",
+   "The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values",
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards"
+  ],
+  "answer": 0,
+  "explanation": "Creative destruction: Schumpeter's term for the process by which innovations by entrepreneurs replace existing products, firms and industries. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g40-a",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders”?",
+  "options": [
+   "Effectuation",
+   "Social entrepreneurship",
+   "Green entrepreneurship",
+   "Staying within the fence"
+  ],
+  "answer": 0,
+  "explanation": "Effectuation: A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g40-b",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "What does “Effectuation” mean?",
+  "options": [
+   "A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders",
+   "The application of entrepreneurial principles to create social value and solve social problems",
+   "Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits",
+   "The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values"
+  ],
+  "answer": 0,
+  "explanation": "Effectuation: A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g41-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “A person who identifies opportunities, mobilises resources and bears risk to create new value”?",
+  "options": [
+   "Entrepreneur",
+   "Triple bottom line",
+   "Trade association",
+   "Entrepreneurial process"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneur: A person who identifies opportunities, mobilises resources and bears risk to create new value. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g41-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Entrepreneur” mean?",
+  "options": [
+   "A person who identifies opportunities, mobilises resources and bears risk to create new value",
+   "A framework measuring business performance in terms of people, planet and profit",
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing",
+   "The sequence of activities from identifying an opportunity to managing the resulting enterprise"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneur: A person who identifies opportunities, mobilises resources and bears risk to create new value. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g43-a",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "Which term is best described as: “The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010)”?",
+  "options": [
+   "Entrepreneurial ecosystem",
+   "Social entrepreneurship",
+   "Opportunity",
+   "Lifestyle entrepreneur"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial ecosystem: The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010). See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g43-b",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "What does “Entrepreneurial ecosystem” mean?",
+  "options": [
+   "The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010)",
+   "The application of entrepreneurial principles to create social value and solve social problems",
+   "An idea with commercial potential, backed by market demand, feasibility and appropriate timing",
+   "An entrepreneur who starts a business mainly to support a preferred way of life"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial ecosystem: The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010). See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g46-a",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “The sequence of activities from identifying an opportunity to managing the resulting enterprise”?",
+  "options": [
+   "Entrepreneurial process",
+   "Tourism cluster",
+   "Entrepreneurship",
+   "Incubation"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial process: The sequence of activities from identifying an opportunity to managing the resulting enterprise. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g46-b",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "What does “Entrepreneurial process” mean?",
+  "options": [
+   "The sequence of activities from identifying an opportunity to managing the resulting enterprise",
+   "A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara",
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards",
+   "The stage of the creative process in which the subconscious mind works on a problem"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial process: The sequence of activities from identifying an opportunity to managing the resulting enterprise. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g48-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards”?",
+  "options": [
+   "Entrepreneurship",
+   "Effectuation",
+   "Hybrid organisation",
+   "Rural entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurship: The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g48-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Entrepreneurship” mean?",
+  "options": [
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards",
+   "A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders",
+   "An organisation that combines social and commercial objectives and methods",
+   "Entrepreneurial activity established in rural areas using rural resources"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurship: The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g62-a",
+  "chapter": 1,
+  "subunit": "1.10",
+  "type": "glossary",
+  "q": "Which term is best described as: “Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits”?",
+  "options": [
+   "Green entrepreneurship",
+   "Incubation",
+   "Social entrepreneurship",
+   "Rural entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Green entrepreneurship: Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits. See 1.10 Green Entrepreneurship."
+ },
+ {
+  "id": "g62-b",
+  "chapter": 1,
+  "subunit": "1.10",
+  "type": "glossary",
+  "q": "What does “Green entrepreneurship” mean?",
+  "options": [
+   "Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits",
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "The application of entrepreneurial principles to create social value and solve social problems",
+   "Entrepreneurial activity established in rural areas using rural resources"
+  ],
+  "answer": 0,
+  "explanation": "Green entrepreneurship: Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits. See 1.10 Green Entrepreneurship."
+ },
+ {
+  "id": "g64-a",
+  "chapter": 1,
+  "subunit": "1.10",
+  "type": "glossary",
+  "q": "Which term is best described as: “Making false or exaggerated claims about the environmental benefits of a business or product”?",
+  "options": [
+   "Greenwashing",
+   "Incubation",
+   "Bootstrapping",
+   "Community-based homestay (CBH)"
+  ],
+  "answer": 0,
+  "explanation": "Greenwashing: Making false or exaggerated claims about the environmental benefits of a business or product. See 1.10 Green Entrepreneurship."
+ },
+ {
+  "id": "g64-b",
+  "chapter": 1,
+  "subunit": "1.10",
+  "type": "glossary",
+  "q": "What does “Greenwashing” mean?",
+  "options": [
+   "Making false or exaggerated claims about the environmental benefits of a business or product",
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them",
+   "A form of rural tourism in which several households of a community host visitors in their homes under a common management system and share part of the income through a community fund"
+  ],
+  "answer": 0,
+  "explanation": "Greenwashing: Making false or exaggerated claims about the environmental benefits of a business or product. See 1.10 Green Entrepreneurship."
+ },
+ {
+  "id": "g66-a",
+  "chapter": 1,
+  "subunit": "1.5",
+  "type": "glossary",
+  "q": "Which term is best described as: “An organisation that combines social and commercial objectives and methods”?",
+  "options": [
+   "Hybrid organisation",
+   "Minority entrepreneurship",
+   "Lifestyle entrepreneur",
+   "Trade association"
+  ],
+  "answer": 0,
+  "explanation": "Hybrid organisation: An organisation that combines social and commercial objectives and methods. See 1.5 Social Entrepreneurship."
+ },
+ {
+  "id": "g66-b",
+  "chapter": 1,
+  "subunit": "1.5",
+  "type": "glossary",
+  "q": "What does “Hybrid organisation” mean?",
+  "options": [
+   "An organisation that combines social and commercial objectives and methods",
+   "Business ownership by members of numerically smaller or socially disadvantaged groups",
+   "An entrepreneur who starts a business mainly to support a preferred way of life",
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing"
+  ],
+  "answer": 0,
+  "explanation": "Hybrid organisation: An organisation that combines social and commercial objectives and methods. See 1.5 Social Entrepreneurship."
+ },
+ {
+  "id": "g67-a",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "Which term is best described as: “The stage of the creative process in which the subconscious mind works on a problem”?",
+  "options": [
+   "Incubation",
+   "Greenwashing",
+   "Entrepreneurial ecosystem",
+   "Social entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Incubation: The stage of the creative process in which the subconscious mind works on a problem. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g67-b",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "What does “Incubation” mean?",
+  "options": [
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "Making false or exaggerated claims about the environmental benefits of a business or product",
+   "The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010)",
+   "The application of entrepreneurial principles to create social value and solve social problems"
+  ],
+  "answer": 0,
+  "explanation": "Incubation: The stage of the creative process in which the subconscious mind works on a problem. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g70-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “The successful implementation of creative ideas in the form of new products, services, processes or business models”?",
+  "options": [
+   "Innovation",
+   "Triple bottom line",
+   "Entrepreneurial process",
+   "Social enterprise"
+  ],
+  "answer": 0,
+  "explanation": "Innovation: The successful implementation of creative ideas in the form of new products, services, processes or business models. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g70-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Innovation” mean?",
+  "options": [
+   "The successful implementation of creative ideas in the form of new products, services, processes or business models",
+   "A framework measuring business performance in terms of people, planet and profit",
+   "The sequence of activities from identifying an opportunity to managing the resulting enterprise",
+   "An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives"
+  ],
+  "answer": 0,
+  "explanation": "Innovation: The successful implementation of creative ideas in the form of new products, services, processes or business models. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g73-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “An employee who behaves entrepreneurially within an organisation”?",
+  "options": [
+   "Intrapreneur",
+   "Social enterprise",
+   "Entrepreneurship",
+   "Trade association"
+  ],
+  "answer": 0,
+  "explanation": "Intrapreneur: An employee who behaves entrepreneurially within an organisation. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g73-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Intrapreneur” mean?",
+  "options": [
+   "An employee who behaves entrepreneurially within an organisation",
+   "An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives",
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards",
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing"
+  ],
+  "answer": 0,
+  "explanation": "Intrapreneur: An employee who behaves entrepreneurially within an organisation. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g80-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “An entrepreneur who starts a business mainly to support a preferred way of life”?",
+  "options": [
+   "Lifestyle entrepreneur",
+   "Incubation",
+   "Tourism yield",
+   "Trade association"
+  ],
+  "answer": 0,
+  "explanation": "Lifestyle entrepreneur: An entrepreneur who starts a business mainly to support a preferred way of life. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g80-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Lifestyle entrepreneur” mean?",
+  "options": [
+   "An entrepreneur who starts a business mainly to support a preferred way of life",
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "The economic return from tourism per visitor, such as spending per visitor or per day",
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing"
+  ],
+  "answer": 0,
+  "explanation": "Lifestyle entrepreneur: An entrepreneur who starts a business mainly to support a preferred way of life. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g83-a",
+  "chapter": 1,
+  "subunit": "1.7",
+  "type": "glossary",
+  "q": "Which term is best described as: “Business ownership by members of numerically smaller or socially disadvantaged groups”?",
+  "options": [
+   "Minority entrepreneurship",
+   "Tourism yield",
+   "Rural entrepreneurship",
+   "Timmons model"
+  ],
+  "answer": 0,
+  "explanation": "Minority entrepreneurship: Business ownership by members of numerically smaller or socially disadvantaged groups. See 1.7 Minority Entrepreneurship."
+ },
+ {
+  "id": "g83-b",
+  "chapter": 1,
+  "subunit": "1.7",
+  "type": "glossary",
+  "q": "What does “Minority entrepreneurship” mean?",
+  "options": [
+   "Business ownership by members of numerically smaller or socially disadvantaged groups",
+   "The economic return from tourism per visitor, such as spending per visitor or per day",
+   "Entrepreneurial activity established in rural areas using rural resources",
+   "A model of the entrepreneurial process emphasising the balance among opportunity, resources and team"
+  ],
+  "answer": 0,
+  "explanation": "Minority entrepreneurship: Business ownership by members of numerically smaller or socially disadvantaged groups. See 1.7 Minority Entrepreneurship."
+ },
+ {
+  "id": "g93-a",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “An idea with commercial potential, backed by market demand, feasibility and appropriate timing”?",
+  "options": [
+   "Opportunity",
+   "Triple bottom line",
+   "Incubation",
+   "Social innovation"
+  ],
+  "answer": 0,
+  "explanation": "Opportunity: An idea with commercial potential, backed by market demand, feasibility and appropriate timing. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g93-b",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "What does “Opportunity” mean?",
+  "options": [
+   "An idea with commercial potential, backed by market demand, feasibility and appropriate timing",
+   "A framework measuring business performance in terms of people, planet and profit",
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "New ideas, products, services or models that meet social needs more effectively than existing alternatives"
+  ],
+  "answer": 0,
+  "explanation": "Opportunity: An idea with commercial potential, backed by market demand, feasibility and appropriate timing. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g102-a",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “Revenue per available room; room revenue divided by the total number of rooms available”?",
+  "options": [
+   "RevPAR",
+   "Creative destruction",
+   "Entrepreneur",
+   "Hybrid organisation"
+  ],
+  "answer": 0,
+  "explanation": "RevPAR: Revenue per available room; room revenue divided by the total number of rooms available. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g102-b",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "What does “RevPAR” mean?",
+  "options": [
+   "Revenue per available room; room revenue divided by the total number of rooms available",
+   "Schumpeter's term for the process by which innovations by entrepreneurs replace existing products, firms and industries",
+   "A person who identifies opportunities, mobilises resources and bears risk to create new value",
+   "An organisation that combines social and commercial objectives and methods"
+  ],
+  "answer": 0,
+  "explanation": "RevPAR: Revenue per available room; room revenue divided by the total number of rooms available. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g103-a",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "glossary",
+  "q": "Which term is best described as: “Entrepreneurial activity established in rural areas using rural resources”?",
+  "options": [
+   "Rural entrepreneurship",
+   "Minority entrepreneurship",
+   "Bootstrapping",
+   "Timmons model"
+  ],
+  "answer": 0,
+  "explanation": "Rural entrepreneurship: Entrepreneurial activity established in rural areas using rural resources. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "g103-b",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "glossary",
+  "q": "What does “Rural entrepreneurship” mean?",
+  "options": [
+   "Entrepreneurial activity established in rural areas using rural resources",
+   "Business ownership by members of numerically smaller or socially disadvantaged groups",
+   "Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them",
+   "A model of the entrepreneurial process emphasising the balance among opportunity, resources and team"
+  ],
+  "answer": 0,
+  "explanation": "Rural entrepreneurship: Entrepreneurial activity established in rural areas using rural resources. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "g107-a",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "glossary",
+  "q": "Which term is best described as: “An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives”?",
+  "options": [
+   "Social enterprise",
+   "Effectuation",
+   "Timmons model",
+   "Tourism yield"
+  ],
+  "answer": 0,
+  "explanation": "Social enterprise: An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "g107-b",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "glossary",
+  "q": "What does “Social enterprise” mean?",
+  "options": [
+   "An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives",
+   "A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders",
+   "A model of the entrepreneurial process emphasising the balance among opportunity, resources and team",
+   "The economic return from tourism per visitor, such as spending per visitor or per day"
+  ],
+  "answer": 0,
+  "explanation": "Social enterprise: An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "g108-a",
+  "chapter": 1,
+  "subunit": "1.5",
+  "type": "glossary",
+  "q": "Which term is best described as: “The application of entrepreneurial principles to create social value and solve social problems”?",
+  "options": [
+   "Social entrepreneurship",
+   "Rural entrepreneurship",
+   "Incubation",
+   "Trade association"
+  ],
+  "answer": 0,
+  "explanation": "Social entrepreneurship: The application of entrepreneurial principles to create social value and solve social problems. See 1.5 Social Entrepreneurship."
+ },
+ {
+  "id": "g108-b",
+  "chapter": 1,
+  "subunit": "1.5",
+  "type": "glossary",
+  "q": "What does “Social entrepreneurship” mean?",
+  "options": [
+   "The application of entrepreneurial principles to create social value and solve social problems",
+   "Entrepreneurial activity established in rural areas using rural resources",
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing"
+  ],
+  "answer": 0,
+  "explanation": "Social entrepreneurship: The application of entrepreneurial principles to create social value and solve social problems. See 1.5 Social Entrepreneurship."
+ },
+ {
+  "id": "g109-a",
+  "chapter": 1,
+  "subunit": "1.8",
+  "type": "glossary",
+  "q": "Which term is best described as: “New ideas, products, services or models that meet social needs more effectively than existing alternatives”?",
+  "options": [
+   "Social innovation",
+   "Greenwashing",
+   "Entrepreneurship",
+   "Opportunity"
+  ],
+  "answer": 0,
+  "explanation": "Social innovation: New ideas, products, services or models that meet social needs more effectively than existing alternatives. See 1.8 Social Enterprise and Social Innovation."
+ },
+ {
+  "id": "g109-b",
+  "chapter": 1,
+  "subunit": "1.8",
+  "type": "glossary",
+  "q": "What does “Social innovation” mean?",
+  "options": [
+   "New ideas, products, services or models that meet social needs more effectively than existing alternatives",
+   "Making false or exaggerated claims about the environmental benefits of a business or product",
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards",
+   "An idea with commercial potential, backed by market demand, feasibility and appropriate timing"
+  ],
+  "answer": 0,
+  "explanation": "Social innovation: New ideas, products, services or models that meet social needs more effectively than existing alternatives. See 1.8 Social Enterprise and Social Innovation."
+ },
+ {
+  "id": "g111-a",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values”?",
+  "options": [
+   "Staying within the fence",
+   "Green entrepreneurship",
+   "Rural entrepreneurship",
+   "Effectuation"
+  ],
+  "answer": 0,
+  "explanation": "Staying within the fence: The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g111-b",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "glossary",
+  "q": "What does “Staying within the fence” mean?",
+  "options": [
+   "The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values",
+   "Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits",
+   "Entrepreneurial activity established in rural areas using rural resources",
+   "A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders"
+  ],
+  "answer": 0,
+  "explanation": "Staying within the fence: The deliberate choice by lifestyle entrepreneurs to limit the growth of their business in order to protect family life, independence and personal values. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "g118-a",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “A model of the entrepreneurial process emphasising the balance among opportunity, resources and team”?",
+  "options": [
+   "Timmons model",
+   "Entrepreneurial ecosystem",
+   "Social entrepreneurship",
+   "Community-based homestay (CBH)"
+  ],
+  "answer": 0,
+  "explanation": "Timmons model: A model of the entrepreneurial process emphasising the balance among opportunity, resources and team. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g118-b",
+  "chapter": 1,
+  "subunit": "1.2",
+  "type": "glossary",
+  "q": "What does “Timmons model” mean?",
+  "options": [
+   "A model of the entrepreneurial process emphasising the balance among opportunity, resources and team",
+   "The combination of policy, finance, culture, supports, human capital and markets in a place that makes it easier to start and grow businesses (Isenberg, 2010)",
+   "The application of entrepreneurial principles to create social value and solve social problems",
+   "A form of rural tourism in which several households of a community host visitors in their homes under a common management system and share part of the income through a community fund"
+  ],
+  "answer": 0,
+  "explanation": "Timmons model: A model of the entrepreneurial process emphasising the balance among opportunity, resources and team. See 1.2 Entrepreneurial Process."
+ },
+ {
+  "id": "g119-a",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "Which term is best described as: “A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara”?",
+  "options": [
+   "Tourism cluster",
+   "Entrepreneurship",
+   "Hybrid organisation",
+   "Minority entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Tourism cluster: A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g119-b",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "What does “Tourism cluster” mean?",
+  "options": [
+   "A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara",
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards",
+   "An organisation that combines social and commercial objectives and methods",
+   "Business ownership by members of numerically smaller or socially disadvantaged groups"
+  ],
+  "answer": 0,
+  "explanation": "Tourism cluster: A geographic concentration of interconnected tourism businesses, suppliers and supporting institutions, such as Thamel or Lakeside Pokhara. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g120-a",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "Which term is best described as: “The internationally recommended statistical framework for measuring the economic contribution of tourism”?",
+  "options": [
+   "Tourism Satellite Account (TSA)",
+   "RevPAR",
+   "Hybrid organisation",
+   "Rural entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Tourism Satellite Account (TSA): The internationally recommended statistical framework for measuring the economic contribution of tourism. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g120-b",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "What does “Tourism Satellite Account (TSA)” mean?",
+  "options": [
+   "The internationally recommended statistical framework for measuring the economic contribution of tourism",
+   "Revenue per available room; room revenue divided by the total number of rooms available",
+   "An organisation that combines social and commercial objectives and methods",
+   "Entrepreneurial activity established in rural areas using rural resources"
+  ],
+  "answer": 0,
+  "explanation": "Tourism Satellite Account (TSA): The internationally recommended statistical framework for measuring the economic contribution of tourism. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g121-a",
+  "chapter": 1,
+  "subunit": null,
+  "type": "glossary",
+  "q": "Which term is best described as: “The economic return from tourism per visitor, such as spending per visitor or per day”?",
+  "options": [
+   "Tourism yield",
+   "Timmons model",
+   "Social entrepreneurship",
+   "Green entrepreneurship"
+  ],
+  "answer": 0,
+  "explanation": "Tourism yield: The economic return from tourism per visitor, such as spending per visitor or per day. See the Chapter 1 glossary terms."
+ },
+ {
+  "id": "g121-b",
+  "chapter": 1,
+  "subunit": null,
+  "type": "glossary",
+  "q": "What does “Tourism yield” mean?",
+  "options": [
+   "The economic return from tourism per visitor, such as spending per visitor or per day",
+   "A model of the entrepreneurial process emphasising the balance among opportunity, resources and team",
+   "The application of entrepreneurial principles to create social value and solve social problems",
+   "Entrepreneurial activity that creates economic value while reducing environmental harm or producing environmental benefits"
+  ],
+  "answer": 0,
+  "explanation": "Tourism yield: The economic return from tourism per visitor, such as spending per visitor or per day. See the Chapter 1 glossary terms."
+ },
+ {
+  "id": "g122-a",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "Which term is best described as: “An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing”?",
+  "options": [
+   "Trade association",
+   "Social enterprise",
+   "Effectuation",
+   "RevPAR"
+  ],
+  "answer": 0,
+  "explanation": "Trade association: An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g122-b",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "glossary",
+  "q": "What does “Trade association” mean?",
+  "options": [
+   "An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing",
+   "An organisation that trades in the market primarily to achieve social or environmental objectives and reinvests most of its surplus in those objectives",
+   "A logic of entrepreneurial decision making that starts with available means and allows goals to emerge through interaction with stakeholders",
+   "Revenue per available room; room revenue divided by the total number of rooms available"
+  ],
+  "answer": 0,
+  "explanation": "Trade association: An organisation formed by businesses in the same industry to promote their common interests through advocacy, standards, training and joint marketing. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "g126-a",
+  "chapter": 1,
+  "subunit": "1.10",
+  "type": "glossary",
+  "q": "Which term is best described as: “A framework measuring business performance in terms of people, planet and profit”?",
+  "options": [
+   "Triple bottom line",
+   "Women entrepreneurship",
+   "Incubation",
+   "Bootstrapping"
+  ],
+  "answer": 0,
+  "explanation": "Triple bottom line: A framework measuring business performance in terms of people, planet and profit. See 1.10 Green Entrepreneurship."
+ },
+ {
+  "id": "g126-b",
+  "chapter": 1,
+  "subunit": "1.10",
+  "type": "glossary",
+  "q": "What does “Triple bottom line” mean?",
+  "options": [
+   "A framework measuring business performance in terms of people, planet and profit",
+   "The creation and management of enterprises by women who own and control them",
+   "The stage of the creative process in which the subconscious mind works on a problem",
+   "Starting and growing a venture with minimal external capital, using creative methods to control resources without owning them"
+  ],
+  "answer": 0,
+  "explanation": "Triple bottom line: A framework measuring business performance in terms of people, planet and profit. See 1.10 Green Entrepreneurship."
+ },
+ {
+  "id": "g132-a",
+  "chapter": 1,
+  "subunit": "1.6",
+  "type": "glossary",
+  "q": "Which term is best described as: “The creation and management of enterprises by women who own and control them”?",
+  "options": [
+   "Women entrepreneurship",
+   "Entrepreneurship",
+   "Innovation",
+   "Lifestyle entrepreneur"
+  ],
+  "answer": 0,
+  "explanation": "Women entrepreneurship: The creation and management of enterprises by women who own and control them. See 1.6 Women Entrepreneurship."
+ },
+ {
+  "id": "g132-b",
+  "chapter": 1,
+  "subunit": "1.6",
+  "type": "glossary",
+  "q": "What does “Women entrepreneurship” mean?",
+  "options": [
+   "The creation and management of enterprises by women who own and control them",
+   "The process of creating something new with value by devoting the necessary time and effort, assuming the accompanying risks and receiving the resulting rewards",
+   "The successful implementation of creative ideas in the form of new products, services, processes or business models",
+   "An entrepreneur who starts a business mainly to support a preferred way of life"
+  ],
+  "answer": 0,
+  "explanation": "Women entrepreneurship: The creation and management of enterprises by women who own and control them. See 1.6 Women Entrepreneurship."
+ },
+ {
+  "id": "t0-0",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), danhof's classification of entrepreneurs with hospitality examples: which type is described below?\nMain characteristic: “Introduces new products, methods or markets ahead of others”",
+  "options": [
+   "Innovative entrepreneur",
+   "Imitative (adoptive) entrepreneur",
+   "Drone entrepreneur",
+   "Fabian entrepreneur"
+  ],
+  "answer": 0,
+  "explanation": "Innovative entrepreneur: Introduces new products, methods or markets ahead of others. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t0-1",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), danhof's classification of entrepreneurs with hospitality examples: which type is described below?\nMain characteristic: “Copies successful innovations and adapts them to local conditions”",
+  "options": [
+   "Imitative (adoptive) entrepreneur",
+   "Fabian entrepreneur",
+   "Drone entrepreneur",
+   "Innovative entrepreneur"
+  ],
+  "answer": 0,
+  "explanation": "Imitative (adoptive) entrepreneur: Copies successful innovations and adapts them to local conditions. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t0-2",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), danhof's classification of entrepreneurs with hospitality examples: which type is described below?\nMain characteristic: “Very cautious; adopts change only when failure to do so would cause loss”",
+  "options": [
+   "Fabian entrepreneur",
+   "Imitative (adoptive) entrepreneur",
+   "Drone entrepreneur",
+   "Innovative entrepreneur"
+  ],
+  "answer": 0,
+  "explanation": "Fabian entrepreneur: Very cautious; adopts change only when failure to do so would cause loss. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t0-3",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), danhof's classification of entrepreneurs with hospitality examples: which type is described below?\nMain characteristic: “Refuses to change even at the cost of declining profits”",
+  "options": [
+   "Drone entrepreneur",
+   "Imitative (adoptive) entrepreneur",
+   "Innovative entrepreneur",
+   "Fabian entrepreneur"
+  ],
+  "answer": 0,
+  "explanation": "Drone entrepreneur: Refuses to change even at the cost of declining profits. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-0",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Marco Polo, traders on the Silk Road”",
+  "options": [
+   "Earliest period",
+   "Middle Ages",
+   "1975",
+   "1980s onwards"
+  ],
+  "answer": 0,
+  "explanation": "Earliest period: Marco Polo, traders on the Silk Road. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-1",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Clerics and builders”",
+  "options": [
+   "Middle Ages",
+   "1975",
+   "1803",
+   "1725"
+  ],
+  "answer": 0,
+  "explanation": "Middle Ages: Clerics and builders. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-2",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Government contractors”",
+  "options": [
+   "17th century",
+   "1803",
+   "1934",
+   "1975"
+  ],
+  "answer": 0,
+  "explanation": "17th century: Government contractors. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-3",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Richard Cantillon”",
+  "options": [
+   "1725",
+   "1964",
+   "17th century",
+   "1876"
+  ],
+  "answer": 0,
+  "explanation": "1725: Richard Cantillon. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-4",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Jean-Baptiste Say”",
+  "options": [
+   "1803",
+   "1725",
+   "2000s onwards",
+   "1876"
+  ],
+  "answer": 0,
+  "explanation": "1803: Jean-Baptiste Say. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-5",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Francis Walker”",
+  "options": [
+   "1876",
+   "1803",
+   "1934",
+   "17th century"
+  ],
+  "answer": 0,
+  "explanation": "1876: Francis Walker. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-6",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Joseph Schumpeter”",
+  "options": [
+   "1934",
+   "1964",
+   "1975",
+   "1803"
+  ],
+  "answer": 0,
+  "explanation": "1934: Joseph Schumpeter. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-7",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “David McClelland”",
+  "options": [
+   "1961",
+   "2000s onwards",
+   "1975",
+   "Earliest period"
+  ],
+  "answer": 0,
+  "explanation": "1961: David McClelland. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-8",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Peter Drucker”",
+  "options": [
+   "1964",
+   "1980s onwards",
+   "1876",
+   "2000s onwards"
+  ],
+  "answer": 0,
+  "explanation": "1964: Peter Drucker. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-9",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Albert Shapero”",
+  "options": [
+   "1975",
+   "1725",
+   "Earliest period",
+   "1961"
+  ],
+  "answer": 0,
+  "explanation": "1975: Albert Shapero. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-10",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Karl Vesper, Gifford Pinchot and others”",
+  "options": [
+   "1980s onwards",
+   "1975",
+   "1803",
+   "2000s onwards"
+  ],
+  "answer": 0,
+  "explanation": "1980s onwards: Karl Vesper, Gifford Pinchot and others. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t1-11",
+  "chapter": 1,
+  "subunit": "1.1",
+  "type": "table",
+  "q": "In Nature and Development of Entrepreneurship (1.1), development of the entrepreneurship concept: which period is described below?\nKey thinker or context: “Shane, Venkataraman, Sarasvathy”",
+  "options": [
+   "2000s onwards",
+   "1961",
+   "17th century",
+   "1934"
+  ],
+  "answer": 0,
+  "explanation": "2000s onwards: Shane, Venkataraman, Sarasvathy. See 1.1 Nature and Development of Entrepreneurship."
+ },
+ {
+  "id": "t2-0",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Hotels and resorts across Nepal”",
+  "options": [
+   "Hotel Association Nepal (HAN)",
+   "Restaurant and Bar Association of Nepal (REBAN)",
+   "Nepal Association of Tour Operators (NATO)",
+   "Homestay associations and federations"
+  ],
+  "answer": 0,
+  "explanation": "Hotel Association Nepal (HAN): Hotels and resorts across Nepal. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-1",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Budget and non-star hotels, lodges and guest houses”",
+  "options": [
+   "Non-Star Hotel Association of Nepal",
+   "Nepal Association of Tour Operators (NATO)",
+   "Trekking Agencies' Association of Nepal (TAAN)",
+   "Tourist Guide Association of Nepal (TURGAN)"
+  ],
+  "answer": 0,
+  "explanation": "Non-Star Hotel Association of Nepal: Budget and non-star hotels, lodges and guest houses. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-2",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Travel agencies and tour operators”",
+  "options": [
+   "Nepal Association of Tour and Travel Agents (NATTA)",
+   "Restaurant and Bar Association of Nepal (REBAN)",
+   "PATA Nepal Chapter",
+   "Nepal Tourism Board (NTB)"
+  ],
+  "answer": 0,
+  "explanation": "Nepal Association of Tour and Travel Agents (NATTA): Travel agencies and tour operators. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-3",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Tour operators”",
+  "options": [
+   "Nepal Association of Tour Operators (NATO)",
+   "Homestay associations and federations",
+   "Nepal Incentive and Convention Association (NICA)",
+   "Trekking Agencies' Association of Nepal (TAAN)"
+  ],
+  "answer": 0,
+  "explanation": "Nepal Association of Tour Operators (NATO): Tour operators. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-4",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Trekking agencies (more than 2,000 members)”",
+  "options": [
+   "Trekking Agencies' Association of Nepal (TAAN)",
+   "Restaurant and Bar Association of Nepal (REBAN)",
+   "Tourist Guide Association of Nepal (TURGAN)",
+   "Nepal Tourism Board (NTB)"
+  ],
+  "answer": 0,
+  "explanation": "Trekking Agencies' Association of Nepal (TAAN): Trekking agencies (more than 2,000 members). See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-5",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Restaurants and bars”",
+  "options": [
+   "Restaurant and Bar Association of Nepal (REBAN)",
+   "Hotel Association Nepal (HAN)",
+   "PATA Nepal Chapter",
+   "Nepal Incentive and Convention Association (NICA)"
+  ],
+  "answer": 0,
+  "explanation": "Restaurant and Bar Association of Nepal (REBAN): Restaurants and bars. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-6",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Licensed tourist guides”",
+  "options": [
+   "Tourist Guide Association of Nepal (TURGAN)",
+   "Hotel Association Nepal (HAN)",
+   "Non-Star Hotel Association of Nepal",
+   "Restaurant and Bar Association of Nepal (REBAN)"
+  ],
+  "answer": 0,
+  "explanation": "Tourist Guide Association of Nepal (TURGAN): Licensed tourist guides. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-7",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “MICE businesses”",
+  "options": [
+   "Nepal Incentive and Convention Association (NICA)",
+   "FNCCI",
+   "Homestay associations and federations",
+   "Non-Star Hotel Association of Nepal"
+  ],
+  "answer": 0,
+  "explanation": "Nepal Incentive and Convention Association (NICA): MICE businesses. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-8",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Mountaineering”",
+  "options": [
+   "Nepal Mountaineering Association (NMA)",
+   "Restaurant and Bar Association of Nepal (REBAN)",
+   "Trekking Agencies' Association of Nepal (TAAN)",
+   "Tourist Guide Association of Nepal (TURGAN)"
+  ],
+  "answer": 0,
+  "explanation": "Nepal Mountaineering Association (NMA): Mountaineering. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-9",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Hospitality leaders, travel firms, educators”",
+  "options": [
+   "PATA Nepal Chapter",
+   "Nepal Tourism Board (NTB)",
+   "Nepal Association of Tour Operators (NATO)",
+   "Homestay associations and federations"
+  ],
+  "answer": 0,
+  "explanation": "PATA Nepal Chapter: Hospitality leaders, travel firms, educators. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-10",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Homestay operators”",
+  "options": [
+   "Homestay associations and federations",
+   "Hotel Association Nepal (HAN)",
+   "Nepal Association of Tour Operators (NATO)",
+   "Tourist Guide Association of Nepal (TURGAN)"
+  ],
+  "answer": 0,
+  "explanation": "Homestay associations and federations: Homestay operators. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-11",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “Businesses of all sectors”",
+  "options": [
+   "FNCCI",
+   "Nepal Association of Tour Operators (NATO)",
+   "PATA Nepal Chapter",
+   "Nepal Incentive and Convention Association (NICA)"
+  ],
+  "answer": 0,
+  "explanation": "FNCCI: Businesses of all sectors. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t2-12",
+  "chapter": 1,
+  "subunit": "1.4",
+  "type": "table",
+  "q": "In Role of Entrepreneurship in Economic Development of Nepal (1.4), major hospitality and tourism associations in Nepal: which association is described below?\nMembers and focus: “National tourism organisation”",
+  "options": [
+   "Nepal Tourism Board (NTB)",
+   "Trekking Agencies' Association of Nepal (TAAN)",
+   "Nepal Association of Tour Operators (NATO)",
+   "Tourist Guide Association of Nepal (TURGAN)"
+  ],
+  "answer": 0,
+  "explanation": "Nepal Tourism Board (NTB): National tourism organisation. See 1.4 Role of Entrepreneurship in Economic Development of Nepal."
+ },
+ {
+  "id": "t3-0",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "table",
+  "q": "In Rural Entrepreneurship (1.9), some prominent community-based homestays in Nepal: which homestay is described below?\nLocation: “Syangja, Gandaki Province”",
+  "options": [
+   "Sirubari",
+   "Narchyang",
+   "Panauti",
+   "Hemjakot"
+  ],
+  "answer": 0,
+  "explanation": "Sirubari: Syangja, Gandaki Province. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "t3-1",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "table",
+  "q": "In Rural Entrepreneurship (1.9), some prominent community-based homestays in Nepal: which homestay is described below?\nLocation: “Lamjung, Gandaki Province”",
+  "options": [
+   "Ghalegaun",
+   "Narchyang",
+   "Hemjakot",
+   "Sirubari"
+  ],
+  "answer": 0,
+  "explanation": "Ghalegaun: Lamjung, Gandaki Province. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "t3-2",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "table",
+  "q": "In Rural Entrepreneurship (1.9), some prominent community-based homestays in Nepal: which homestay is described below?\nLocation: “Kavrepalanchok, Bagmati Province”",
+  "options": [
+   "Panauti",
+   "Ghalegaun",
+   "Narchyang",
+   "Sirubari"
+  ],
+  "answer": 0,
+  "explanation": "Panauti: Kavrepalanchok, Bagmati Province. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "t3-3",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "table",
+  "q": "In Rural Entrepreneurship (1.9), some prominent community-based homestays in Nepal: which homestay is described below?\nLocation: “Kailali, Sudurpashchim Province”",
+  "options": [
+   "Bhada",
+   "Sirubari",
+   "Narchyang",
+   "Ghalegaun"
+  ],
+  "answer": 0,
+  "explanation": "Bhada: Kailali, Sudurpashchim Province. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "t3-4",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "table",
+  "q": "In Rural Entrepreneurship (1.9), some prominent community-based homestays in Nepal: which homestay is described below?\nLocation: “Kaski, near Pokhara”",
+  "options": [
+   "Hemjakot",
+   "Panauti",
+   "Narchyang",
+   "Bhada"
+  ],
+  "answer": 0,
+  "explanation": "Hemjakot: Kaski, near Pokhara. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "t3-5",
+  "chapter": 1,
+  "subunit": "1.9",
+  "type": "table",
+  "q": "In Rural Entrepreneurship (1.9), some prominent community-based homestays in Nepal: which homestay is described below?\nLocation: “Myagdi, on the Annapurna circuit area”",
+  "options": [
+   "Narchyang",
+   "Panauti",
+   "Ghalegaun",
+   "Sirubari"
+  ],
+  "answer": 0,
+  "explanation": "Narchyang: Myagdi, on the Annapurna circuit area. See 1.9 Rural Entrepreneurship."
+ },
+ {
+  "id": "a1-0",
+  "subunit": "1.1",
+  "q": "The word 'entrepreneur' comes from the French word 'entreprendre', meaning:",
+  "options": [
+   "To undertake",
+   "To borrow",
+   "To trade abroad",
+   "To manage staff"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurs undertake ventures and bear risk. See 1.1 Nature and Development of Entrepreneurship.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-1",
+  "subunit": "1.1",
+  "q": "Schumpeter described the entrepreneur mainly as:",
+  "options": [
+   "An innovator who carries out new combinations",
+   "A risk-free investor",
+   "A government official",
+   "A routine manager"
+  ],
+  "answer": 0,
+  "explanation": "He linked entrepreneurship to innovation and creative destruction. See 1.1 Nature and Development of Entrepreneurship.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-2",
+  "subunit": "1.2",
+  "q": "Which is the correct order of Hisrich's entrepreneurial process?",
+  "options": [
+   "Identify opportunity → develop business plan → determine resources → manage the enterprise",
+   "Manage → plan → identify → resources",
+   "Resources → identify → manage → plan",
+   "Plan → manage → resources → identify"
+  ],
+  "answer": 0,
+  "explanation": "The four phases run from opportunity to management. See 1.2 Entrepreneurial Process.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-3",
+  "subunit": "1.4",
+  "q": "Entrepreneurship contributes to Nepal's economic development mainly by:",
+  "options": [
+   "Creating jobs, using local resources and earning foreign exchange",
+   "Increasing unemployment",
+   "Reducing tax revenue",
+   "Discouraging tourism"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurs mobilise resources and create employment. See 1.4 Role of Entrepreneurship in Economic Development of Nepal.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-4",
+  "subunit": "1.6",
+  "q": "A common barrier faced by women entrepreneurs in Nepal is:",
+  "options": [
+   "Limited access to collateral because property is often in male names",
+   "Too many bank loans offered",
+   "No demand for their products",
+   "Excess government support"
+  ],
+  "answer": 0,
+  "explanation": "Lack of property limits access to secured credit. See 1.6 Women Entrepreneurship.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-5",
+  "subunit": "1.9",
+  "q": "Rural homestays in Nepal mainly support rural entrepreneurship by:",
+  "options": [
+   "Generating local income from tourism while using existing homes and culture",
+   "Moving people to cities",
+   "Replacing agriculture completely",
+   "Avoiding all visitors"
+  ],
+  "answer": 0,
+  "explanation": "Homestays create income for rural households. See 1.9 Rural Entrepreneurship.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-6",
+  "subunit": "1.10",
+  "q": "Green entrepreneurship focuses on businesses that:",
+  "options": [
+   "Create economic value while reducing environmental harm",
+   "Use the most energy",
+   "Ignore environmental laws",
+   "Only sell plants"
+  ],
+  "answer": 0,
+  "explanation": "Green entrepreneurs integrate sustainability into the business model. See 1.10 Green Entrepreneurship.",
+  "type": "authored",
+  "chapter": 1
+ },
+ {
+  "id": "a1-7",
+  "subunit": "1.8",
+  "q": "Social innovation refers to:",
+  "options": [
+   "New ideas that meet social needs and create social value",
+   "Only new smartphone apps",
+   "A tax incentive",
+   "A type of trademark"
+  ],
+  "answer": 0,
+  "explanation": "Social innovations address social problems. See 1.8 Social Enterprise and Social Innovation.",
+  "type": "authored",
+  "chapter": 1
+ }
+]

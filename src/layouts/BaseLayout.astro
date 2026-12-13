@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { SITE_CONFIG, url } from '../config/site';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import HimalayaScene from '../components/HimalayaScene.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  type?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindex?: boolean;
+  wide?: boolean;
+}
+const { title, description = SITE_CONFIG.description, type = 'website', jsonLd, noindex = false, wide = false } = Astro.props;
+const fullTitle = title === SITE_CONFIG.shortTitle ? title : `${title} | ${SITE_CONFIG.shortTitle}`;
+const canonical = new URL(Astro.url.pathname, SITE_CONFIG.siteUrl).href;
+const ogImage = new URL(url('/icons/og-image.png'), SITE_CONFIG.siteUrl).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content={SITE_CONFIG.themeColor} />
+    <link rel="icon" href={url('/icons/favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url('/icons/apple-touch-icon.png')} />
+    <link rel="manifest" href={url('/manifest.webmanifest')} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:site_name" content={SITE_CONFIG.title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="sitemap" href={url('/sitemap-index.xml')} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {SITE_CONFIG.adsense.enabled && (
+      <script
+        is:inline
+        async
+        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE_CONFIG.adsense.publisherId}`}
+        crossorigin="anonymous"
+      ></script>
+    )}
+    <script is:inline define:vars={{ sw: url('/sw.js'), scope: SITE_CONFIG.base }}>
+      if ('serviceWorker' in navigator && location.hostname !== 'localhost') {
+        window.addEventListener('load', () => navigator.serviceWorker.register(sw, { scope }));
+      }
+    </script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 btn btn-primary">Skip to content</a>
+    <div class="site-backdrop" aria-hidden="true"><HimalayaScene variant="backdrop" id="bg" /></div>
+    <Header />
+    <main id="main" class:list={['flex-1 w-full mx-auto', wide ? 'max-w-[1500px]' : 'max-w-6xl px-4 sm:px-6']}>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

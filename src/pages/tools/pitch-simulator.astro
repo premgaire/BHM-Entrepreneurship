@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PitchSimulator from '../../islands/PitchSimulator';
+import { SITE_CONFIG } from '../../config/site';
+---
+<BaseLayout title="Pitch the Investor: Shark Tank Nepal Decision Simulator" description="Branching hospitality entrepreneurship scenarios set in Nepal: monsoon landslides, start-up loans, seasonal staff retention and investor pitches, with cash and reputation consequences.">
+  <header class="mt-8 max-w-3xl">
+    <p class="eyebrow">Tool 5</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Pitch the investor: decision simulator</h1>
+    <p class="mt-2 text-muted">Pick a scenario, make decisions, and see what happens to cash and brand reputation. Each consequence names the textbook concept behind it.</p>
+  </header>
+  <div class="mt-6"><PitchSimulator client:load base={SITE_CONFIG.base} /></div>
+</BaseLayout>

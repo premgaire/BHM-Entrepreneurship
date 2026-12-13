@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Himalayan dusk palette: violet ridges, sunrise ember, alpenglow rose, night ink */
+@theme {
+  --color-cream: #FBF7F4;      /* page background (warm snow) */
+  --color-paper: #FFFFFF;
+  --color-sand: #F3EAEE;       /* chips, hovers: lilac mist */
+  --color-line: #E6DBE3;
+  --color-ink: #1D1830;        /* night sky: body text */
+  --color-muted: #5E5770;      /* 6.6:1 on cream */
+  --color-dusk: #3B2A5E;       /* violet ridge: headings, primary buttons (11:1) */
+  --color-dusk-light: #553D80;
+  --color-dusk-soft: #EFEAF7;
+  --color-ember: #E2652E;      /* sunrise orange: decoration, focus, bullets */
+  --color-ember-dark: #B2441A; /* orange text and buttons: 5.1:1 on cream, 5.5:1 white-on */
+  --color-ember-soft: #FCEBE1;
+  --color-rose: #9C3D68;       /* alpenglow */
+  --color-rose-soft: #FBEFF4;
+  --color-gold: #F2A541;
+
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+
+@layer base {
+  html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply text-ink font-sans antialiased;
+    background: linear-gradient(180deg, #FBF7F4 0%, #F9F0EC 45%, #F4E9F0 100%) fixed;
+  }
+  :focus-visible { outline: 3px solid var(--color-ember); outline-offset: 2px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+}
+
+/* ------------------------------------------------------------------ reading pane */
+.book-prose {
+  @apply prose prose-slate max-w-none font-serif text-[1.075rem] leading-[1.75];
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-dusk);
+  --tw-prose-links: var(--color-ember-dark);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-bullets: var(--color-ember);
+  --tw-prose-counters: var(--color-ember-dark);
+  --tw-prose-th-borders: var(--color-line);
+  --tw-prose-td-borders: var(--color-line);
+}
+.book-prose h2 { @apply font-sans text-[1.35rem] font-semibold tracking-tight mt-12 mb-4 pb-2 border-b border-line; }
+.book-prose h3 { @apply font-sans text-[1.1rem] font-semibold mt-8; }
+.book-prose h4 { @apply font-sans text-base font-semibold mt-6; }
+.book-prose a { @apply underline decoration-ember/40 underline-offset-2 hover:decoration-ember; }
+.book-prose img { @apply mx-auto rounded-lg border border-line bg-white p-2 shadow-sm; }
+.book-prose .caption { @apply font-sans text-sm text-muted text-center -mt-2 mb-6; }
+.book-prose .caption strong { @apply text-dusk; }
+.book-prose .source { @apply font-sans text-xs text-muted italic; }
+.book-prose .table-wrap { @apply overflow-x-auto -mx-1 my-6 rounded-lg border border-line bg-paper; }
+.book-prose .table-wrap table { @apply my-0 font-sans text-[0.9rem] leading-snug; }
+.book-prose thead th { @apply bg-dusk-soft text-dusk px-3 py-2 align-bottom; }
+.book-prose tbody td { @apply px-3 py-2 align-top; }
+.book-prose tbody tr:nth-child(even) { @apply bg-cream; }
+
+/* Callout boxes from the manuscript (cases, insights, spotlights ...) */
+.callout { @apply my-8 rounded-xl border px-5 py-4 font-serif text-[1rem] leading-relaxed shadow-sm; }
+.callout > p, .callout > ul, .callout > ol, .callout > .table-wrap { @apply my-3; }
+.callout ul { @apply list-disc pl-5 space-y-1; }
+.callout ol { @apply list-decimal pl-5 space-y-1; }
+.callout a { @apply underline; }
+.callout h3, .callout h4 { @apply font-sans font-semibold mt-4 mb-1; }
+.callout .callout-title { @apply font-sans text-[1.05rem] font-semibold leading-snug !mt-0 !mb-3; }
+.callout .callout-label { @apply mr-2 inline-block rounded-full px-2.5 py-0.5 align-middle text-[0.68rem] font-bold uppercase tracking-wider; }
+.callout .table-wrap { @apply overflow-x-auto rounded-md border border-line bg-white; }
+.callout table { @apply w-full font-sans text-sm; }
+.callout th, .callout td { @apply border-b border-line px-2 py-1.5 text-left align-top; }
+
+.callout-case       { @apply border-ember/40 bg-ember-soft; }
+.callout-case .callout-label { @apply bg-ember text-white; }
+.callout-insight    { @apply border-dusk/30 bg-dusk-soft; }
+.callout-insight .callout-label { @apply bg-dusk text-white; }
+.callout-nepal      { @apply border-[#B8860B]/40 bg-[#FBF5E6]; }
+.callout-nepal .callout-label { @apply bg-[#8A6408] text-white; }
+.callout-think      { @apply border-rose/30 bg-rose-soft; }
+.callout-think .callout-label { @apply bg-rose text-white; }
+.callout-fact       { @apply border-[#1D6F8A]/30 bg-[#EAF4F7]; }
+.callout-fact .callout-label { @apply bg-[#1D6F8A] text-white; }
+.callout-author     { @apply border-line bg-paper; }
+.callout-author .callout-label { @apply bg-ink text-white; }
+.callout-objectives { @apply border-dusk/25 bg-paper; }
+.callout-objectives .callout-label { @apply bg-dusk-light text-white; }
+.callout-exam       { @apply border-ember bg-paper border-l-4; }
+.callout-exam .callout-label { @apply bg-ember-dark text-white; }
+
+/* ------------------------------------------------------------------ UI pieces */
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors min-h-11; }
+.btn-primary { @apply bg-dusk text-white hover:bg-dusk-light; }
+.btn-accent { @apply bg-ember-dark text-white shadow-sm hover:bg-[#93360F]; }
+.btn-ghost { @apply border border-line bg-paper text-ink hover:bg-sand; }
+.card { @apply rounded-xl border border-line bg-paper shadow-sm; }
+.eyebrow { @apply font-sans text-xs font-bold uppercase tracking-[0.14em] text-ember-dark; }
+.chip { @apply inline-flex items-center rounded-full bg-sand px-2.5 py-0.5 text-xs font-medium text-ink; }
+
+/* ------------------------------------------------------------------ Himalayan backdrop */
+/* A faint sunrise range fixed behind every page; content stays on light surfaces above it. */
+.site-backdrop { @apply pointer-events-none fixed inset-x-0 bottom-0 -z-10 h-[52vh] min-h-[280px] opacity-[0.16]; }
+.site-backdrop svg { @apply h-full w-full; }
+.site-backdrop::before { content: ""; @apply absolute inset-x-0 -top-[30vh] h-[30vh] bg-gradient-to-b from-transparent to-[#F7D9C8]/40; }
+.sunrise-rule { @apply h-[3px] w-full bg-gradient-to-r from-gold via-ember to-dusk-light; }
+.hero-scene { @apply pointer-events-none absolute inset-0 h-full w-full; }
+.text-on-scene { text-shadow: 0 1px 12px rgb(29 24 48 / 0.45); }
+
+/* Ad containers never shift the layout */
+.ad-slot { @apply my-8 min-h-[100px] text-center; }
+.ad-slot::before { content: "Advertisement"; @apply block text-[0.65rem] uppercase tracking-widest text-muted mb-1; }
+
+/* ------------------------------------------------------------------ print */
+@media print {
+  header.site-header, footer.site-footer, .no-print, .ad-slot, aside.book-outline, aside.book-rail { display: none !important; }
+  body { background: white; }
+  .site-backdrop, .hero-scene { display: none !important; }
+  .book-prose { font-size: 11pt; }
+  .callout { break-inside: avoid; box-shadow: none; }
+}

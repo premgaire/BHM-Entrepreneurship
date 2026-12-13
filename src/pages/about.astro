@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG, url } from '../config/site';
+---
+<BaseLayout title="About this portal" description="About the BHM Entrepreneurship study portal for Pokhara University MGT 312.">
+  <article class="book-prose mx-auto mt-8 max-w-3xl">
+    <h1>About this portal</h1>
+    <p>This portal publishes <em>{SITE_CONFIG.title}</em> by {SITE_CONFIG.author} as a free digital textbook for {SITE_CONFIG.course.university} {SITE_CONFIG.course.programme} students taking {SITE_CONFIG.course.code} Fundamentals of Entrepreneurship.</p>
+    <p>Every item of the Pokhara University syllabus has its own page, connected to the full book outline, with downloads, Nepal hospitality cases, past exam questions and quizzes.</p>
+    <h2>Sources</h2>
+    <ul>
+      <li>The syllabus and past question papers are © Pokhara University and are reproduced for study. Answer outlines are written for this portal.</li>
+      <li>The “Exotic Tourism in Nepal” venture cases are illustrative: the businesses, people and figures are fictional; locations and authorities are real.</li>
+      <li>Map outline: Natural Earth (public domain).</li>
+    </ul>
+    <p>Read the <a href={url('/resources/preface/')}>preface</a> or start with <a href={url('/chapter-1/')}>Chapter 1</a>.</p>
+  </article>
+</BaseLayout>

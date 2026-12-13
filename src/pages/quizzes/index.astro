@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { chapters } from '../../lib/book';
+import { url } from '../../config/site';
+const banks = import.meta.glob('../../data/quizzes/chapter-*.json', { eager: true }) as Record<string, { default: unknown[] }>;
+const count = (n: number) => banks[`../../data/quizzes/chapter-${n}.json`]?.default.length ?? 0;
+---
+<BaseLayout title="Chapter Quizzes (MCQ)" description="Pokhara University style MCQ quizzes for every MGT 312 chapter: random 20, 25 or 30 question sets, study mode with explanations and timed exam simulation.">
+  <header class="mt-8 max-w-3xl">
+    <p class="eyebrow">Tool 2</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Chapter quizzes</h1>
+    <p class="mt-2 text-muted">Each attempt draws a new random set from the chapter’s question pool and shuffles the answer choices. Study mode explains every answer; exam simulation is timed.</p>
+  </header>
+  <ol class="mt-8 grid gap-4 sm:grid-cols-2">
+    {chapters.map((c) => (
+      <li><a href={url(`/quizzes/chapter-${c.number}/`)} class="card group block p-5 hover:border-ember">
+        <span class="eyebrow">Chapter {c.number}</span>
+        <span class="mt-1 block font-serif text-xl font-semibold group-hover:text-ember-dark">{c.title}</span>
+        <span class="mt-2 block text-sm text-muted">{count(c.number)} questions in the pool</span>
+      </a></li>
+    ))}
+  </ol>
+</BaseLayout>

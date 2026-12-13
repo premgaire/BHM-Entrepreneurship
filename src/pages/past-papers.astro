@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { papers, pastQuestions, paperCases, marksFor, pqSource } from '../lib/past-questions';
+import { findSubunit } from '../lib/book';
+import { pastPaperResources, formatBytes } from '../data/resources';
+import { url } from '../config/site';
+const sorted = [...papers].sort((a, b) => b.year - a.year || (a.semester === 'Fall' ? -1 : 1));
+---
+<BaseLayout title="Pokhara University Past Papers with Answers" description="Pokhara University Fundamentals of Entrepreneurship past papers (Spring 2021 to Fall 2025) with answer outlines linked to the textbook sections.">
+  <header class="mt-8 max-w-3xl">
+    <p class="eyebrow">Exam preparation</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">PU past papers with answers</h1>
+    <p class="mt-2 text-muted">{pqSource}</p>
+    {pastPaperResources.map((r) => <a href={r.href} download class="btn btn-primary mt-4">Download all papers (PDF, {formatBytes(r.bytes)})</a>)}
+  </header>
+  <nav class="mt-6 flex flex-wrap gap-2" aria-label="Papers">{sorted.map((p) => <a class="chip !px-3 !py-1.5" href={`#${p.id}`}>{p.semester} {p.year}</a>)}</nav>
+  {sorted.map((p) => {
+    const qs = pastQuestions.filter((q) => q.p === p.id).sort((a, b) => parseInt(a.n) - parseInt(b.n) || a.n.localeCompare(b.n));
+    return (
+      <section id={p.id} class="mt-12 scroll-mt-24">
+        <h2 class="font-serif text-2xl font-semibold text-dusk">{p.semester} {p.year}</h2>
+        <p class="text-sm text-muted">Full marks 100 · Section A 10×2 · Section B any six 6×10 · Section C case 20</p>
+        <ol class="mt-4 space-y-2">
+          {qs.map((q, i) => (
+            <li>
+              {q.case && (i === 0 || !qs[i - 1].case) && paperCases[p.id] && (
+                <details class="card mb-2 p-4"><summary class="cursor-pointer font-semibold">Case: {paperCases[p.id].title}</summary>
+                  <div class="mt-2 space-y-2 font-serif text-[0.97rem]">{paperCases[p.id].text.split('\n\n').map((t) => <p>{t}</p>)}</div></details>
+              )}
+              <details class="card group">
+                <summary class="flex cursor-pointer list-none gap-3 p-4">
+                  <span class="w-10 shrink-0 font-bold text-ember-dark">Q{q.n}</span>
+                  <span class="flex-1 font-serif leading-snug">{q.q}</span>
+                  <span class="chip shrink-0">{marksFor(q.n)}m</span>
+                </summary>
+                <div class="border-t border-line px-4 py-3 pl-[4.25rem]">
+                  <ul class="list-disc space-y-1 pl-5 font-serif">{q.a.map((a) => <li>{a}</li>)}</ul>
+                  <p class="mt-2 text-sm">Textbook: {q.su.map((code, j) => { const s = findSubunit(code); return s && <>{j > 0 && ', '}<a class="text-ember-dark underline" href={url(s.url)}>{code} {s.title}</a></>; })}</p>
+                </div>
+              </details>
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
+  })}
+</BaseLayout>

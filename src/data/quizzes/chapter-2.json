@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "g0-a",
+  "chapter": 2,
+  "subunit": "2.4",
+  "type": "glossary",
+  "q": "Which term is best described as: “A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns”?",
+  "options": [
+   "Affordable loss",
+   "Entrepreneurial Event Model",
+   "Pull factors",
+   "Cognitive adaptability"
+  ],
+  "answer": 0,
+  "explanation": "Affordable loss: A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns. See 2.4 Managerial versus Entrepreneurial Decision Making."
+ },
+ {
+  "id": "g0-b",
+  "chapter": 2,
+  "subunit": "2.4",
+  "type": "glossary",
+  "q": "What does “Affordable loss” mean?",
+  "options": [
+   "A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns",
+   "Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act",
+   "Positive forces, such as opportunities and offers, that attract people into entrepreneurship",
+   "The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions"
+  ],
+  "answer": 0,
+  "explanation": "Affordable loss: A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns. See 2.4 Managerial versus Entrepreneurial Decision Making."
+ },
+ {
+  "id": "g18-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions”?",
+  "options": [
+   "Cognitive adaptability",
+   "Escalation of commitment",
+   "Theory of Planned Behaviour",
+   "Propensity to act"
+  ],
+  "answer": 0,
+  "explanation": "Cognitive adaptability: The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g18-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Cognitive adaptability” mean?",
+  "options": [
+   "The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions",
+   "The tendency to continue investing in a failing course of action because of previous investments",
+   "Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control",
+   "A personal disposition to act on one's decisions"
+  ],
+  "answer": 0,
+  "explanation": "Cognitive adaptability: The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g19-a",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions”?",
+  "options": [
+   "Cognitive bias",
+   "Subjective norms",
+   "Corporate venturing",
+   "Self-efficacy"
+  ],
+  "answer": 0,
+  "explanation": "Cognitive bias: A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g19-b",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "What does “Cognitive bias” mean?",
+  "options": [
+   "A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions",
+   "In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour",
+   "The creation of new businesses by an established organisation",
+   "A person's belief in his or her ability to perform specific tasks successfully"
+  ],
+  "answer": 0,
+  "explanation": "Cognitive bias: A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g27-a",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "glossary",
+  "q": "Which term is best described as: “Entrepreneurial activity within an established organisation”?",
+  "options": [
+   "Corporate entrepreneurship (intrapreneurship)",
+   "Corporate venturing",
+   "Perceived behavioural control",
+   "Affordable loss"
+  ],
+  "answer": 0,
+  "explanation": "Corporate entrepreneurship (intrapreneurship): Entrepreneurial activity within an established organisation. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "g27-b",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "glossary",
+  "q": "What does “Corporate entrepreneurship (intrapreneurship)” mean?",
+  "options": [
+   "Entrepreneurial activity within an established organisation",
+   "The creation of new businesses by an established organisation",
+   "In the Theory of Planned Behaviour, the perceived ease or difficulty of performing a behaviour",
+   "A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns"
+  ],
+  "answer": 0,
+  "explanation": "Corporate entrepreneurship (intrapreneurship): Entrepreneurial activity within an established organisation. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "g28-a",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "glossary",
+  "q": "Which term is best described as: “The creation of new businesses by an established organisation”?",
+  "options": [
+   "Corporate venturing",
+   "Personal Entrepreneurial Competencies (PECs)",
+   "Escalation of commitment",
+   "Self-efficacy"
+  ],
+  "answer": 0,
+  "explanation": "Corporate venturing: The creation of new businesses by an established organisation. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "g28-b",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "glossary",
+  "q": "What does “Corporate venturing” mean?",
+  "options": [
+   "The creation of new businesses by an established organisation",
+   "Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters",
+   "The tendency to continue investing in a failing course of action because of previous investments",
+   "A person's belief in his or her ability to perform specific tasks successfully"
+  ],
+  "answer": 0,
+  "explanation": "Corporate venturing: The creation of new businesses by an established organisation. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "g44-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act”?",
+  "options": [
+   "Entrepreneurial Event Model",
+   "Theory of Planned Behaviour",
+   "Subjective norms",
+   "Self-efficacy"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial Event Model: Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g44-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Entrepreneurial Event Model” mean?",
+  "options": [
+   "Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act",
+   "Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control",
+   "In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour",
+   "A person's belief in his or her ability to perform specific tasks successfully"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial Event Model: Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g45-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “The conscious state of mind that precedes action and directs attention towards starting a business”?",
+  "options": [
+   "Entrepreneurial intention",
+   "Entrepreneurial Event Model",
+   "Cognitive adaptability",
+   "Corporate venturing"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial intention: The conscious state of mind that precedes action and directs attention towards starting a business. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g45-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Entrepreneurial intention” mean?",
+  "options": [
+   "The conscious state of mind that precedes action and directs attention towards starting a business",
+   "Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act",
+   "The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions",
+   "The creation of new businesses by an established organisation"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial intention: The conscious state of mind that precedes action and directs attention towards starting a business. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g47-a",
+  "chapter": 2,
+  "subunit": "2.3",
+  "type": "glossary",
+  "q": "Which term is best described as: “A planned programme to develop entrepreneurial motivation, knowledge and skills among potential entrepreneurs”?",
+  "options": [
+   "Entrepreneurship Development Programme (EDP)",
+   "Theory of Planned Behaviour",
+   "Entrepreneurial intention",
+   "Corporate entrepreneurship (intrapreneurship)"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurship Development Programme (EDP): A planned programme to develop entrepreneurial motivation, knowledge and skills among potential entrepreneurs. See 2.3 Entrepreneurship Competency Development Programmes."
+ },
+ {
+  "id": "g47-b",
+  "chapter": 2,
+  "subunit": "2.3",
+  "type": "glossary",
+  "q": "What does “Entrepreneurship Development Programme (EDP)” mean?",
+  "options": [
+   "A planned programme to develop entrepreneurial motivation, knowledge and skills among potential entrepreneurs",
+   "Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control",
+   "The conscious state of mind that precedes action and directs attention towards starting a business",
+   "Entrepreneurial activity within an established organisation"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurship Development Programme (EDP): A planned programme to develop entrepreneurial motivation, knowledge and skills among potential entrepreneurs. See 2.3 Entrepreneurship Competency Development Programmes."
+ },
+ {
+  "id": "g49-a",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “The tendency to continue investing in a failing course of action because of previous investments”?",
+  "options": [
+   "Escalation of commitment",
+   "Personal Entrepreneurial Competencies (PECs)",
+   "Propensity to act",
+   "Subjective norms"
+  ],
+  "answer": 0,
+  "explanation": "Escalation of commitment: The tendency to continue investing in a failing course of action because of previous investments. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g49-b",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "What does “Escalation of commitment” mean?",
+  "options": [
+   "The tendency to continue investing in a failing course of action because of previous investments",
+   "Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters",
+   "A personal disposition to act on one's decisions",
+   "In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour"
+  ],
+  "answer": 0,
+  "explanation": "Escalation of commitment: The tendency to continue investing in a failing course of action because of previous investments. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g65-a",
+  "chapter": 2,
+  "subunit": "2.3",
+  "type": "glossary",
+  "q": "Which term is best described as: “The knowledge, skills and experience that a person has acquired through education, training and work”?",
+  "options": [
+   "Human capital",
+   "Affordable loss",
+   "Personal Entrepreneurial Competencies (PECs)",
+   "Cognitive bias"
+  ],
+  "answer": 0,
+  "explanation": "Human capital: The knowledge, skills and experience that a person has acquired through education, training and work. See 2.3 Entrepreneurship Competency Development Programmes."
+ },
+ {
+  "id": "g65-b",
+  "chapter": 2,
+  "subunit": "2.3",
+  "type": "glossary",
+  "q": "What does “Human capital” mean?",
+  "options": [
+   "The knowledge, skills and experience that a person has acquired through education, training and work",
+   "A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns",
+   "Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters",
+   "A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions"
+  ],
+  "answer": 0,
+  "explanation": "Human capital: The knowledge, skills and experience that a person has acquired through education, training and work. See 2.3 Entrepreneurship Competency Development Programmes."
+ },
+ {
+  "id": "g95-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “In the Theory of Planned Behaviour, the perceived ease or difficulty of performing a behaviour”?",
+  "options": [
+   "Perceived behavioural control",
+   "Cognitive bias",
+   "Propensity to act",
+   "Self-efficacy"
+  ],
+  "answer": 0,
+  "explanation": "Perceived behavioural control: In the Theory of Planned Behaviour, the perceived ease or difficulty of performing a behaviour. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g95-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Perceived behavioural control” mean?",
+  "options": [
+   "In the Theory of Planned Behaviour, the perceived ease or difficulty of performing a behaviour",
+   "A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions",
+   "A personal disposition to act on one's decisions",
+   "A person's belief in his or her ability to perform specific tasks successfully"
+  ],
+  "answer": 0,
+  "explanation": "Perceived behavioural control: In the Theory of Planned Behaviour, the perceived ease or difficulty of performing a behaviour. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g96-a",
+  "chapter": 2,
+  "subunit": "2.3",
+  "type": "glossary",
+  "q": "Which term is best described as: “Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters”?",
+  "options": [
+   "Personal Entrepreneurial Competencies (PECs)",
+   "Push factors",
+   "Entrepreneurial Event Model",
+   "Affordable loss"
+  ],
+  "answer": 0,
+  "explanation": "Personal Entrepreneurial Competencies (PECs): Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters. See 2.3 Entrepreneurship Competency Development Programmes."
+ },
+ {
+  "id": "g96-b",
+  "chapter": 2,
+  "subunit": "2.3",
+  "type": "glossary",
+  "q": "What does “Personal Entrepreneurial Competencies (PECs)” mean?",
+  "options": [
+   "Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters",
+   "Negative circumstances, such as job loss, that push people into entrepreneurship",
+   "Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act",
+   "A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns"
+  ],
+  "answer": 0,
+  "explanation": "Personal Entrepreneurial Competencies (PECs): Ten behaviours identified in research as characteristic of successful entrepreneurs, grouped into achievement, planning and power clusters. See 2.3 Entrepreneurship Competency Development Programmes."
+ },
+ {
+  "id": "g99-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “A personal disposition to act on one's decisions”?",
+  "options": [
+   "Propensity to act",
+   "Escalation of commitment",
+   "Self-efficacy",
+   "Cognitive bias"
+  ],
+  "answer": 0,
+  "explanation": "Propensity to act: A personal disposition to act on one's decisions. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g99-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Propensity to act” mean?",
+  "options": [
+   "A personal disposition to act on one's decisions",
+   "The tendency to continue investing in a failing course of action because of previous investments",
+   "A person's belief in his or her ability to perform specific tasks successfully",
+   "A systematic error in thinking, such as overconfidence or escalation of commitment, that affects decisions"
+  ],
+  "answer": 0,
+  "explanation": "Propensity to act: A personal disposition to act on one's decisions. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g100-a",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “Positive forces, such as opportunities and offers, that attract people into entrepreneurship”?",
+  "options": [
+   "Pull factors",
+   "Subjective norms",
+   "Corporate entrepreneurship (intrapreneurship)",
+   "Entrepreneurial Event Model"
+  ],
+  "answer": 0,
+  "explanation": "Pull factors: Positive forces, such as opportunities and offers, that attract people into entrepreneurship. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g100-b",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "What does “Pull factors” mean?",
+  "options": [
+   "Positive forces, such as opportunities and offers, that attract people into entrepreneurship",
+   "In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour",
+   "Entrepreneurial activity within an established organisation",
+   "Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act"
+  ],
+  "answer": 0,
+  "explanation": "Pull factors: Positive forces, such as opportunities and offers, that attract people into entrepreneurship. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g101-a",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "Which term is best described as: “Negative circumstances, such as job loss, that push people into entrepreneurship”?",
+  "options": [
+   "Push factors",
+   "Corporate entrepreneurship (intrapreneurship)",
+   "Self-efficacy",
+   "Perceived behavioural control"
+  ],
+  "answer": 0,
+  "explanation": "Push factors: Negative circumstances, such as job loss, that push people into entrepreneurship. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g101-b",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "glossary",
+  "q": "What does “Push factors” mean?",
+  "options": [
+   "Negative circumstances, such as job loss, that push people into entrepreneurship",
+   "Entrepreneurial activity within an established organisation",
+   "A person's belief in his or her ability to perform specific tasks successfully",
+   "In the Theory of Planned Behaviour, the perceived ease or difficulty of performing a behaviour"
+  ],
+  "answer": 0,
+  "explanation": "Push factors: Negative circumstances, such as job loss, that push people into entrepreneurship. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "g105-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “A person's belief in his or her ability to perform specific tasks successfully”?",
+  "options": [
+   "Self-efficacy",
+   "Theory of Planned Behaviour",
+   "Push factors",
+   "Cognitive adaptability"
+  ],
+  "answer": 0,
+  "explanation": "Self-efficacy: A person's belief in his or her ability to perform specific tasks successfully. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g105-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Self-efficacy” mean?",
+  "options": [
+   "A person's belief in his or her ability to perform specific tasks successfully",
+   "Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control",
+   "Negative circumstances, such as job loss, that push people into entrepreneurship",
+   "The ability to be dynamic, flexible and self-regulating in one's thinking in response to changing conditions"
+  ],
+  "answer": 0,
+  "explanation": "Self-efficacy: A person's belief in his or her ability to perform specific tasks successfully. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g113-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour”?",
+  "options": [
+   "Subjective norms",
+   "Affordable loss",
+   "Escalation of commitment",
+   "Entrepreneurial Event Model"
+  ],
+  "answer": 0,
+  "explanation": "Subjective norms: In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g113-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Subjective norms” mean?",
+  "options": [
+   "In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour",
+   "A decision principle in effectuation by which entrepreneurs commit only what they can afford to lose, rather than calculating expected returns",
+   "The tendency to continue investing in a failing course of action because of previous investments",
+   "Shapero and Sokol's model explaining venture formation through perceived desirability, perceived feasibility and propensity to act"
+  ],
+  "answer": 0,
+  "explanation": "Subjective norms: In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g117-a",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "Which term is best described as: “Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control”?",
+  "options": [
+   "Theory of Planned Behaviour",
+   "Entrepreneurship Development Programme (EDP)",
+   "Subjective norms",
+   "Propensity to act"
+  ],
+  "answer": 0,
+  "explanation": "Theory of Planned Behaviour: Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "g117-b",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "glossary",
+  "q": "What does “Theory of Planned Behaviour” mean?",
+  "options": [
+   "Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control",
+   "A planned programme to develop entrepreneurial motivation, knowledge and skills among potential entrepreneurs",
+   "In the Theory of Planned Behaviour, the perceived social pressure to perform or not perform a behaviour",
+   "A personal disposition to act on one's decisions"
+  ],
+  "answer": 0,
+  "explanation": "Theory of Planned Behaviour: Ajzen's theory that intention is determined by attitude, subjective norms and perceived behavioural control. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t4-0",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Develop visions, goals and action plans”",
+  "options": [
+   "Stay within your job description",
+   "Do not fail",
+   "Stay within your turf",
+   "Do not take initiative; wait for instructions"
+  ],
+  "answer": 0,
+  "explanation": "Stay within your job description: Develop visions, goals and action plans. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t4-1",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Be rewarded for actions taken”",
+  "options": [
+   "Follow instructions and procedures",
+   "Do not fail",
+   "Do not take initiative; wait for instructions",
+   "Protect your back"
+  ],
+  "answer": 0,
+  "explanation": "Follow instructions and procedures: Be rewarded for actions taken. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t4-2",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Suggest, try and experiment”",
+  "options": [
+   "Do not make mistakes",
+   "Stay within your job description",
+   "Do not take initiative; wait for instructions",
+   "Do not fail"
+  ],
+  "answer": 0,
+  "explanation": "Do not make mistakes: Suggest, try and experiment. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t4-3",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Create and develop regardless of area”",
+  "options": [
+   "Do not fail",
+   "Do not take initiative; wait for instructions",
+   "Do not make mistakes",
+   "Follow instructions and procedures"
+  ],
+  "answer": 0,
+  "explanation": "Do not fail: Create and develop regardless of area. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t4-4",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Take responsibility and ownership”",
+  "options": [
+   "Do not take initiative; wait for instructions",
+   "Follow instructions and procedures",
+   "Stay within your job description",
+   "Stay within your turf"
+  ],
+  "answer": 0,
+  "explanation": "Do not take initiative; wait for instructions: Take responsibility and ownership. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t4-5",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Cross boundaries and collaborate”",
+  "options": [
+   "Stay within your turf",
+   "Follow instructions and procedures",
+   "Do not fail",
+   "Protect your back"
+  ],
+  "answer": 0,
+  "explanation": "Stay within your turf: Cross boundaries and collaborate. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t4-6",
+  "chapter": 2,
+  "subunit": "2.5",
+  "type": "table",
+  "q": "In Establishing Corporate Entrepreneurship in Organisation (2.5), traditional managerial culture versus entrepreneurial culture: which traditional managerial culture is described below?\nEntrepreneurial culture: “Share credit and learn from failure”",
+  "options": [
+   "Protect your back",
+   "Stay within your job description",
+   "Do not take initiative; wait for instructions",
+   "Stay within your turf"
+  ],
+  "answer": 0,
+  "explanation": "Protect your back: Share credit and learn from failure. See 2.5 Establishing Corporate Entrepreneurship in Organisation."
+ },
+ {
+  "id": "t5-0",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Need for achievement, risk tolerance, locus of control, self-efficacy, creativity, age, gender”",
+  "options": [
+   "Personal",
+   "Economic",
+   "Industry-specific",
+   "Educational"
+  ],
+  "answer": 0,
+  "explanation": "Personal: Need for achievement, risk tolerance, locus of control, self-efficacy, creativity, age, gender. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t5-1",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Entrepreneurship courses, business plan competitions, internships, practical projects”",
+  "options": [
+   "Educational",
+   "Family",
+   "Industry-specific",
+   "Personal"
+  ],
+  "answer": 0,
+  "explanation": "Educational: Entrepreneurship courses, business plan competitions, internships, practical projects. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t5-2",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Family business background, parental support, inheritance of property”",
+  "options": [
+   "Family",
+   "Institutional",
+   "Industry-specific",
+   "Economic"
+  ],
+  "answer": 0,
+  "explanation": "Family: Family business background, parental support, inheritance of property. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t5-3",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Status of entrepreneurs, attitude to failure, role models, peer networks”",
+  "options": [
+   "Social and cultural",
+   "Economic",
+   "Educational",
+   "Industry-specific"
+  ],
+  "answer": 0,
+  "explanation": "Social and cultural: Status of entrepreneurs, attitude to failure, role models, peer networks. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t5-4",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Employment alternatives, income levels, access to finance, market growth”",
+  "options": [
+   "Economic",
+   "Industry-specific",
+   "Institutional",
+   "Family"
+  ],
+  "answer": 0,
+  "explanation": "Economic: Employment alternatives, income levels, access to finance, market growth. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t5-5",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Government policies, regulations, infrastructure, incubators”",
+  "options": [
+   "Institutional",
+   "Industry-specific",
+   "Family",
+   "Personal"
+  ],
+  "answer": 0,
+  "explanation": "Institutional: Government policies, regulations, infrastructure, incubators. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t5-6",
+  "chapter": 2,
+  "subunit": "2.2",
+  "type": "table",
+  "q": "In Developing Entrepreneurial Intentions (2.2), factors that influence entrepreneurial intentions: which category is described below?\nFactors: “Growth of tourism, ease of entry, availability of suppliers and skilled labour”",
+  "options": [
+   "Industry-specific",
+   "Social and cultural",
+   "Institutional",
+   "Educational"
+  ],
+  "answer": 0,
+  "explanation": "Industry-specific: Growth of tourism, ease of entry, availability of suppliers and skilled labour. See 2.2 Developing Entrepreneurial Intentions."
+ },
+ {
+  "id": "t6-0",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "table",
+  "q": "In Entrepreneurial Decision-Making Process (2.1), common cognitive biases in entrepreneurial decisions: which bias is described below?\nMeaning: “Overestimating one's knowledge or chances of success”",
+  "options": [
+   "Overconfidence",
+   "Planning fallacy",
+   "Confirmation bias",
+   "Representativeness"
+  ],
+  "answer": 0,
+  "explanation": "Overconfidence: Overestimating one's knowledge or chances of success. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "t6-1",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "table",
+  "q": "In Entrepreneurial Decision-Making Process (2.1), common cognitive biases in entrepreneurial decisions: which bias is described below?\nMeaning: “Drawing conclusions from small or unrepresentative samples”",
+  "options": [
+   "Representativeness",
+   "Escalation of commitment",
+   "Overconfidence",
+   "Illusion of control"
+  ],
+  "answer": 0,
+  "explanation": "Representativeness: Drawing conclusions from small or unrepresentative samples. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "t6-2",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "table",
+  "q": "In Entrepreneurial Decision-Making Process (2.1), common cognitive biases in entrepreneurial decisions: which bias is described below?\nMeaning: “Believing that one controls outcomes that are actually influenced by chance”",
+  "options": [
+   "Illusion of control",
+   "Representativeness",
+   "Planning fallacy",
+   "Overconfidence"
+  ],
+  "answer": 0,
+  "explanation": "Illusion of control: Believing that one controls outcomes that are actually influenced by chance. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "t6-3",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "table",
+  "q": "In Entrepreneurial Decision-Making Process (2.1), common cognitive biases in entrepreneurial decisions: which bias is described below?\nMeaning: “Continuing to invest in a failing project because of past investment”",
+  "options": [
+   "Escalation of commitment",
+   "Confirmation bias",
+   "Representativeness",
+   "Planning fallacy"
+  ],
+  "answer": 0,
+  "explanation": "Escalation of commitment: Continuing to invest in a failing project because of past investment. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "t6-4",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "table",
+  "q": "In Entrepreneurial Decision-Making Process (2.1), common cognitive biases in entrepreneurial decisions: which bias is described below?\nMeaning: “Seeking information that supports existing beliefs”",
+  "options": [
+   "Confirmation bias",
+   "Escalation of commitment",
+   "Illusion of control",
+   "Planning fallacy"
+  ],
+  "answer": 0,
+  "explanation": "Confirmation bias: Seeking information that supports existing beliefs. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "t6-5",
+  "chapter": 2,
+  "subunit": "2.1",
+  "type": "table",
+  "q": "In Entrepreneurial Decision-Making Process (2.1), common cognitive biases in entrepreneurial decisions: which bias is described below?\nMeaning: “Underestimating time and cost of tasks”",
+  "options": [
+   "Planning fallacy",
+   "Illusion of control",
+   "Representativeness",
+   "Escalation of commitment"
+  ],
+  "answer": 0,
+  "explanation": "Planning fallacy: Underestimating time and cost of tasks. See 2.1 Entrepreneurial Decision-Making Process."
+ },
+ {
+  "id": "a2-0",
+  "subunit": "2.1",
+  "q": "In Hisrich's model, the decision to start a venture begins with:",
+  "options": [
+   "A change from the present lifestyle",
+   "Writing the business plan",
+   "Registering the company",
+   "Hiring staff"
+  ],
+  "answer": 0,
+  "explanation": "A lifestyle change, triggered by push or pull factors, starts the process. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-1",
+  "subunit": "2.1",
+  "q": "Losing a job or being frustrated at work is an example of:",
+  "options": [
+   "Negative displacement (push factor)",
+   "Positive pull",
+   "Corporate entrepreneurship",
+   "Market scope"
+  ],
+  "answer": 0,
+  "explanation": "Negative displacements push people towards entrepreneurship. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-2",
+  "subunit": "2.1",
+  "q": "An investor offering to partner on a new café is an example of:",
+  "options": [
+   "A positive pull factor",
+   "A negative displacement",
+   "A barrier to entry",
+   "A risk reduction strategy"
+  ],
+  "answer": 0,
+  "explanation": "Positive pulls attract people into entrepreneurship. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-3",
+  "subunit": "2.1",
+  "q": "Desirability of new venture formation is influenced by:",
+  "options": [
+   "Culture, subculture, family, teachers and peers",
+   "Only bank interest rates",
+   "Only government licences",
+   "Only the stock market"
+  ],
+  "answer": 0,
+  "explanation": "Social influences shape whether starting a business seems desirable. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-4",
+  "subunit": "2.1",
+  "q": "Possibility of new venture formation is influenced by:",
+  "options": [
+   "Government, background, marketing, role models and finance",
+   "Only personal hobbies",
+   "Only weather",
+   "Only religion"
+  ],
+  "answer": 0,
+  "explanation": "Feasibility depends on support, skills, markets and money. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-5",
+  "subunit": "2.1",
+  "q": "A returnee from Gulf employment using savings to open a homestay illustrates:",
+  "options": [
+   "Push and pull factors combining in the entrepreneurial decision",
+   "Corporate entrepreneurship",
+   "Licensing",
+   "Late-mover advantage"
+  ],
+  "answer": 0,
+  "explanation": "Migration experience, savings and opportunity together trigger the decision. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-6",
+  "subunit": "2.1",
+  "q": "Which is a step in the entrepreneurial decision-making process?",
+  "options": [
+   "Recognising the opportunity and gathering information",
+   "Paying dividends",
+   "Auditing accounts",
+   "Filing annual returns"
+  ],
+  "answer": 0,
+  "explanation": "Decision-making moves from recognising an opportunity to evaluating and acting. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-7",
+  "subunit": "2.1",
+  "q": "Entrepreneurs often decide with incomplete information because:",
+  "options": [
+   "Waiting for full information may close the window of opportunity",
+   "They dislike data",
+   "Information is illegal to collect",
+   "Banks forbid research"
+  ],
+  "answer": 0,
+  "explanation": "Speed matters when opportunities are time-limited. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-8",
+  "subunit": "2.1",
+  "q": "Heuristics in entrepreneurial decision-making are:",
+  "options": [
+   "Mental shortcuts used to decide quickly under uncertainty",
+   "Accounting standards",
+   "Legal procedures",
+   "Tax rules"
+  ],
+  "answer": 0,
+  "explanation": "Heuristics help speed but can introduce biases. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-9",
+  "subunit": "2.1",
+  "q": "Overconfidence bias can lead an entrepreneur to:",
+  "options": [
+   "Underestimate risks and overestimate demand",
+   "Avoid all risks",
+   "Hire too many accountants",
+   "Refuse to start any business"
+  ],
+  "answer": 0,
+  "explanation": "Biases affect judgement under uncertainty. See 2.1 Entrepreneurial Decision-Making Process.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-10",
+  "subunit": "2.2",
+  "q": "Entrepreneurial intention is:",
+  "options": [
+   "A person's conscious plan to start a business in the future",
+   "The legal registration of a company",
+   "The profit of a firm",
+   "A government subsidy"
+  ],
+  "answer": 0,
+  "explanation": "Intentions predict whether someone will act entrepreneurially. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-11",
+  "subunit": "2.2",
+  "q": "In Ajzen's Theory of Planned Behaviour, intention is shaped by attitude, subjective norms and:",
+  "options": [
+   "Perceived behavioural control",
+   "Market share",
+   "Interest rates",
+   "Organisational structure"
+  ],
+  "answer": 0,
+  "explanation": "Perceived control (feasibility) is the third antecedent. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-12",
+  "subunit": "2.2",
+  "q": "Self-efficacy refers to:",
+  "options": [
+   "A person's belief in their ability to perform a task successfully",
+   "The efficiency of a hotel",
+   "A type of tax",
+   "A marketing channel"
+  ],
+  "answer": 0,
+  "explanation": "High self-efficacy strengthens entrepreneurial intention. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-13",
+  "subunit": "2.2",
+  "q": "Shapero's entrepreneurial event model emphasises perceived desirability, perceived feasibility and:",
+  "options": [
+   "Propensity to act",
+   "Market capitalisation",
+   "Inflation",
+   "Brand equity"
+  ],
+  "answer": 0,
+  "explanation": "Propensity to act turns intention into action. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-14",
+  "subunit": "2.2",
+  "q": "An entrepreneurship course in a BHM programme mainly strengthens intentions by:",
+  "options": [
+   "Increasing knowledge and self-efficacy",
+   "Guaranteeing funding",
+   "Removing all risk",
+   "Registering students' companies"
+  ],
+  "answer": 0,
+  "explanation": "Education raises perceived feasibility. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-15",
+  "subunit": "2.2",
+  "q": "Role models influence entrepreneurial intention because they:",
+  "options": [
+   "Show that starting a business is possible and desirable",
+   "Provide free loans",
+   "Remove legal requirements",
+   "Guarantee customers"
+  ],
+  "answer": 0,
+  "explanation": "Seeing others succeed raises desirability and feasibility. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-16",
+  "subunit": "2.2",
+  "q": "Which is a situational factor that can trigger entrepreneurial intention?",
+  "options": [
+   "A new airport opening near one's hometown",
+   "Personal height",
+   "Blood group",
+   "Favourite colour"
+  ],
+  "answer": 0,
+  "explanation": "Environmental changes create opportunities that prompt intentions. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-17",
+  "subunit": "2.2",
+  "q": "Family business background tends to:",
+  "options": [
+   "Increase entrepreneurial intention through exposure and support",
+   "Always prevent entrepreneurship",
+   "Have no effect at all",
+   "Make a person ineligible for loans"
+  ],
+  "answer": 0,
+  "explanation": "Children of business owners often show stronger intentions. See 2.2 Developing Entrepreneurial Intentions.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-18",
+  "subunit": "2.3",
+  "q": "An Entrepreneurship Development Programme (EDP) aims to:",
+  "options": [
+   "Develop entrepreneurial competencies and help participants start ventures",
+   "Train only accountants",
+   "Replace university education",
+   "Collect taxes"
+  ],
+  "answer": 0,
+  "explanation": "EDPs build motivation, skills and support for new ventures. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-19",
+  "subunit": "2.3",
+  "q": "Which is a typical phase of an EDP?",
+  "options": [
+   "Pre-training, training and post-training follow-up",
+   "Audit, tax and dividend",
+   "Import, export and re-export",
+   "Merger, acquisition and divestment"
+  ],
+  "answer": 0,
+  "explanation": "EDPs commonly run in three phases. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-20",
+  "subunit": "2.3",
+  "q": "Post-training support in an EDP usually includes:",
+  "options": [
+   "Help with finance, registration and mentoring",
+   "Only a certificate",
+   "Closing the business",
+   "Selling the business plan"
+  ],
+  "answer": 0,
+  "explanation": "Follow-up support turns training into actual ventures. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-21",
+  "subunit": "2.3",
+  "q": "Achievement motivation training in EDPs is linked to the work of:",
+  "options": [
+   "David McClelland",
+   "Henry Fayol",
+   "Adam Smith",
+   "Michael Porter"
+  ],
+  "answer": 0,
+  "explanation": "McClelland linked need for achievement to entrepreneurship. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-22",
+  "subunit": "2.3",
+  "q": "Which Nepali institution provides entrepreneurship training and start-up loan support?",
+  "options": [
+   "IEDI (Industrial Enterprise Development Institute)",
+   "Nepal Rastra Bank's printing office",
+   "Supreme Court",
+   "Election Commission"
+  ],
+  "answer": 0,
+  "explanation": "IEDI runs EDPs and channels start-up enterprise loans. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-23",
+  "subunit": "2.3",
+  "q": "A competency in entrepreneurship refers to:",
+  "options": [
+   "An underlying characteristic such as initiative or persistence that leads to effective performance",
+   "A tax exemption",
+   "A type of company",
+   "A loan instrument"
+  ],
+  "answer": 0,
+  "explanation": "Competencies combine knowledge, skills and traits. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-24",
+  "subunit": "2.3",
+  "q": "Which is an entrepreneurial competency?",
+  "options": [
+   "Opportunity seeking",
+   "Seniority",
+   "Job security",
+   "Fixed salary"
+  ],
+  "answer": 0,
+  "explanation": "Opportunity seeking and initiative are core competencies. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-25",
+  "subunit": "2.3",
+  "q": "Problems of EDPs in Nepal often include:",
+  "options": [
+   "Weak follow-up and limited access to finance after training",
+   "Too much funding for every trainee",
+   "No interest from youth at all",
+   "Mandatory success for all participants"
+  ],
+  "answer": 0,
+  "explanation": "Training without follow-up support rarely produces ventures. See 2.3 Entrepreneurship Competency Development Programmes.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-26",
+  "subunit": "2.4",
+  "q": "Stevenson describes the entrepreneur's strategic orientation as driven by:",
+  "options": [
+   "Perception of opportunity",
+   "Resources currently controlled",
+   "Seniority",
+   "Annual budget cycles"
+  ],
+  "answer": 0,
+  "explanation": "Managers start from resources; entrepreneurs start from opportunities. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-27",
+  "subunit": "2.4",
+  "q": "Managers typically commit resources:",
+  "options": [
+   "Once, in large amounts, after full analysis",
+   "In small stages with minimal exposure",
+   "Without any analysis",
+   "Only from personal savings"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurs prefer staged, multi-step commitment. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-28",
+  "subunit": "2.4",
+  "q": "Entrepreneurs prefer to control resources by:",
+  "options": [
+   "Using or renting others' resources",
+   "Owning everything",
+   "Avoiding all partners",
+   "Never borrowing"
+  ],
+  "answer": 0,
+  "explanation": "Bootstrapping and renting reduce investment and risk. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-29",
+  "subunit": "2.4",
+  "q": "The management structure of an entrepreneurial firm is usually:",
+  "options": [
+   "Flat with informal networks",
+   "Tall and hierarchical",
+   "Military-style command",
+   "Fixed for decades"
+  ],
+  "answer": 0,
+  "explanation": "Flat structures support speed and flexibility. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-30",
+  "subunit": "2.4",
+  "q": "Entrepreneurial reward philosophy is based on:",
+  "options": [
+   "Value creation and team performance",
+   "Seniority only",
+   "Responsibility for resources only",
+   "Fixed salary regardless of results"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurial firms reward value created. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-31",
+  "subunit": "2.4",
+  "q": "Which is a managerial function rather than an entrepreneurial one?",
+  "options": [
+   "Controlling day-to-day operations against budgets",
+   "Recognising a new opportunity",
+   "Bearing the risk of a new venture",
+   "Introducing an innovation"
+  ],
+  "answer": 0,
+  "explanation": "Control is a classic managerial function. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-32",
+  "subunit": "2.4",
+  "q": "As a hotel grows, its founder often needs to:",
+  "options": [
+   "Shift from doing everything to delegating and building systems",
+   "Stop all planning",
+   "Avoid hiring managers",
+   "Stop innovating forever"
+  ],
+  "answer": 0,
+  "explanation": "Growth requires managerial as well as entrepreneurial skills. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-33",
+  "subunit": "2.4",
+  "q": "Commitment to opportunity for an entrepreneur is typically:",
+  "options": [
+   "Revolutionary and of short duration",
+   "Evolutionary and of long duration",
+   "Never made",
+   "Delegated to the government"
+  ],
+  "answer": 0,
+  "explanation": "Entrepreneurs act quickly on opportunities. See 2.4 Managerial versus Entrepreneurial Decision Making.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-34",
+  "subunit": "2.5",
+  "q": "Corporate entrepreneurship is:",
+  "options": [
+   "Entrepreneurial action within an existing organisation",
+   "Starting a business alone from home",
+   "A government policy",
+   "Closing a business"
+  ],
+  "answer": 0,
+  "explanation": "Also called intrapreneurship. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-35",
+  "subunit": "2.5",
+  "q": "An employee who develops a new venture inside her employer's hotel is called:",
+  "options": [
+   "An intrapreneur",
+   "A franchisee",
+   "A licensor",
+   "A sole trader"
+  ],
+  "answer": 0,
+  "explanation": "Intrapreneurs innovate within organisations. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-36",
+  "subunit": "2.5",
+  "q": "Which supports an intrapreneurial climate?",
+  "options": [
+   "Top-management support and tolerance of failure",
+   "Punishing every mistake",
+   "Rigid rules for every task",
+   "Removing all budgets for new ideas"
+  ],
+  "answer": 0,
+  "explanation": "Support, resources and tolerance of failure encourage intrapreneurship. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-37",
+  "subunit": "2.5",
+  "q": "A key barrier to corporate entrepreneurship is:",
+  "options": [
+   "Bureaucracy and resistance to change",
+   "Too much autonomy",
+   "Excess innovation budgets",
+   "Lack of managers"
+  ],
+  "answer": 0,
+  "explanation": "Rules and risk aversion stifle new ideas. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-38",
+  "subunit": "2.5",
+  "q": "Why is corporate entrepreneurship important for hotels?",
+  "options": [
+   "It helps them develop new services and stay competitive",
+   "It removes the need for guests",
+   "It guarantees no competition",
+   "It avoids all taxes"
+  ],
+  "answer": 0,
+  "explanation": "Established hotels must keep innovating to survive. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-39",
+  "subunit": "2.5",
+  "q": "Cross-functional teams help corporate entrepreneurship because they:",
+  "options": [
+   "Combine different skills and perspectives on new ideas",
+   "Increase hierarchy",
+   "Remove accountability",
+   "Slow down every decision"
+  ],
+  "answer": 0,
+  "explanation": "Mixed teams generate and implement ideas faster. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-40",
+  "subunit": "2.5",
+  "q": "A hotel chef launching a cloud-kitchen brand using the hotel kitchen is an example of:",
+  "options": [
+   "Corporate entrepreneurship",
+   "Exporting",
+   "Franchising out",
+   "Liquidation"
+  ],
+  "answer": 0,
+  "explanation": "New venture inside an existing firm. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-41",
+  "subunit": "2.5",
+  "q": "Rewards that encourage intrapreneurs include:",
+  "options": [
+   "Recognition, profit-sharing and autonomy",
+   "Demotion after failure",
+   "Fixed pay with no recognition",
+   "Removal from projects"
+  ],
+  "answer": 0,
+  "explanation": "Appropriate rewards motivate innovation. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-42",
+  "subunit": "2.5",
+  "q": "The first step in establishing corporate entrepreneurship is often to:",
+  "options": [
+   "Secure commitment from top management",
+   "Fire existing staff",
+   "Sell the company",
+   "Freeze all budgets"
+  ],
+  "answer": 0,
+  "explanation": "Leadership commitment sets the climate. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ },
+ {
+  "id": "a2-43",
+  "subunit": "2.5",
+  "q": "Which characteristic best describes an intrapreneur?",
+  "options": [
+   "Visionary and action-oriented within the organisation's resources",
+   "Interested only in job security",
+   "Avoids all change",
+   "Works only on routine tasks"
+  ],
+  "answer": 0,
+  "explanation": "Intrapreneurs combine vision with action. See 2.5 Establishing Corporate Entrepreneurship in Organisation.",
+  "type": "authored",
+  "chapter": 2
+ }
+]

@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FeasibilityCalculator from '../../islands/FeasibilityCalculator';
+---
+<BaseLayout title="Hospitality Feasibility & Unit Economics Simulator" description="Estimate annual revenue, RevPAR, gross operating profit, break-even occupancy and payback for a Nepali glamping site, ski lodge or eco-lodge, with a 3-year cash flow chart." wide>
+  <div class="px-4 sm:px-6">
+    <header class="mt-8 max-w-3xl">
+      <p class="eyebrow">Tool 3</p>
+      <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Feasibility & unit economics simulator</h1>
+      <p class="mt-2 text-muted">Choose a preset from the Nepal cases or enter your own figures. Results update as you type. Supports Sections 7.4 (financial plan) and 3.4 (risk reduction).</p>
+    </header>
+    <div class="mt-6"><FeasibilityCalculator client:load /></div>
+  </div>
+</BaseLayout>

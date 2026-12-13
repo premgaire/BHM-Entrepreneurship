@@ -1,0 +1,65 @@
+---
+import { getCollection, render } from 'astro:content';
+import BookLayout from '../../layouts/BookLayout.astro';
+import CaseLinks from '../../components/CaseLinks.astro';
+import HimalayaScene from '../../components/HimalayaScene.astro';
+import { chapters, getChapter } from '../../lib/book';
+import { casesForChapter } from '../../data/cases';
+import { questionsForChapter } from '../../lib/past-questions';
+import { url } from '../../config/site';
+
+export async function getStaticPaths() {
+  const all = await getCollection('book', (e) => e.data.order === 0 || e.data.order === 999);
+  return chapters.map((c) => ({
+    params: { n: String(c.number) },
+    props: {
+      intro: all.find((e) => e.data.chapter === c.number && e.data.order === 0)!,
+      end: all.find((e) => e.data.chapter === c.number && e.data.order === 999)!,
+    },
+  }));
+}
+const { intro, end } = Astro.props;
+const chapter = getChapter(intro.data.chapter);
+const { Content: Intro, headings: h1 } = await render(intro);
+const { Content: End, headings: h2 } = await render(end);
+const cases = casesForChapter(chapter.number);
+const pq = questionsForChapter(chapter.number);
+const headings = [{ depth: 2, slug: 'contents', text: 'Sections in this chapter' }, ...h1, ...h2];
+---
+<BookLayout
+  title={`Chapter ${chapter.number}: ${chapter.title}`}
+  description={`MGT 312 BHM Chapter ${chapter.number}, ${chapter.title}: learning objectives, opening case, ${chapter.subunits.length} sections, summary, key terms, review questions and PU exam answers.`}
+  chapter={chapter.number}
+  progressKey={`chapter-${chapter.number}`}
+  headings={headings}
+  crumbs={[{ label: `Chapter ${chapter.number}` }]}
+>
+  <header slot="header" class="relative mb-8 mt-5 overflow-hidden rounded-2xl bg-[#1D1830] px-6 pb-20 pt-8 text-cream">
+    <HimalayaScene variant="hero" class="hero-scene" id="chapter" skyHeight={140} stretch />
+    <p class="text-xs font-bold uppercase tracking-[0.16em] relative text-[#FFD891]">Chapter {chapter.number}{chapter.hours ? ` · ${chapter.hours} teaching hours` : ''}</p>
+    <h1 class="text-on-scene relative mt-2 font-serif text-3xl font-semibold leading-tight sm:text-4xl">{chapter.title}</h1>
+    <div class="relative mt-5 flex flex-wrap gap-2 text-sm">
+      <a href={url(chapter.subunits[0].url)} class="btn btn-accent">Start reading {chapter.subunits[0].code}</a>
+      <a href={url(`/quizzes/chapter-${chapter.number}/`)} class="btn border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20">Take the chapter quiz</a>
+      <span class="chip !bg-white/10 !text-cream">{pq.length} PU past questions</span>
+    </div>
+  </header>
+  <div class="book-prose"><Intro /></div>
+
+  <section class="not-prose my-10" aria-labelledby="contents">
+    <h2 id="contents" class="font-sans text-xl font-semibold text-dusk">Sections in this chapter</h2>
+    <ol class="mt-4 grid gap-2 sm:grid-cols-2">
+      {chapter.subunits.map((s) => (
+        <li>
+          <a href={url(s.url)} class="card flex items-start gap-3 p-4 hover:border-dusk">
+            <span class="font-mono text-sm font-bold text-ember-dark">{s.code}</span>
+            <span class="font-serif leading-snug">{s.title}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <CaseLinks items={cases} heading={`Nepal venture cases in Chapter ${chapter.number}`} />
+  <div class="book-prose"><End /></div>
+</BookLayout>

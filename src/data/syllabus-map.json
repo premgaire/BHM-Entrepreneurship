@@ -1,0 +1,439 @@
+{
+  "course": {
+    "code": "MGT 312",
+    "title": "Fundamentals of Entrepreneurship",
+    "programme": "BHM",
+    "university": "Pokhara University",
+    "semester": "V",
+    "totalPeriods": 48,
+    "fullMarks": 100,
+    "passMarks": 45
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "slug": "chapter-1",
+      "title": "Entrepreneurship and Social Entrepreneurship",
+      "kind": "core",
+      "hours": 11,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Chapter 1_ Entrepreneurship and Social Entrepreneurship (with Emerging Issues).pptx"
+      },
+      "subunits": [
+        {
+          "code": "1.1",
+          "title": "Nature and Development of Entrepreneurship",
+          "slug": "nature-and-development-of-entrepreneurship",
+          "url": "/chapter-1/nature-and-development-of-entrepreneurship/"
+        },
+        {
+          "code": "1.2",
+          "title": "Entrepreneurial Process",
+          "slug": "entrepreneurial-process",
+          "url": "/chapter-1/entrepreneurial-process/"
+        },
+        {
+          "code": "1.3",
+          "title": "Ethics and Responsibilities of Entrepreneurs",
+          "slug": "ethics-and-responsibilities-of-entrepreneurs",
+          "url": "/chapter-1/ethics-and-responsibilities-of-entrepreneurs/",
+          "mergedFrom": {
+            "source": "Unit 8_ Emerging Issues in Entrepreneurship.pptx",
+            "adds": "Emerging issues framing: entrepreneurs judged beyond profit on people, communities and planet (slide 4)."
+          }
+        },
+        {
+          "code": "1.4",
+          "title": "Role of Entrepreneurship in Economic Development of Nepal",
+          "slug": "role-of-entrepreneurship-in-economic-development-of-nepal",
+          "url": "/chapter-1/role-of-entrepreneurship-in-economic-development-of-nepal/"
+        },
+        {
+          "code": "1.5",
+          "title": "Social Entrepreneurship",
+          "slug": "social-entrepreneurship",
+          "url": "/chapter-1/social-entrepreneurship/",
+          "mergedFrom": {
+            "source": "Unit 8_ Emerging Issues in Entrepreneurship.pptx",
+            "adds": "Social entrepreneurship models in hospitality (training cafés, community lodges, responsible trekking, waste partnerships) and the Social Enterprises in Nepal table, e.g. Khaalisisi, Teach For Nepal (slides 7-8)."
+          }
+        },
+        {
+          "code": "1.6",
+          "title": "Women Entrepreneurship",
+          "slug": "women-entrepreneurship",
+          "url": "/chapter-1/women-entrepreneurship/",
+          "mergedFrom": {
+            "source": "Unit 8_ Emerging Issues in Entrepreneurship.pptx",
+            "adds": "Only the support measures not already in the textbook, e.g. safe workplaces and shared family responsibilities (slide 12). The 3 Sisters case and FWEAN are already in Draft 2."
+          }
+        },
+        {
+          "code": "1.7",
+          "title": "Minority Entrepreneurship",
+          "slug": "minority-entrepreneurship",
+          "url": "/chapter-1/minority-entrepreneurship/",
+          "mergedFrom": {
+            "source": "Unit 8_ Emerging Issues in Entrepreneurship.pptx",
+            "adds": "The 51%-ownership definition, why minority entrepreneurship matters (Dhaka, Lokta, Tharu crafts) and minority entrepreneurship in tourism (slides 15-17)."
+          }
+        },
+        {
+          "code": "1.8",
+          "title": "Social Enterprise and Social Innovation",
+          "slug": "social-enterprise-and-social-innovation",
+          "url": "/chapter-1/social-enterprise-and-social-innovation/",
+          "note": "PU syllabus lists 'Social entrepreneurship' twice (1.5 and 1.8). Following the textbook, 1.8 is 'Social Enterprise and Social Innovation' (matches General Objective 2)."
+        },
+        {
+          "code": "1.9",
+          "title": "Rural Entrepreneurship",
+          "slug": "rural-entrepreneurship",
+          "url": "/chapter-1/rural-entrepreneurship/"
+        },
+        {
+          "code": "1.10",
+          "title": "Green Entrepreneurship",
+          "slug": "green-entrepreneurship",
+          "url": "/chapter-1/green-entrepreneurship/",
+          "mergedFrom": {
+            "source": "Unit 8_ Emerging Issues in Entrepreneurship.pptx",
+            "adds": "Environmental issues in hospitality, eco-efficiency (WBCSD 1992), the hotel eco-efficiency measures table, and ecopreneurship with types of ecopreneurs (slides 19-22). Answers PU Fall 2024 Q10."
+          }
+        }
+      ],
+      "note": "The Unit 8 deck (Emerging Issues) is merged into this chapter. Only material not already in Draft 2 is added; its group discussion and five questions go into Practical Activities and Review Questions."
+    },
+    {
+      "number": 2,
+      "slug": "chapter-2",
+      "title": "Entrepreneurial Intentions",
+      "kind": "core",
+      "hours": 6,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Unit 2_ Entrepreneurial Intentions.pptx"
+      },
+      "subunits": [
+        {
+          "code": "2.1",
+          "title": "Entrepreneurial Decision-Making Process",
+          "slug": "entrepreneurial-decision-making-process",
+          "url": "/chapter-2/entrepreneurial-decision-making-process/"
+        },
+        {
+          "code": "2.2",
+          "title": "Developing Entrepreneurial Intentions",
+          "slug": "developing-entrepreneurial-intentions",
+          "url": "/chapter-2/developing-entrepreneurial-intentions/"
+        },
+        {
+          "code": "2.3",
+          "title": "Entrepreneurship Competency Development Programmes",
+          "slug": "entrepreneurship-competency-development-programmes",
+          "url": "/chapter-2/entrepreneurship-competency-development-programmes/",
+          "note": "Syllabus text reads 'Entrepreneurship competency development of a manager programs'; textbook title used."
+        },
+        {
+          "code": "2.4",
+          "title": "Managerial versus Entrepreneurial Decision Making",
+          "slug": "managerial-versus-entrepreneurial-decision-making",
+          "url": "/chapter-2/managerial-versus-entrepreneurial-decision-making/"
+        },
+        {
+          "code": "2.5",
+          "title": "Establishing Corporate Entrepreneurship in Organisation",
+          "slug": "corporate-entrepreneurship",
+          "url": "/chapter-2/corporate-entrepreneurship/"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "slug": "chapter-3",
+      "title": "Entrepreneurial Strategy",
+      "kind": "core",
+      "hours": 3,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Unit 3_ Entrepreneurial Strategy.pptx"
+      },
+      "subunits": [
+        {
+          "code": "3.1",
+          "title": "New Entry",
+          "slug": "new-entry",
+          "url": "/chapter-3/new-entry/"
+        },
+        {
+          "code": "3.2",
+          "title": "Generation of New Entry Opportunity",
+          "slug": "generation-of-new-entry-opportunity",
+          "url": "/chapter-3/generation-of-new-entry-opportunity/"
+        },
+        {
+          "code": "3.3",
+          "title": "Entry Strategy for New Entry Exploitation",
+          "slug": "entry-strategy-for-new-entry-exploitation",
+          "url": "/chapter-3/entry-strategy-for-new-entry-exploitation/"
+        },
+        {
+          "code": "3.4",
+          "title": "Risk Reduction Strategy for New Entry Exploitation",
+          "slug": "risk-reduction-strategy-for-new-entry-exploitation",
+          "url": "/chapter-3/risk-reduction-strategy-for-new-entry-exploitation/"
+        },
+        {
+          "code": "3.5",
+          "title": "Entrepreneurial Strategies in the Hospitality Industry",
+          "slug": "entrepreneurial-strategies-in-hospitality",
+          "url": "/chapter-3/entrepreneurial-strategies-in-hospitality/"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "chapter-4",
+      "title": "Creativity and Business Idea",
+      "kind": "core",
+      "hours": 6,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Unit 4_ Creativity and Business Idea.pptx"
+      },
+      "subunits": [
+        {
+          "code": "4.1",
+          "title": "Concept of Creativity",
+          "slug": "concept-of-creativity",
+          "url": "/chapter-4/concept-of-creativity/"
+        },
+        {
+          "code": "4.2",
+          "title": "Creativity Process",
+          "slug": "creativity-process",
+          "url": "/chapter-4/creativity-process/"
+        },
+        {
+          "code": "4.3",
+          "title": "Common Sources of New Venture Ideas",
+          "slug": "common-sources-of-new-venture-ideas",
+          "url": "/chapter-4/common-sources-of-new-venture-ideas/"
+        },
+        {
+          "code": "4.4",
+          "title": "Barriers to Creative Thinking",
+          "slug": "barriers-to-creative-thinking",
+          "url": "/chapter-4/barriers-to-creative-thinking/"
+        },
+        {
+          "code": "4.5",
+          "title": "Methods of Generating Ideas and Solving Problems",
+          "slug": "methods-of-generating-ideas-and-solving-problems",
+          "url": "/chapter-4/methods-of-generating-ideas-and-solving-problems/"
+        },
+        {
+          "code": "4.6",
+          "title": "Creativity, Innovation and Entrepreneurship",
+          "slug": "creativity-innovation-and-entrepreneurship",
+          "url": "/chapter-4/creativity-innovation-and-entrepreneurship/"
+        },
+        {
+          "code": "4.7",
+          "title": "Entrepreneurial Innovation",
+          "slug": "entrepreneurial-innovation",
+          "url": "/chapter-4/entrepreneurial-innovation/"
+        },
+        {
+          "code": "4.8",
+          "title": "Opportunity Recognition",
+          "slug": "opportunity-recognition",
+          "url": "/chapter-4/opportunity-recognition/"
+        },
+        {
+          "code": "4.9",
+          "title": "E-Commerce and Business Start-up",
+          "slug": "e-commerce-and-business-start-up",
+          "url": "/chapter-4/e-commerce-and-business-start-up/"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "slug": "chapter-5",
+      "title": "International Entrepreneurship",
+      "kind": "core",
+      "hours": 6,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Unit 5_ International Entrepreneurship.pptx"
+      },
+      "subunits": [
+        {
+          "code": "5.1",
+          "title": "Nature and Significance of International Entrepreneurship",
+          "slug": "nature-and-significance-of-international-entrepreneurship",
+          "url": "/chapter-5/nature-and-significance-of-international-entrepreneurship/"
+        },
+        {
+          "code": "5.2",
+          "title": "Domestic versus International Entrepreneurship",
+          "slug": "domestic-versus-international-entrepreneurship",
+          "url": "/chapter-5/domestic-versus-international-entrepreneurship/"
+        },
+        {
+          "code": "5.3",
+          "title": "Motivation to Go Global",
+          "slug": "motivation-to-go-global",
+          "url": "/chapter-5/motivation-to-go-global/"
+        },
+        {
+          "code": "5.4",
+          "title": "International Business Strategies",
+          "slug": "international-business-strategies",
+          "url": "/chapter-5/international-business-strategies/"
+        },
+        {
+          "code": "5.5",
+          "title": "Foreign Market Selection",
+          "slug": "foreign-market-selection",
+          "url": "/chapter-5/foreign-market-selection/"
+        },
+        {
+          "code": "5.6",
+          "title": "Entrepreneurial Entry Strategies",
+          "slug": "entrepreneurial-entry-strategies",
+          "url": "/chapter-5/entrepreneurial-entry-strategies/"
+        },
+        {
+          "code": "5.7",
+          "title": "Barriers to International Trade",
+          "slug": "barriers-to-international-trade",
+          "url": "/chapter-5/barriers-to-international-trade/"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "slug": "chapter-6",
+      "title": "Protecting Idea and Other Legal Issues",
+      "kind": "core",
+      "hours": 8,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Unit 6_ Protecting Idea and Legal Issues.pptx"
+      },
+      "subunits": [
+        {
+          "code": "6.1",
+          "title": "Concept and Nature of Intellectual Property",
+          "slug": "concept-and-nature-of-intellectual-property",
+          "url": "/chapter-6/concept-and-nature-of-intellectual-property/"
+        },
+        {
+          "code": "6.2",
+          "title": "Types of Intellectual Property",
+          "slug": "types-of-intellectual-property",
+          "url": "/chapter-6/types-of-intellectual-property/"
+        },
+        {
+          "code": "6.3",
+          "title": "Patents: Concept, Types and Procedure in Nepal",
+          "slug": "patents",
+          "url": "/chapter-6/patents/",
+          "note": "Sub-items 6.3.1-6.3.2 (and textbook 6.3.3-6.3.6) become H2 sections on this page, not separate pages."
+        },
+        {
+          "code": "6.4",
+          "title": "Trademarks: Concept, Types and Procedure in Nepal",
+          "slug": "trademarks",
+          "url": "/chapter-6/trademarks/",
+          "note": "Sub-items 6.4.1-6.4.2 (textbook 6.4.1-6.4.7) become H2 sections."
+        },
+        {
+          "code": "6.5",
+          "title": "Copyrights: Concept and Procedure in Nepal",
+          "slug": "copyrights",
+          "url": "/chapter-6/copyrights/",
+          "note": "Sub-item 6.5.1 (textbook 6.5.1-6.5.6) become H2 sections."
+        },
+        {
+          "code": "6.6",
+          "title": "Trade Secrets",
+          "slug": "trade-secrets",
+          "url": "/chapter-6/trade-secrets/",
+          "note": "Sub-item 6.6.1 becomes an H2 section."
+        },
+        {
+          "code": "6.7",
+          "title": "Contracts",
+          "slug": "contracts",
+          "url": "/chapter-6/contracts/"
+        },
+        {
+          "code": "6.8",
+          "title": "Business Registration Process in Nepal",
+          "slug": "business-registration-process-in-nepal",
+          "url": "/chapter-6/business-registration-process-in-nepal/"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "slug": "chapter-7",
+      "title": "Business Plan",
+      "kind": "core",
+      "hours": 8,
+      "source": {
+        "textbook": "Draft2",
+        "slides": "Unit 7_ Business Plan.pptx"
+      },
+      "subunits": [
+        {
+          "code": "7.1",
+          "title": "Concept and Nature of Business Planning",
+          "slug": "concept-and-nature-of-business-planning",
+          "url": "/chapter-7/concept-and-nature-of-business-planning/"
+        },
+        {
+          "code": "7.2",
+          "title": "Business Planning Process",
+          "slug": "business-planning-process",
+          "url": "/chapter-7/business-planning-process/"
+        },
+        {
+          "code": "7.3",
+          "title": "Business Plan: Concept, Nature, Scope and Significance",
+          "slug": "business-plan-concept-nature-scope-significance",
+          "url": "/chapter-7/business-plan-concept-nature-scope-significance/",
+          "note": "Sub-items 7.3.1-7.3.3 (textbook 7.3.1-7.3.4) become H2 sections."
+        },
+        {
+          "code": "7.4",
+          "title": "Contents and Criteria of a Business Plan",
+          "slug": "contents-and-criteria-of-a-business-plan",
+          "url": "/chapter-7/contents-and-criteria-of-a-business-plan/"
+        },
+        {
+          "code": "7.5",
+          "title": "Reasons for Failing a Business Plan",
+          "slug": "reasons-for-business-plan-failure",
+          "url": "/chapter-7/reasons-for-business-plan-failure/",
+          "note": "Syllabus skips 7.5 (jumps 7.4 -> 7.6). Renumbered 7.5/7.6 as in the textbook."
+        },
+        {
+          "code": "7.6",
+          "title": "Preparing a Business Plan using the Business Model Canvas",
+          "slug": "business-model-canvas",
+          "url": "/chapter-7/business-model-canvas/",
+          "note": "Syllabus number 7.7."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "chapters": 7,
+    "subunitPages": 50
+  }
+}

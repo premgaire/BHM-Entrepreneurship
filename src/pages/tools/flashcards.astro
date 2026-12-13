@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Flashcards, { type Card } from '../../islands/Flashcards';
+import { extraDecks } from '../../data/flashcards';
+import { chapters } from '../../lib/book';
+const banks = import.meta.glob('../../data/quizzes/chapter-*.json', { eager: true }) as Record<string, { default: any[] }>;
+const glossaryCards: Card[] = chapters.flatMap((c) =>
+  (banks[`../../data/quizzes/chapter-${c.number}.json`]?.default ?? [])
+    .filter((q) => q.type === 'glossary' && q.id.endsWith('-b'))
+    .map((q) => ({ front: q.q.replace(/^What does “|” mean\?$/g, ''), back: q.options[q.answer], deck: `Chapter ${c.number} key terms`, ref: q.subunit ? `See ${q.subunit}` : undefined })),
+);
+const cards = [...glossaryCards, ...extraDecks];
+const decks = [...new Set(cards.map((c) => c.deck))];
+---
+<BaseLayout title="PU Exam Flashcards & Key Terms" description="Flip-card revision for MGT 312: chapter key terms, entrepreneurship theories, hospitality formulas and business registration steps in Nepal.">
+  <header class="mt-8 max-w-3xl">
+    <p class="eyebrow">Tool 6</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Exam flashcards</h1>
+    <p class="mt-2 text-muted">{cards.length} cards in {decks.length} decks. Mark cards you know; your progress stays on this device. Keyboard: ← → to move, Space to flip.</p>
+  </header>
+  <div class="mx-auto mt-6 max-w-2xl"><Flashcards client:load cards={cards} decks={decks} /></div>
+</BaseLayout>

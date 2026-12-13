@@ -1,0 +1,20 @@
+---
+import { url } from '../config/site';
+interface Crumb { label: string; href?: string }
+interface Props { items: Crumb[] }
+const items: Crumb[] = [{ label: 'Home', href: url('/') }, ...Astro.props.items];
+---
+<nav aria-label="Breadcrumb" class="text-sm text-muted">
+  <ol class="flex flex-wrap items-center gap-1.5">
+    {items.map((c, i) => (
+      <li class="flex items-center gap-1.5">
+        {i > 0 && <span aria-hidden="true">›</span>}
+        {c.href && i < items.length - 1 ? <a href={c.href} class="hover:text-ink hover:underline">{c.label}</a> : <span aria-current="page" class="text-ink">{c.label}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, ...(c.href ? { item: new URL(c.href, Astro.site).href } : {}) })),
+})} />

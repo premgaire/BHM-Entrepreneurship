@@ -1,0 +1,24 @@
+---
+import { url } from '../config/site';
+import type { NepalCase } from '../data/cases';
+import { formatNPR } from '../data/cases';
+interface Props { items: Array<NepalCase & { angle?: string }>; heading?: string }
+const { items, heading = 'Nepal venture cases for this section' } = Astro.props;
+const zoneColor = { Himalayan: 'bg-[#E8EEF6] text-[#274B7A]', Hilly: 'bg-[#DCEBDF] text-[#1F4D36]', Terai: 'bg-[#F6F0DF] text-[#7A5A12]' };
+---
+{items.length > 0 && (
+  <section class="not-prose my-10" aria-label={heading}>
+    <p class="eyebrow">Exotic tourism in Nepal</p>
+    <h2 class="mt-1 font-sans text-lg font-semibold text-dusk">{heading}</h2>
+    <div class="mt-4 grid gap-3 sm:grid-cols-2">
+      {items.map((c) => (
+        <a href={url(`/cases/${c.slug}/`)} class="card group block p-4 hover:border-ember">
+          <span class:list={['chip', zoneColor[c.zone]]}>{c.zone} · {c.sites[0].elevation}</span>
+          <span class="mt-2 block font-serif text-[1.05rem] font-semibold leading-snug group-hover:text-ember-dark">{c.title}</span>
+          {c.angle ? <span class="mt-1 block text-sm text-muted">{c.angle}</span> : <span class="mt-1 block text-sm text-muted">{c.tagline}</span>}
+          <span class="mt-2 block text-xs text-muted">Start-up capital ≈ {formatNPR(c.capitalNPR)}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

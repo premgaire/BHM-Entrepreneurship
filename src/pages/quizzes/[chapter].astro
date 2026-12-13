@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Quiz from '../../islands/Quiz';
+import { chapters } from '../../lib/book';
+import { SITE_CONFIG, url } from '../../config/site';
+const banks = import.meta.glob('../../data/quizzes/chapter-*.json', { eager: true }) as Record<string, { default: any[] }>;
+export function getStaticPaths() {
+  return chapters.map((c) => ({ params: { chapter: `chapter-${c.number}` }, props: { n: c.number } }));
+}
+const { n } = Astro.props as { n: number };
+const chapter = chapters.find((c) => c.number === n)!;
+const questions = banks[`../../data/quizzes/chapter-${n}.json`].default.map(({ id, subunit, q, options, answer, explanation }) => ({ id, subunit, q, options, answer, explanation }));
+const subunits = Object.fromEntries(chapters.flatMap((c) => c.subunits.map((s) => [s.code, { title: s.title, url: s.url }])));
+---
+<BaseLayout title={`Chapter ${n} Quiz: ${chapter.title}`} description={`${questions.length}-question MCQ pool for MGT 312 Chapter ${n}, ${chapter.title}, with study and timed exam modes.`}>
+  <div class="mt-6"><Breadcrumbs items={[{ label: 'Quizzes', href: url('/quizzes/') }, { label: `Chapter ${n}` }]} /></div>
+  <div class="mx-auto mt-6 max-w-3xl">
+    <Quiz client:load chapter={n} title={chapter.title} questions={questions} subunits={subunits} base={SITE_CONFIG.base} />
+  </div>
+</BaseLayout>

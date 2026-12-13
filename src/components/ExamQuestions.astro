@@ -1,0 +1,30 @@
+---
+import { paperName, marksFor, type PastQuestion } from '../lib/past-questions';
+import { url } from '../config/site';
+interface Props { questions: PastQuestion[]; heading?: string }
+const { questions, heading = 'Asked in Pokhara University exams' } = Astro.props;
+---
+{questions.length > 0 && (
+  <section class="not-prose my-10 rounded-xl border-l-4 border-ember bg-paper p-5 shadow-sm" aria-labelledby="pu-q">
+    <p class="eyebrow">PU exam focus</p>
+    <h2 id="pu-q" class="mt-1 font-sans text-lg font-semibold text-dusk">{heading}</h2>
+    <ul class="mt-4 space-y-3">
+      {questions.map((q) => (
+        <li>
+          <details class="group rounded-lg border border-line bg-cream">
+            <summary class="flex cursor-pointer list-none gap-3 p-3">
+              <span class="chip shrink-0 !bg-ember-soft !text-ember-dark">{paperName(q.p)} · Q{q.n} · {marksFor(q.n)}m</span>
+              <span class="flex-1 font-serif leading-snug">{q.q}</span>
+              <span class="text-xs text-muted group-open:hidden">Show answer</span>
+            </summary>
+            <div class="border-t border-line px-4 py-3">
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted">Answer outline</p>
+              <ul class="mt-1 list-disc space-y-1 pl-5 font-serif text-[0.97rem]">{q.a.map((a) => <li>{a}</li>)}</ul>
+            </div>
+          </details>
+        </li>
+      ))}
+    </ul>
+    <a href={url('/past-papers/')} class="mt-4 inline-block text-sm font-semibold text-ember-dark hover:underline">All PU past papers with answers →</a>
+  </section>
+)}

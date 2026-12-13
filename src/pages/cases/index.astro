@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseLinks from '../../components/CaseLinks.astro';
+import { cases, CASE_DISCLAIMER } from '../../data/cases';
+import { url } from '../../config/site';
+---
+<BaseLayout title="Exotic Tourism in Nepal: Venture Cases" description="Seven illustrative hospitality entrepreneurship cases across Nepal: ski lodge in Manang, glamping at Rara, igloo village, hobbit eco-lodges, Chitwan treehouses, Bandipur heritage hotel and Pokhara brewpub.">
+  <header class="mt-8">
+    <p class="eyebrow">Case hub</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Exotic Tourism in Nepal</h1>
+    <p class="mt-2 max-w-2xl text-muted">Seven ventures from the high Himalaya to the Terai, each woven into the textbook sections where its lessons apply. See them on the <a class="text-ember-dark underline" href={url('/venture-map/')}>Venture Lab map</a>.</p>
+    <p class="mt-3 max-w-2xl rounded-lg bg-sand px-4 py-3 text-sm">{CASE_DISCLAIMER}</p>
+  </header>
+  <CaseLinks items={cases} heading="All cases" />
+</BaseLayout>

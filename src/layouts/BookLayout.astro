@@ -1,0 +1,96 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import BookOutline from '../components/BookOutline.astro';
+import Toc from '../components/Toc.astro';
+import DownloadPanel from '../components/DownloadPanel.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PrevNext from '../components/PrevNext.astro';
+import { neighbours } from '../lib/book';
+
+interface Props {
+  title: string;
+  description: string;
+  chapter: number;
+  progressKey: string;
+  crumbs: { label: string; href?: string }[];
+  headings: { depth: number; slug: string; text: string }[];
+  jsonLd?: Record<string, unknown>;
+}
+const { title, description, chapter, progressKey, crumbs, headings, jsonLd } = Astro.props;
+const { prev, next } = neighbours(progressKey);
+---
+<BaseLayout title={title} description={description} type="article" jsonLd={jsonLd} wide>
+  <div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] xl:grid-cols-[17rem_minmax(0,1fr)_16.5rem] lg:gap-8 px-4 sm:px-6">
+    <!-- Left: full book outline (drawer on mobile) -->
+    <aside class="book-outline hidden lg:block">
+      <div class="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto py-6 pr-2"><BookOutline current={progressKey} currentChapter={chapter} /></div>
+    </aside>
+
+    <!-- Centre: reading pane -->
+    <article class="min-w-0 py-6 lg:py-8">
+      <div class="no-print mb-4 flex items-center gap-2 lg:hidden">
+        <button type="button" class="btn btn-ghost" data-open-drawer="outline-drawer" aria-controls="outline-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h16"/></svg>
+          Book outline
+        </button>
+      </div>
+      <Breadcrumbs items={crumbs} />
+      <div class="mx-auto max-w-[46rem]">
+        <slot name="header" />
+        <slot />
+        <PrevNext prev={prev} next={next} progressKey={progressKey} />
+      </div>
+    </article>
+
+    <!-- Right: on this page + downloads -->
+    <aside class="book-rail hidden xl:block">
+      <div class="sticky top-20 max-h-[calc(100vh-6rem)] space-y-6 overflow-y-auto py-8">
+        <Toc headings={headings} />
+        <DownloadPanel chapter={chapter} compact />
+      </div>
+    </aside>
+  </div>
+
+  <!-- Mobile: floating download bar + drawers -->
+  <div class="no-print fixed inset-x-0 bottom-0 z-30 border-t border-line bg-cream/95 p-3 backdrop-blur xl:hidden" style="padding-bottom: max(0.75rem, env(safe-area-inset-bottom));">
+    <div class="mx-auto flex max-w-xl gap-2">
+      <button type="button" class="btn btn-accent flex-1" data-open-drawer="download-drawer" aria-controls="download-drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>
+        Downloads
+      </button>
+      {headings.length > 0 && <button type="button" class="btn btn-ghost flex-1" data-open-drawer="toc-drawer" aria-controls="toc-drawer">On this page</button>}
+    </div>
+  </div>
+  <div class="h-20 xl:hidden" aria-hidden="true"></div>
+
+  <dialog id="outline-drawer" class="drawer drawer-left" aria-label="Book outline">
+    <div class="flex items-center justify-between border-b border-line p-3"><p class="font-semibold">Book outline</p><button class="btn btn-ghost" data-close-drawer>Close</button></div>
+    <div class="overflow-y-auto p-4"><BookOutline current={progressKey} currentChapter={chapter} /></div>
+  </dialog>
+  <dialog id="download-drawer" class="drawer drawer-bottom" aria-label="Downloads">
+    <div class="flex items-center justify-between border-b border-line p-3"><p class="font-semibold">Chapter {chapter} downloads</p><button class="btn btn-ghost" data-close-drawer>Close</button></div>
+    <div class="overflow-y-auto p-4"><DownloadPanel chapter={chapter} /></div>
+  </dialog>
+  <dialog id="toc-drawer" class="drawer drawer-bottom" aria-label="On this page">
+    <div class="flex items-center justify-between border-b border-line p-3"><p class="font-semibold">On this page</p><button class="btn btn-ghost" data-close-drawer>Close</button></div>
+    <div class="overflow-y-auto p-4" data-close-on-link><Toc headings={headings} /></div>
+  </dialog>
+</BaseLayout>
+
+<style is:global>
+  .drawer { margin: 0; padding: 0; border: 0; max-width: 100vw; background: var(--color-cream); color: var(--color-ink); display: none; flex-direction: column; }
+  .drawer[open] { display: flex; }
+  .drawer::backdrop { background: rgb(15 23 42 / 0.45); }
+  .drawer-left { height: 100dvh; max-height: 100dvh; width: min(22rem, 88vw); inset: 0 auto 0 0; }
+  .drawer-bottom { width: 100vw; max-height: 80dvh; inset: auto 0 0 0; border-radius: 1rem 1rem 0 0; }
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-open-drawer]').forEach((b) =>
+    b.addEventListener('click', () => (document.getElementById(b.dataset.openDrawer!) as HTMLDialogElement)?.showModal()));
+  document.querySelectorAll<HTMLDialogElement>('dialog.drawer').forEach((d) => {
+    d.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === d || t.closest('[data-close-drawer]') || (t.closest('a') && d.querySelector('[data-close-on-link]'))) d.close();
+    });
+  });
+</script>

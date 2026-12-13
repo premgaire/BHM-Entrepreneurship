@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BusinessCanvas from '../../islands/BusinessCanvas';
+import { url } from '../../config/site';
+---
+<BaseLayout title="Hospitality Business Model Canvas Builder" description="Build a nine-block hospitality Business Model Canvas with Nepal tourism prompts and examples; autosaves on your device and prints as a PDF assignment." wide>
+  <div class="px-4 sm:px-6">
+    <header class="no-print mt-8 max-w-3xl">
+      <p class="eyebrow">Tool 4</p>
+      <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Business Model Canvas builder</h1>
+      <p class="mt-2 text-muted">Work through the nine blocks for your Individual Hospitality Business Plan project. Read <a class="text-ember-dark underline" href={url('/chapter-7/business-model-canvas/')}>Section 7.6</a> first. Use “Print / Save as PDF” to submit.</p>
+    </header>
+    <div class="mt-6"><BusinessCanvas client:load /></div>
+  </div>
+</BaseLayout>

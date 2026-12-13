@@ -1,0 +1,334 @@
+{
+  "course": [
+    {
+      "kind": "syllabus",
+      "label": "MGT 312 Syllabus (Pokhara University)",
+      "href": "/downloads/course/pu-mgt312-syllabus.pdf",
+      "bytes": 293398,
+      "format": "PDF",
+      "credit": "Source: Pokhara University, Faculty of Management Studies. MGT 312 Fundamentals of Entrepreneurship (BHM, Semester V) course syllabus. Reproduced unchanged for student reference."
+    },
+    {
+      "kind": "assignment",
+      "label": "Assignment 1 (Units 1–2)",
+      "href": "/downloads/course/assignment-1.pdf",
+      "bytes": 99705,
+      "format": "PDF"
+    },
+    {
+      "kind": "assignment",
+      "label": "Project Work: Individual Hospitality Business Plan",
+      "href": "/downloads/course/project-hospitality-business-plan.pdf",
+      "bytes": 247565,
+      "format": "PDF"
+    },
+    {
+      "kind": "notes",
+      "label": "Sample Business Plan: Himalayan Nest Eco-Lodge, Ghandruk",
+      "href": "/downloads/course/sample-business-plan-himalayan-nest-eco-lodge.pdf",
+      "bytes": 283280,
+      "format": "PDF",
+      "pages": 9
+    },
+    {
+      "kind": "notes",
+      "label": "Integrative Case Studies",
+      "href": "/downloads/course/integrative-case-studies.pdf",
+      "bytes": 176379,
+      "format": "PDF",
+      "pages": 3
+    }
+  ],
+  "pastPapers": [
+    {
+      "kind": "past-paper",
+      "label": "PU Past Papers: Spring 2021 to Fall 2025",
+      "href": "/downloads/past-papers/pu-past-papers-2021-2025.pdf",
+      "bytes": 141541,
+      "format": "PDF",
+      "credit": "Source: Pokhara University semester-end examinations."
+    }
+  ],
+  "chapters": {
+    "chapter-1": [
+      {
+        "kind": "notes",
+        "label": "Chapter 1 Notes",
+        "href": "/downloads/chapter-1/ch1-notes.pdf",
+        "bytes": 1141727,
+        "format": "PDF",
+        "pages": 59
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 1 Slides",
+        "href": "/downloads/chapter-1/ch1-slides.pptx",
+        "bytes": 7316551,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 1 Slides",
+        "href": "/downloads/chapter-1/ch1-slides.pdf",
+        "bytes": 8157162,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 1 Case Study Briefs",
+        "href": "/downloads/chapter-1/ch1-case-briefs.pdf",
+        "bytes": 395860,
+        "format": "PDF",
+        "count": 9
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 1 PU Past Questions & Answers",
+        "href": "/downloads/chapter-1/ch1-past-questions-solutions.pdf",
+        "bytes": 302242,
+        "format": "PDF",
+        "count": 34
+      }
+    ],
+    "chapter-2": [
+      {
+        "kind": "notes",
+        "label": "Chapter 2 Notes",
+        "href": "/downloads/chapter-2/ch2-notes.pdf",
+        "bytes": 991095,
+        "format": "PDF",
+        "pages": 33
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 2 Slides",
+        "href": "/downloads/chapter-2/ch2-slides.pptx",
+        "bytes": 3265646,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 2 Slides",
+        "href": "/downloads/chapter-2/ch2-slides.pdf",
+        "bytes": 1731480,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 2 Case Study Briefs",
+        "href": "/downloads/chapter-2/ch2-case-briefs.pdf",
+        "bytes": 345853,
+        "format": "PDF",
+        "count": 7
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 2 PU Past Questions & Answers",
+        "href": "/downloads/chapter-2/ch2-past-questions-solutions.pdf",
+        "bytes": 188775,
+        "format": "PDF",
+        "count": 9
+      }
+    ],
+    "chapter-3": [
+      {
+        "kind": "notes",
+        "label": "Chapter 3 Notes",
+        "href": "/downloads/chapter-3/ch3-notes.pdf",
+        "bytes": 723853,
+        "format": "PDF",
+        "pages": 23
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 3 Slides",
+        "href": "/downloads/chapter-3/ch3-slides.pptx",
+        "bytes": 1903809,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 3 Slides",
+        "href": "/downloads/chapter-3/ch3-slides.pdf",
+        "bytes": 2128213,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 3 Case Study Briefs",
+        "href": "/downloads/chapter-3/ch3-case-briefs.pdf",
+        "bytes": 297597,
+        "format": "PDF",
+        "count": 5
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 3 PU Past Questions & Answers",
+        "href": "/downloads/chapter-3/ch3-past-questions-solutions.pdf",
+        "bytes": 161469,
+        "format": "PDF",
+        "count": 8
+      }
+    ],
+    "chapter-4": [
+      {
+        "kind": "notes",
+        "label": "Chapter 4 Notes",
+        "href": "/downloads/chapter-4/ch4-notes.pdf",
+        "bytes": 1008542,
+        "format": "PDF",
+        "pages": 31
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 4 Slides",
+        "href": "/downloads/chapter-4/ch4-slides.pptx",
+        "bytes": 3365672,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 4 Slides",
+        "href": "/downloads/chapter-4/ch4-slides.pdf",
+        "bytes": 2055353,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 4 Case Study Briefs",
+        "href": "/downloads/chapter-4/ch4-case-briefs.pdf",
+        "bytes": 269864,
+        "format": "PDF",
+        "count": 4
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 4 PU Past Questions & Answers",
+        "href": "/downloads/chapter-4/ch4-past-questions-solutions.pdf",
+        "bytes": 211567,
+        "format": "PDF",
+        "count": 16
+      }
+    ],
+    "chapter-5": [
+      {
+        "kind": "notes",
+        "label": "Chapter 5 Notes",
+        "href": "/downloads/chapter-5/ch5-notes.pdf",
+        "bytes": 987254,
+        "format": "PDF",
+        "pages": 32
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 5 Slides",
+        "href": "/downloads/chapter-5/ch5-slides.pptx",
+        "bytes": 5204522,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 5 Slides",
+        "href": "/downloads/chapter-5/ch5-slides.pdf",
+        "bytes": 3999368,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 5 Case Study Briefs",
+        "href": "/downloads/chapter-5/ch5-case-briefs.pdf",
+        "bytes": 329090,
+        "format": "PDF",
+        "count": 6
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 5 PU Past Questions & Answers",
+        "href": "/downloads/chapter-5/ch5-past-questions-solutions.pdf",
+        "bytes": 198571,
+        "format": "PDF",
+        "count": 17
+      }
+    ],
+    "chapter-6": [
+      {
+        "kind": "notes",
+        "label": "Chapter 6 Notes",
+        "href": "/downloads/chapter-6/ch6-notes.pdf",
+        "bytes": 1220402,
+        "format": "PDF",
+        "pages": 34
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 6 Slides",
+        "href": "/downloads/chapter-6/ch6-slides.pptx",
+        "bytes": 4926068,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 6 Slides",
+        "href": "/downloads/chapter-6/ch6-slides.pdf",
+        "bytes": 3241052,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 6 Case Study Briefs",
+        "href": "/downloads/chapter-6/ch6-case-briefs.pdf",
+        "bytes": 316230,
+        "format": "PDF",
+        "count": 6
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 6 PU Past Questions & Answers",
+        "href": "/downloads/chapter-6/ch6-past-questions-solutions.pdf",
+        "bytes": 168614,
+        "format": "PDF",
+        "count": 10
+      }
+    ],
+    "chapter-7": [
+      {
+        "kind": "notes",
+        "label": "Chapter 7 Notes",
+        "href": "/downloads/chapter-7/ch7-notes.pdf",
+        "bytes": 1065802,
+        "format": "PDF",
+        "pages": 30
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 7 Slides",
+        "href": "/downloads/chapter-7/ch7-slides.pptx",
+        "bytes": 1786630,
+        "format": "PPTX"
+      },
+      {
+        "kind": "slides",
+        "label": "Chapter 7 Slides",
+        "href": "/downloads/chapter-7/ch7-slides.pdf",
+        "bytes": 2007115,
+        "format": "PDF"
+      },
+      {
+        "kind": "cases",
+        "label": "Chapter 7 Case Study Briefs",
+        "href": "/downloads/chapter-7/ch7-case-briefs.pdf",
+        "bytes": 298422,
+        "format": "PDF",
+        "count": 5
+      },
+      {
+        "kind": "past-questions",
+        "label": "Chapter 7 PU Past Questions & Answers",
+        "href": "/downloads/chapter-7/ch7-past-questions-solutions.pdf",
+        "bytes": 197921,
+        "format": "PDF",
+        "count": 9
+      }
+    ]
+  }
+}

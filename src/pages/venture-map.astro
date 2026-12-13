@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import VentureMap from '../islands/VentureMap';
+import { cases } from '../data/cases';
+import { chapters } from '../lib/book';
+import { SITE_CONFIG } from '../config/site';
+const subunitTitles = Object.fromEntries(chapters.flatMap((c) => c.subunits.map((s) => [s.code, { title: s.title, url: s.url }])));
+---
+<BaseLayout title="Venture Lab Map of Nepal" description="Interactive map of Nepal's Himalayan, Hill and Terai tourism zones with case dossiers: elevation, guests, start-up capital, permits and SWOT for seven hospitality ventures." wide>
+  <div class="px-4 sm:px-6">
+    <header class="mt-8 max-w-3xl">
+      <p class="eyebrow">Tool 1</p>
+      <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Venture Lab Map</h1>
+      <p class="mt-2 text-muted">Select a pin to open its case dossier. Each dossier links to the textbook sections where the venture is analysed.</p>
+    </header>
+    <div class="mt-6"><VentureMap client:load cases={cases} base={SITE_CONFIG.base} subunitTitles={subunitTitles} /></div>
+  </div>
+</BaseLayout>

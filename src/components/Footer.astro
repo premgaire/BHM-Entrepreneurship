@@ -1,0 +1,32 @@
+---
+import { SITE_CONFIG, url } from '../config/site';
+import HimalayaScene from './HimalayaScene.astro';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer relative mt-24 bg-gradient-to-b from-[#231A38] to-[#141022] text-cream">
+  <HimalayaScene variant="ridge" class="absolute inset-x-0 -top-[59px] h-[60px] w-full" />
+  <div class="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-3 text-sm">
+    <div>
+      <p class="font-serif text-lg font-semibold">{SITE_CONFIG.title}</p>
+      <p class="mt-2 text-cream/80">A free study companion for {SITE_CONFIG.course.university} {SITE_CONFIG.course.programme} {SITE_CONFIG.course.code}, by {SITE_CONFIG.author}.</p>
+    </div>
+    <div>
+      <p class="font-semibold">Study</p>
+      <ul class="mt-2 space-y-1.5 text-cream/85">
+        <li><a class="hover:underline" href={url('/chapter-1/')}>Textbook</a></li>
+        <li><a class="hover:underline" href={url('/quizzes/')}>Chapter quizzes</a></li>
+        <li><a class="hover:underline" href={url('/past-papers/')}>PU past papers</a></li>
+        <li><a class="hover:underline" href={url('/resources/glossary/')}>Glossary</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-semibold">About</p>
+      <ul class="mt-2 space-y-1.5 text-cream/85">
+        <li><a class="hover:underline" href={url('/about/')}>About this portal</a></li>
+        <li><a class="hover:underline" href={url('/privacy/')}>Privacy & cookies</a></li>
+        <li><a class="hover:underline" href={url('/downloads/')}>Downloads</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="border-t border-cream/15 py-4 text-center text-xs text-cream/70">© {year} {SITE_CONFIG.author}. Syllabus and past papers © Pokhara University, reproduced for study. Illustrative cases are fictional.</p>
+</footer>
