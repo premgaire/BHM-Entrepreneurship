@@ -1,0 +1,14 @@
+// Cloudflare deploy config: publish the static Astro build (dist/) as Worker static assets.
+// Cloudflare runs `npm run build` and then `npx wrangler deploy`, which reads this file.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bhm-entrepreneurship",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    // pages are built as /path/index.html and linked with a trailing slash
+    "html_handling": "auto-trailing-slash",
+    // unknown URLs get the site's own 404 page
+    "not_found_handling": "404-page"
+  }
+}
