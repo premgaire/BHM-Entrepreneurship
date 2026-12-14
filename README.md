@@ -60,7 +60,7 @@ python3 -m venv .venv-downloads
 
 - Build command: `npm run build`
 - Output directory: `dist`
-- Environment variables: `SITE_URL=https://your-domain` (and `NODE_VERSION=22` or newer)
+- Live address: https://bhm.premgaire.com.np, the default in `src/config/site.ts`, so `SITE_URL` is not needed (set it only to deploy elsewhere). Set `NODE_VERSION=22` or newer.
 
 ### GitHub Pages (fallback)
 

@@ -1,7 +1,8 @@
 /**
  * SITE_CONFIG: the one place to change when deploying somewhere new.
  *
- * Cloudflare Pages (custom .com.np domain): SITE_URL=https://example.com.np, BASE_PATH=/
+ * Live site: https://bhm.premgaire.com.np (the default below; no SITE_URL needed).
+ * Cloudflare (custom .com.np domain): SITE_URL=https://example.com.np, BASE_PATH=/
  * GitHub Pages project site:                SITE_URL=https://<user>.github.io, BASE_PATH=/<repo>/
  *
  * Both values can be set as environment variables at build time, so the same
@@ -22,7 +23,7 @@ export const SITE_CONFIG = {
     'Free digital textbook and study portal for Pokhara University BHM MGT 312 Fundamentals of Entrepreneurship: chapter notes, Nepal hospitality cases, past questions, quizzes and venture tools.',
   author: 'Prem N. Gaire',
   course: { code: 'MGT 312', university: 'Pokhara University', programme: 'BHM', semester: 'V' },
-  siteUrl: (env.SITE_URL ?? 'https://bhm-entrepreneurship.pages.dev').replace(/\/+$/, ''),
+  siteUrl: (env.SITE_URL ?? 'https://bhm.premgaire.com.np').replace(/\/+$/, ''),
   base: normaliseBase(env.BASE_PATH),
   locale: 'en-NP',
   themeColor: "#3B2A5E",
