@@ -1,8 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CaseLinks from '../../components/CaseLinks.astro';
-import { cases, CASE_DISCLAIMER } from '../../data/cases';
-import { url } from '../../config/site';
+import { CASE_DISCLAIMER } from '../../data/cases';
+import { CASE_THEMES, themeCases } from '../../data/nav';
+import { SITE_CONFIG, url } from '../../config/site';
 ---
 <BaseLayout title="Exotic Tourism in Nepal: Venture Cases" description="Seven illustrative hospitality entrepreneurship cases across Nepal: ski lodge in Manang, glamping at Rara, igloo village, hobbit eco-lodges, Chitwan treehouses, Bandipur heritage hotel and Pokhara brewpub.">
   <header class="mt-8">
@@ -10,6 +11,20 @@ import { url } from '../../config/site';
     <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Exotic Tourism in Nepal</h1>
     <p class="mt-2 max-w-2xl text-muted">Seven ventures from the high Himalaya to the Terai, each woven into the textbook sections where its lessons apply. See them on the <a class="text-ember-dark underline" href={url('/venture-map/')}>Venture Lab map</a>.</p>
     <p class="mt-3 max-w-2xl rounded-lg bg-sand px-4 py-3 text-sm">{CASE_DISCLAIMER}</p>
+    <nav class="mt-4 flex flex-wrap gap-2" aria-label="Case themes">
+      {CASE_THEMES.map((t) => <a href={`#${t.id}`} class="chip hover:bg-dusk-soft">{t.title}</a>)}
+    </nav>
   </header>
-  <CaseLinks items={cases} heading="All cases" />
+  {CASE_THEMES.map((t) => (
+    <section id={t.id} class="scroll-mt-24">
+      <CaseLinks items={themeCases(t)} heading={t.title} />
+      <p class="-mt-6 mb-8 text-sm text-muted">{t.blurb}.{t.extra?.map((l) => (
+        <> <a class="text-ember-dark underline" href={l.external ? l.href : url(l.href)} target={l.external ? '_blank' : undefined} rel={l.external ? 'noopener' : undefined}>{l.title}{l.external ? ' ↗' : ''}</a>.</>
+      ))}</p>
+    </section>
+  ))}
+  <aside class="mt-4 rounded-xl border border-line bg-paper p-5">
+    <p class="eyebrow">More Nepali business cases</p>
+    <p class="mt-1 text-sm">For Nepali cases outside hospitality (fintech, ride-hailing, e-commerce, cafés), see the <a class="font-semibold text-ember-dark underline" href={`${SITE_CONFIG.sisters.bizlab}/cases/?region=Nepal`} target="_blank" rel="noopener">Nepali cases on BizLab ↗</a>, our sister site for BBA and MBA courses.</p>
+  </aside>
 </BaseLayout>

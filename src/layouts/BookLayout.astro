@@ -15,11 +15,12 @@ interface Props {
   crumbs: { label: string; href?: string }[];
   headings: { depth: number; slug: string; text: string }[];
   jsonLd?: Record<string, unknown>;
+  exactTitle?: boolean;
 }
-const { title, description, chapter, progressKey, crumbs, headings, jsonLd } = Astro.props;
+const { title, description, chapter, progressKey, crumbs, headings, jsonLd, exactTitle = false } = Astro.props;
 const { prev, next } = neighbours(progressKey);
 ---
-<BaseLayout title={title} description={description} type="article" jsonLd={jsonLd} wide>
+<BaseLayout title={title} description={description} type="article" jsonLd={jsonLd} exactTitle={exactTitle} wide>
   <div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] xl:grid-cols-[17rem_minmax(0,1fr)_16.5rem] lg:gap-8 px-4 sm:px-6">
     <!-- Left: full book outline (drawer on mobile) -->
     <aside class="book-outline hidden lg:block">

@@ -22,6 +22,14 @@ export const SITE_CONFIG = {
   description:
     'Free digital textbook and study portal for Pokhara University BHM MGT 312 Fundamentals of Entrepreneurship: chapter notes, Nepal hospitality cases, past questions, quizzes and venture tools.',
   author: 'Prem N. Gaire',
+  /** Byline credential (E-E-A-T), same wording as BizLab. */
+  authorCredential: 'Lecturer, Boston International College (affiliated with Pokhara University)',
+  contactEmail: 'namaste@premgaire.com.np',
+  /** Sister sites by the same author. BHM stays hospitality-only; general business tools live on BizLab. */
+  sisters: {
+    bizlab: 'https://biz.premgaire.com.np',
+    home: 'https://premgaire.com.np',
+  },
   course: { code: 'MGT 312', university: 'Pokhara University', programme: 'BHM', semester: 'V' },
   siteUrl: (env.SITE_URL ?? 'https://bhm.premgaire.com.np').replace(/\/+$/, ''),
   base: normaliseBase(env.BASE_PATH),

@@ -23,7 +23,8 @@ const extras = defineCollection({
 
 /**
  * Hand-written material that is not yet in the manuscript: the Unit 8 merge and
- * topics PU has examined but Draft 2 does not cover. Rendered after the book
+ * topics PU has examined but Draft 2 does not cover, and depth added for real search queries
+ * (search-intent; see the GSC audit notes in src/data/seo.ts). Rendered after the book
  * text of the subunit named in `code`. Never overwritten by the converter.
  */
 const additions = defineCollection({
@@ -31,7 +32,7 @@ const additions = defineCollection({
   schema: z.object({
     code: z.string(),
     title: z.string(),
-    reason: z.enum(['unit-8-merge', 'exam-gap']),
+    reason: z.enum(['unit-8-merge', 'exam-gap', 'search-intent']),
     examRefs: z.array(z.string()).default([]),
     order: z.number().default(1),
   }),

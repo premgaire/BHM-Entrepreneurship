@@ -7,12 +7,15 @@ import { pastQuestions } from '../lib/past-questions';
 import { SITE_CONFIG, url } from '../config/site';
 const quizCount = Object.values(import.meta.glob('../data/quizzes/chapter-*.json', { eager: true }) as Record<string, { default: unknown[] }>).reduce((n, m) => n + m.default.length, 0);
 const tools = [
+  { href: '/tools/casedeck/', t: 'Hospitality CaseDeck', d: 'Two-minute drills: overbooking, food-cost spikes, hygiene inspections and angry guests.' },
+  { href: '/tools/scenario-drills/', t: 'Scenario Drills', d: 'Branching choices for a cloud kitchen, homestay, café and hotel.' },
   { href: '/venture-map/', t: 'Venture Lab Map', d: 'Explore seven exotic tourism ventures across Nepal’s Himalayan, Hill and Terai zones.' },
   { href: '/tools/feasibility-calculator/', t: 'Feasibility Calculator', d: 'RevPAR, GOP, break-even occupancy and payback for glamping, ski and eco-lodges.' },
   { href: '/tools/business-canvas/', t: 'Business Model Canvas', d: 'Build, autosave and print your canvas for PU internal evaluation.' },
   { href: '/tools/pitch-simulator/', t: 'Pitch & Decision Simulator', d: 'Landslides, bank loans, staff retention and Shark Tank Nepal.' },
-  { href: '/tools/flashcards/', t: 'Exam Flashcards', d: 'Definitions, theories, formulas and registration steps.' },
+  { href: '/tools/flashcards/', t: 'Hospitality Flashcards', d: 'ADR, RevPAR, F&B ratios, key terms, theories and registration steps.' },
   { href: '/quizzes/', t: 'Chapter Quizzes', d: `${quizCount}+ MCQs with study and exam-simulation modes.` },
+  { href: '/tools/', t: 'Full toolkit', d: 'Every tool in one place, plus SimLab, SME Reset and PitchReady on our sister site BizLab.' },
 ];
 ---
 <BaseLayout title={SITE_CONFIG.shortTitle} description={SITE_CONFIG.description} jsonLd={{ '@context': 'https://schema.org', '@type': 'Book', name: SITE_CONFIG.title, author: { '@type': 'Person', name: SITE_CONFIG.author }, educationalUse: 'Pokhara University BHM MGT 312', inLanguage: 'en', isAccessibleForFree: true }}>

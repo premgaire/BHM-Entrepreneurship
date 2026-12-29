@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Flashcards, { type Card } from '../../islands/Flashcards';
 import { extraDecks } from '../../data/flashcards';
 import { chapters } from '../../lib/book';
+import ToolGuide from '../../components/ToolGuide.astro';
 const banks = import.meta.glob('../../data/quizzes/chapter-*.json', { eager: true }) as Record<string, { default: any[] }>;
 const glossaryCards: Card[] = chapters.flatMap((c) =>
   (banks[`../../data/quizzes/chapter-${c.number}.json`]?.default ?? [])
@@ -12,11 +13,16 @@ const glossaryCards: Card[] = chapters.flatMap((c) =>
 const cards = [...glossaryCards, ...extraDecks];
 const decks = [...new Set(cards.map((c) => c.deck))];
 ---
-<BaseLayout title="PU Exam Flashcards & Key Terms" description="Flip-card revision for MGT 312: chapter key terms, entrepreneurship theories, hospitality formulas and business registration steps in Nepal.">
+<BaseLayout
+  title="Hospitality Flashcards: ADR, RevPAR, Food Cost and Key Terms"
+  exactTitle
+  description="Flip-card revision for BHM MGT 312: Front Office KPIs (occupancy, ADR, RevPAR), F&B ratios, hospitality entrepreneurship concepts, chapter key terms and theories."
+>
   <header class="mt-8 max-w-3xl">
-    <p class="eyebrow">Tool 6</p>
-    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Exam flashcards</h1>
+    <p class="eyebrow">Toolkit · Flashcards</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Hospitality flashcards</h1>
     <p class="mt-2 text-muted">{cards.length} cards in {decks.length} decks. Mark cards you know; your progress stays on this device. Keyboard: ← → to move, Space to flip.</p>
   </header>
   <div class="mx-auto mt-6 max-w-2xl"><Flashcards client:load cards={cards} decks={decks} /></div>
+  <ToolGuide id="flashcards" />
 </BaseLayout>

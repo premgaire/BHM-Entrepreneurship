@@ -12,9 +12,11 @@ interface Props {
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   noindex?: boolean;
   wide?: boolean;
+  /** Use the title as-is, without the " | BHM Entrepreneurship" suffix (for search-tuned titles near 60 characters). */
+  exactTitle?: boolean;
 }
-const { title, description = SITE_CONFIG.description, type = 'website', jsonLd, noindex = false, wide = false } = Astro.props;
-const fullTitle = title === SITE_CONFIG.shortTitle ? title : `${title} | ${SITE_CONFIG.shortTitle}`;
+const { title, description = SITE_CONFIG.description, type = 'website', jsonLd, noindex = false, wide = false, exactTitle = false } = Astro.props;
+const fullTitle = exactTitle || title === SITE_CONFIG.shortTitle ? title : `${title} | ${SITE_CONFIG.shortTitle}`;
 const canonical = new URL(Astro.url.pathname, SITE_CONFIG.siteUrl).href;
 const ogImage = new URL(url('/icons/og-image.png'), SITE_CONFIG.siteUrl).href;
 ---
@@ -37,6 +39,8 @@ const ogImage = new URL(url('/icons/og-image.png'), SITE_CONFIG.siteUrl).href;
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:site_name" content={SITE_CONFIG.title} />
+    <meta property="og:locale" content="en_NP" />
+    <link rel="author" href={url('/about/')} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href={url('/sitemap-index.xml')} />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}

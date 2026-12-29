@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ScenarioDrills from '../../islands/ScenarioDrills';
+import ToolGuide from '../../components/ToolGuide.astro';
+import { DRILLS } from '../../data/scenario-drills';
+import { SITE_CONFIG, url } from '../../config/site';
+---
+<BaseLayout
+  title="Hospitality Scenario Drills: Branching Management Choices"
+  exactTitle
+  description="Short branching drills for hospitality managers and entrepreneurs in Nepal: a cloud kitchen, a community homestay, a café and a hotel. See how each choice moves guests, profit and team."
+>
+  <header class="mt-8 max-w-3xl">
+    <p class="eyebrow">Toolkit · Branching drills</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Scenario Drills</h1>
+    <p class="mt-2 text-muted">{DRILLS.length} short branching stories. Each choice moves three meters (guest satisfaction, profit and team morale) and changes the next situation you face.</p>
+  </header>
+  <div class="mt-6"><ScenarioDrills client:load drills={DRILLS} base={SITE_CONFIG.base} /></div>
+  <noscript><p class="card mt-4 p-4 text-sm">The drills need JavaScript. The guide below explains how they work.</p></noscript>
+  <p class="mt-6 text-sm text-muted">Prefer quick, scored decisions? Try the two-minute <a class="text-ember-dark underline" href={url('/tools/casedeck/')}>Hospitality CaseDeck</a>.</p>
+  <ToolGuide id="drills" />
+</BaseLayout>

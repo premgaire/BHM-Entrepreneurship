@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseDeck from '../../islands/CaseDeck';
+import ToolGuide from '../../components/ToolGuide.astro';
+import { DECK_CASES } from '../../data/casedeck';
+import { SITE_CONFIG, url } from '../../config/site';
+---
+<BaseLayout
+  title="Hospitality CaseDeck: 2-Minute Hotel and Restaurant Drills"
+  exactTitle
+  description="Two-minute case-decision drills for hotels and restaurants in Nepal: overbooking, food-cost spikes, hygiene inspections, angry guests, monsoon cancellations and festival staffing."
+>
+  <header class="mt-8 max-w-3xl">
+    <p class="eyebrow">Toolkit · Case drills</p>
+    <h1 class="mt-1 font-serif text-4xl font-semibold text-dusk">Hospitality CaseDeck</h1>
+    <p class="mt-2 text-muted">{DECK_CASES.length} two-minute cases from Nepali hotels, restaurants and lodges. Make three decisions per case and get instant feedback on each. Your best scores stay on this device.</p>
+  </header>
+  <div class="mt-6"><CaseDeck client:load cases={DECK_CASES} base={SITE_CONFIG.base} /></div>
+  <noscript><p class="card mt-4 p-4 text-sm">The drills need JavaScript. The guide below explains each case type and works without it.</p></noscript>
+  <p class="mt-6 text-sm text-muted">Want longer stories where each choice changes what happens next? Try the <a class="text-ember-dark underline" href={url('/tools/scenario-drills/')}>Scenario Drills</a>.</p>
+  <ToolGuide id="casedeck" />
+</BaseLayout>

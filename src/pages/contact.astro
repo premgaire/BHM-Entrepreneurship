@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG, url } from '../config/site';
+const mail = SITE_CONFIG.contactEmail;
+---
+<BaseLayout title="Contact" description="Contact the author of the BHM Entrepreneurship portal: corrections, teaching use, past papers and collaboration for Pokhara University MGT 312.">
+  <article class="book-prose mx-auto mt-8 max-w-3xl">
+    <h1>Contact</h1>
+    <p>This portal is written and maintained by {SITE_CONFIG.author}, {SITE_CONFIG.authorCredential}. Messages are read by the author; there is no support team, so please allow a few days for a reply.</p>
+    <p><strong>Email:</strong> <a href={`mailto:${mail}`}>{mail}</a></p>
+    <h2>What to write about</h2>
+    <ul>
+      <li><strong>Corrections:</strong> a mistake in a chapter, a past-paper answer, a quiz question or a case figure. Please include the page address and what should change.</li>
+      <li><strong>Teaching use:</strong> lecturers are welcome to use the textbook pages, cases, quizzes and tools in class. Tell us your college if you would like updates.</li>
+      <li><strong>Past papers:</strong> if you have a Pokhara University MGT 312 paper that is missing from the <a href={url('/past-papers/')}>past papers</a> page, you can send a clear photo.</li>
+      <li><strong>Hospitality cases:</strong> owners and managers of Nepali hotels, restaurants, homestays and tourism businesses who are willing to share a story for a teaching case.</li>
+    </ul>
+    <h2>Before you write</h2>
+    <p>The portal has no accounts, so we cannot recover quiz scores, flashcard progress or canvases: they live only in your browser (see <a href={url('/privacy/')}>privacy and cookies</a>). For general business courses (BBA, MBA), tools and cases, see the sister site <a href={`${SITE_CONFIG.sisters.bizlab}/`}>BizLab</a>.</p>
+  </article>
+</BaseLayout>

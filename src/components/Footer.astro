@@ -5,7 +5,7 @@ const year = new Date().getFullYear();
 ---
 <footer class="site-footer relative mt-24 bg-gradient-to-b from-[#231A38] to-[#141022] text-cream">
   <HimalayaScene variant="ridge" class="absolute inset-x-0 -top-[59px] h-[60px] w-full" />
-  <div class="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-3 text-sm">
+  <div class="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-2 lg:grid-cols-4 text-sm">
     <div>
       <p class="font-serif text-lg font-semibold">{SITE_CONFIG.title}</p>
       <p class="mt-2 text-cream/80">A free study companion for {SITE_CONFIG.course.university} {SITE_CONFIG.course.programme} {SITE_CONFIG.course.code}, by {SITE_CONFIG.author}.</p>
@@ -17,14 +17,25 @@ const year = new Date().getFullYear();
         <li><a class="hover:underline" href={url('/quizzes/')}>Chapter quizzes</a></li>
         <li><a class="hover:underline" href={url('/past-papers/')}>PU past papers</a></li>
         <li><a class="hover:underline" href={url('/resources/glossary/')}>Glossary</a></li>
+        <li><a class="hover:underline" href={url('/tools/')}>Toolkit</a></li>
+        <li><a class="hover:underline" href={url('/cases/')}>Nepal hospitality cases</a></li>
       </ul>
     </div>
     <div>
       <p class="font-semibold">About</p>
       <ul class="mt-2 space-y-1.5 text-cream/85">
         <li><a class="hover:underline" href={url('/about/')}>About this portal</a></li>
+        <li><a class="hover:underline" href={url('/contact/')}>Contact</a></li>
         <li><a class="hover:underline" href={url('/privacy/')}>Privacy & cookies</a></li>
+        <li><a class="hover:underline" href={url('/terms/')}>Terms of use</a></li>
         <li><a class="hover:underline" href={url('/downloads/')}>Downloads</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-semibold">Also by {SITE_CONFIG.author}</p>
+      <ul class="mt-2 space-y-1.5 text-cream/85">
+        <li><a class="hover:underline" href={`${SITE_CONFIG.sisters.bizlab}/`}>BizLab</a><span class="block text-xs text-cream/65">BBA and MBA business courses, cases and tools</span></li>
+        <li><a class="hover:underline" href={`${SITE_CONFIG.sisters.home}/`}>premgaire.com.np</a><span class="block text-xs text-cream/65">Author, teaching and publications</span></li>
       </ul>
     </div>
   </div>

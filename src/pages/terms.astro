@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG, url } from '../config/site';
+---
+<BaseLayout title="Terms of use" description="Terms of use for the BHM Entrepreneurship study portal: free educational use, copyright, illustrative cases, accuracy and external links.">
+  <article class="book-prose mx-auto mt-8 max-w-3xl">
+    <h1>Terms of use</h1>
+    <p>By using this site you agree to these terms. They are written to be short and plain.</p>
+    <h2>Educational use</h2>
+    <p>The textbook, cases, quizzes, flashcards and tools are free for personal study and for classroom teaching. You may print pages and download the study files for those purposes. Please do not republish substantial parts of the site, or sell them, without written permission.</p>
+    <h2>Copyright</h2>
+    <p>Text, cases, diagrams and tools are © {SITE_CONFIG.author} unless stated otherwise. The syllabus and past question papers are © {SITE_CONFIG.course.university} and are reproduced for study. Third-party images and maps are credited where they appear.</p>
+    <h2>Illustrative cases and examples</h2>
+    <p>The “Exotic Tourism in Nepal” cases, the CaseDeck and the Scenario Drills use fictional businesses, people and figures written for teaching. Locations, authorities and market conditions are real, but they change. Nothing on this site is legal, tax, financial or investment advice. Check current rules with the office concerned before acting on them.</p>
+    <h2>Accuracy</h2>
+    <p>We work to keep the content correct and up to date, but we cannot guarantee it. If you find a mistake, please <a href={url('/contact/')}>tell us</a>. Exam answers on this site are study outlines, not official Pokhara University marking schemes.</p>
+    <h2>External links and advertising</h2>
+    <p>Some pages link to other sites, including the sister site BizLab. We are not responsible for the content of sites we do not run. The site shows Google AdSense advertising; see <a href={url('/privacy/')}>privacy and cookies</a> for how that works.</p>
+    <h2>Changes</h2>
+    <p>These terms may be updated. The version on this page applies from the date you use the site.</p>
+  </article>
+</BaseLayout>

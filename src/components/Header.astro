@@ -1,15 +1,22 @@
 ---
 import { url } from '../config/site';
-const nav = [
+import { CASE_THEMES, themeCases, shortCaseTitle, TOOLKIT, BIZLAB_TOOLS, type NavLink } from '../data/nav';
+
+type Item = { href: string; label: string; match: string; menu?: 'cases' | 'toolkit' };
+const nav: Item[] = [
   { href: '/chapter-1/', label: 'Textbook', match: '/chapter-' },
-  { href: '/cases/', label: 'Nepal Cases', match: '/cases/' },
-  { href: '/venture-map/', label: 'Venture Map', match: '/venture-map/' },
+  { href: '/cases/', label: 'Cases', match: '/cases/', menu: 'cases' },
+  { href: '/tools/', label: 'Toolkit', match: '/tools/', menu: 'toolkit' },
   { href: '/quizzes/', label: 'Quizzes', match: '/quizzes/' },
-  { href: '/tools/', label: 'Tools', match: '/tools/' },
   { href: '/past-papers/', label: 'Past Papers', match: '/past-papers/' },
   { href: '/downloads/', label: 'Downloads', match: '/downloads/' },
 ];
 const path = Astro.url.pathname;
+const isActive = (n: Item) => path.startsWith(url(n.match)) || (n.menu === 'toolkit' && path.startsWith(url('/venture-map/')));
+const here = (href: string) => path === url(href);
+const themes = CASE_THEMES.map((t) => ({ ...t, items: themeCases(t) }));
+const ext = (l: NavLink) => (l.external ? { target: '_blank', rel: 'noopener' } : {});
+const linkHref = (l: NavLink) => (l.external ? l.href : url(l.href));
 ---
 <header class="site-header sticky top-0 z-40 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/75">
   <div class="mx-auto flex h-16 max-w-[1500px] items-center gap-3 px-4 sm:px-6">
@@ -20,26 +27,190 @@ const path = Astro.url.pathname;
         <span class="block text-[0.68rem] uppercase tracking-widest text-muted">MGT 312 · Pokhara University</span>
       </span>
     </a>
+
+    <!-- Desktop -->
     <nav class="ml-auto hidden lg:block" aria-label="Main">
       <ul class="flex items-center gap-1 text-sm font-medium">
-        {nav.map((n) => (
+        {nav.map((n) => n.menu ? (
+          <li class="nav-dd relative">
+            <button type="button" class:list={['flex items-center gap-1 rounded-md px-3 py-2 hover:bg-sand', isActive(n) && 'text-ember-dark bg-sand']}
+              aria-expanded="false" aria-haspopup="true" aria-controls={`${n.menu}-menu`}>
+              {n.label}
+              <svg class="nav-chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+            </button>
+            {n.menu === 'cases' ? (
+              <div id="cases-menu" class="nav-menu absolute left-1/2 top-full w-[38rem] -translate-x-1/2 pt-2">
+                <div class="card p-3 shadow-lg">
+                  <a href={url('/cases/')} class="block rounded-md border-b border-line px-3 pb-2.5 pt-1.5 hover:bg-sand" aria-current={here('/cases/') ? 'page' : undefined}>
+                    <span class="block font-semibold text-dusk">All Cases</span>
+                    <span class="block text-xs text-muted">Seven hospitality ventures across Nepal, grouped by theme</span>
+                  </a>
+                  <div class="mt-2 grid grid-cols-2 gap-x-3 gap-y-2">
+                    {themes.map((t) => (
+                      <div>
+                        <p class="px-3 pb-1 pt-1.5 text-[11px] font-bold uppercase tracking-wider text-ember-dark">{t.title}</p>
+                        <ul>
+                          {t.items.map((c) => (
+                            <li><a href={url(`/cases/${c.slug}/`)} class="block rounded-md px-3 py-1.5 hover:bg-sand" aria-current={here(`/cases/${c.slug}/`) ? 'page' : undefined}>
+                              <span class="block text-sm font-semibold text-ink">{shortCaseTitle(c)}</span>
+                              <span class="block text-xs font-normal text-muted">{c.sites[0].name.split(' (')[0]}</span>
+                            </a></li>
+                          ))}
+                          {t.extra?.map((l) => (
+                            <li><a href={linkHref(l)} {...ext(l)} class="block rounded-md px-3 py-1.5 text-sm font-semibold text-ember-dark hover:bg-sand">{l.title}{l.external ? ' ↗' : ' →'}</a></li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <div id="toolkit-menu" class="nav-menu absolute left-1/2 top-full w-[24rem] -translate-x-1/2 pt-2">
+                <div class="card p-2 shadow-lg">
+                  <a href={url('/tools/')} class="block rounded-md border-b border-line px-3 pb-2.5 pt-1.5 hover:bg-sand" aria-current={here('/tools/') ? 'page' : undefined}>
+                    <span class="block font-semibold text-dusk">All tools</span>
+                    <span class="block text-xs text-muted">Drills, flashcards, calculators and canvases</span>
+                  </a>
+                  <ul class="mt-1">
+                    {TOOLKIT.map((l) => (
+                      <li><a href={url(l.href)} class:list={['flex items-center justify-between gap-3 rounded-md px-3 py-1.5 hover:bg-sand', here(l.href) && 'bg-sand']} aria-current={here(l.href) ? 'page' : undefined}>
+                        <span class="text-sm font-semibold text-ink">{l.title}</span><span class="text-xs font-normal text-muted">{l.meta}</span>
+                      </a></li>
+                    ))}
+                  </ul>
+                  <p class="mt-1 border-t border-line px-3 pb-1 pt-2.5 text-[11px] font-bold uppercase tracking-wider text-ember-dark">Powered by BizLab</p>
+                  <ul>
+                    {BIZLAB_TOOLS.map((l) => (
+                      <li><a href={l.href} target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-md px-3 py-1.5 hover:bg-sand">
+                        <span class="text-sm font-semibold text-ink">{l.title} <span aria-hidden="true">↗</span><span class="sr-only"> (opens BizLab in a new tab)</span></span><span class="text-xs font-normal text-muted">{l.meta}</span>
+                      </a></li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            )}
+          </li>
+        ) : (
           <li>
-            <a href={url(n.href)} class:list={['rounded-md px-3 py-2 hover:bg-sand', path.startsWith(url(n.match)) && 'text-ember-dark bg-sand']}
-               aria-current={path.startsWith(url(n.match)) ? 'page' : undefined}>{n.label}</a>
+            <a href={url(n.href)} class:list={['rounded-md px-3 py-2 hover:bg-sand', isActive(n) && 'text-ember-dark bg-sand']}
+               aria-current={isActive(n) ? 'page' : undefined}>{n.label}</a>
           </li>
         ))}
       </ul>
     </nav>
-    <details class="relative ml-auto lg:hidden">
+
+    <!-- Mobile (360px and up): one menu, with Cases and Toolkit as accordions -->
+    <details class="mobile-nav relative ml-auto lg:hidden">
       <summary class="btn btn-ghost list-none cursor-pointer" aria-label="Open menu">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         Menu
       </summary>
-      <ul class="absolute right-0 mt-2 w-56 card p-2 text-sm">
-        {nav.map((n) => <li><a href={url(n.href)} class="block rounded-md px-3 py-2.5 hover:bg-sand">{n.label}</a></li>)}
-        <li><a href={url('/about/')} class="block rounded-md px-3 py-2.5 hover:bg-sand">About</a></li>
-      </ul>
+      <nav aria-label="Mobile" class="card absolute right-0 mt-2 max-h-[calc(100dvh-5.5rem)] w-[min(22rem,calc(100vw-2rem))] overflow-y-auto p-2 text-sm shadow-lg">
+        <ul>
+          {nav.map((n) => n.menu ? (
+            <li>
+              <details class="m-dd group" open={isActive(n) || undefined}>
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between rounded-md px-3 hover:bg-sand">
+                  <span class:list={[isActive(n) && 'font-semibold text-ember-dark']}>{n.label}</span>
+                  <svg class="transition-transform group-open:rotate-180" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                </summary>
+                {n.menu === 'cases' ? (
+                  <ul class="mb-2 ml-3 border-l-2 border-line pl-2">
+                    <li><a href={url('/cases/')} class="flex min-h-11 items-center rounded-md px-2 font-semibold">All Cases</a></li>
+                    {themes.map((t) => (
+                      <li>
+                        <p class="px-2 pb-0.5 pt-2 text-[11px] font-bold uppercase tracking-wider text-ember-dark">{t.title}</p>
+                        <ul>
+                          {t.items.map((c) => <li><a href={url(`/cases/${c.slug}/`)} class="flex min-h-11 items-center rounded-md px-2" aria-current={here(`/cases/${c.slug}/`) ? 'page' : undefined}>{shortCaseTitle(c)}</a></li>)}
+                          {t.extra?.map((l) => <li><a href={linkHref(l)} {...ext(l)} class="flex min-h-11 items-center rounded-md px-2 font-semibold text-ember-dark">{l.title}{l.external ? ' ↗' : ' →'}</a></li>)}
+                        </ul>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <ul class="mb-2 ml-3 border-l-2 border-line pl-2">
+                    <li><a href={url('/tools/')} class="flex min-h-11 items-center rounded-md px-2 font-semibold">All tools</a></li>
+                    {TOOLKIT.map((l) => <li><a href={url(l.href)} class="flex min-h-11 items-center justify-between gap-2 rounded-md px-2" aria-current={here(l.href) ? 'page' : undefined}><span>{l.title}</span><span class="text-xs text-muted">{l.meta}</span></a></li>)}
+                    <li><p class="px-2 pb-0.5 pt-2 text-[11px] font-bold uppercase tracking-wider text-ember-dark">Powered by BizLab</p></li>
+                    {BIZLAB_TOOLS.map((l) => <li><a href={l.href} target="_blank" rel="noopener" class="flex min-h-11 items-center justify-between gap-2 rounded-md px-2"><span>{l.title} ↗</span><span class="text-xs text-muted">{l.meta}</span></a></li>)}
+                  </ul>
+                )}
+              </details>
+            </li>
+          ) : (
+            <li><a href={url(n.href)} class:list={['flex min-h-11 items-center rounded-md px-3 hover:bg-sand', isActive(n) && 'font-semibold text-ember-dark']} aria-current={isActive(n) ? 'page' : undefined}>{n.label}</a></li>
+          ))}
+          <li class="mt-1 border-t border-line pt-1"><a href={url('/about/')} class="flex min-h-11 items-center rounded-md px-3 hover:bg-sand">About</a></li>
+          <li><a href={url('/contact/')} class="flex min-h-11 items-center rounded-md px-3 hover:bg-sand">Contact</a></li>
+        </ul>
+      </nav>
     </details>
   </div>
   <div class="sunrise-rule" aria-hidden="true"></div>
 </header>
+
+<style>
+  .nav-chev { transition: transform 0.15s; }
+  .nav-menu { display: none; }
+  .nav-dd[data-open] .nav-menu { display: block; }
+  .nav-dd[data-open] .nav-chev { transform: rotate(180deg); }
+  @media (hover: hover) {
+    .nav-dd:hover .nav-menu { display: block; }
+    .nav-dd:hover .nav-chev { transform: rotate(180deg); }
+  }
+  /* A menu closed with Escape stays shut while the pointer is still over it. */
+  .nav-dd[data-closed] .nav-menu { display: none !important; }
+  .mobile-nav summary::-webkit-details-marker, .m-dd summary::-webkit-details-marker { display: none; }
+  @media (prefers-reduced-motion: reduce) { .nav-chev { transition: none; } }
+</style>
+
+<script>
+  const dds = Array.from(document.querySelectorAll<HTMLElement>('.nav-dd'));
+  const setOpen = (dd: HTMLElement, open: boolean) => {
+    dd.toggleAttribute('data-open', open);
+    dd.querySelector('button')?.setAttribute('aria-expanded', String(open));
+  };
+  const links = (dd: HTMLElement) => Array.from(dd.querySelectorAll<HTMLAnchorElement>('.nav-menu a'));
+  dds.forEach((dd) => {
+    const b = dd.querySelector('button')!;
+    b.addEventListener('click', () => {
+      const open = !dd.hasAttribute('data-open');
+      dds.forEach((o) => o !== dd && setOpen(o, false));
+      dd.removeAttribute('data-closed');
+      setOpen(dd, open);
+    });
+    dd.addEventListener('mouseenter', (e) => { if ((e as PointerEvent).pointerType !== 'touch') b.setAttribute('aria-expanded', 'true'); });
+    dd.addEventListener('mouseleave', () => { setOpen(dd, false); dd.removeAttribute('data-closed'); });
+    dd.addEventListener('keydown', (e) => {
+      const items = links(dd);
+      const i = items.indexOf(document.activeElement as HTMLAnchorElement);
+      if (e.key === 'Escape') {
+        setOpen(dd, false);
+        dd.setAttribute('data-closed', '');
+        b.focus();
+      } else if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (!dd.hasAttribute('data-open')) setOpen(dd, true);
+        items[Math.min(items.length - 1, i + 1)]?.focus();
+      } else if (e.key === 'ArrowUp' && i >= 0) {
+        e.preventDefault();
+        if (i === 0) b.focus(); else items[i - 1].focus();
+      }
+    });
+    dd.addEventListener('focusout', (e) => { if (!dd.contains(e.relatedTarget as Node)) setOpen(dd, false); });
+  });
+
+  // Mobile menu: Escape or a click outside closes it.
+  const mobile = document.querySelector<HTMLDetailsElement>('details.mobile-nav');
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !mobile?.open) return;
+    mobile.open = false;
+    mobile.querySelector('summary')?.focus();
+  });
+  document.addEventListener('click', (e) => {
+    const t = e.target as Node;
+    dds.forEach((dd) => { if (dd.hasAttribute('data-open') && !dd.contains(t)) setOpen(dd, false); });
+    if (mobile?.open && !mobile.contains(t)) mobile.open = false;
+  });
+</script>

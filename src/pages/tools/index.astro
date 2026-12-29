@@ -1,18 +1,56 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { url } from '../../config/site';
-const tools = [
-  ['/venture-map/', 'Venture Lab Map', 'Interactive map of Nepal with seven case dossiers.'],
-  ['/quizzes/', 'Chapter Quizzes', 'Random MCQ sets with study and exam modes.'],
-  ['/tools/feasibility-calculator/', 'Feasibility & Unit Economics Simulator', 'Revenue, RevPAR, GOP, break-even and payback with a 3-year cash flow.'],
-  ['/tools/business-canvas/', 'Business Model Canvas Builder', 'Nine-block hospitality canvas that autosaves and prints.'],
-  ['/tools/pitch-simulator/', 'Pitch the Investor: Decision Simulator', 'Branching scenarios with cash and reputation consequences.'],
-  ['/tools/flashcards/', 'PU Exam Flashcards', 'Glossary, theories, formulas and registration steps.'],
+import { BIZLAB_TOOLS } from '../../data/nav';
+
+const groups: { h: string; tools: [string, string, string][] }[] = [
+  {
+    h: 'Practise decisions',
+    tools: [
+      ['/tools/casedeck/', 'Hospitality CaseDeck', 'Two-minute drills: overbooking, food-cost spikes, hygiene inspections and angry-guest recovery.'],
+      ['/tools/scenario-drills/', 'Scenario Drills', 'Branching choices for a cloud kitchen, homestay, café and hotel, scored on guests, profit and team.'],
+      ['/tools/pitch-simulator/', 'Pitch the Investor: Decision Simulator', 'Landslides, bank loans, staff retention and investor pitches with cash and reputation consequences.'],
+    ],
+  },
+  {
+    h: 'Revise',
+    tools: [
+      ['/tools/flashcards/', 'Hospitality Flashcards', 'Front Office KPIs, F&B ratios, hospitality entrepreneurship, chapter key terms and theories.'],
+      ['/quizzes/', 'Chapter Quizzes', 'Random MCQ sets with study and exam modes.'],
+    ],
+  },
+  {
+    h: 'Plan a venture',
+    tools: [
+      ['/tools/feasibility-calculator/', 'Feasibility & Unit Economics Simulator', 'Revenue, RevPAR, GOP, break-even and payback with a 3-year cash flow.'],
+      ['/tools/business-canvas/', 'Business Model Canvas Builder', 'Nine-block hospitality canvas that autosaves and prints.'],
+      ['/venture-map/', 'Venture Lab Map', 'Interactive map of Nepal with seven case dossiers.'],
+    ],
+  },
 ];
 ---
-<BaseLayout title="Interactive Tools" description="Interactive entrepreneurship tools for BHM students: Nepal venture map, quizzes, feasibility calculator, business model canvas, pitch simulator and flashcards.">
-  <h1 class="mt-8 font-serif text-4xl font-semibold text-dusk">Interactive tools</h1>
-  <div class="mt-6 grid gap-4 sm:grid-cols-2">
-    {tools.map(([h, t, d]) => <a href={url(h)} class="card group p-5 hover:border-ember"><span class="font-serif text-xl font-semibold group-hover:text-ember-dark">{t}</span><span class="mt-1 block text-sm text-muted">{d}</span></a>)}
-  </div>
+<BaseLayout title="Hospitality Toolkit: Drills, Flashcards and Venture Tools" description="Interactive tools for BHM students: hospitality case drills, branching scenario drills, flashcards, quizzes, feasibility calculator, business model canvas and the Nepal venture map.">
+  <h1 class="mt-8 font-serif text-4xl font-semibold text-dusk">Hospitality toolkit</h1>
+  <p class="mt-2 max-w-2xl text-muted">Free tools built for hotel, restaurant and tourism entrepreneurship in Nepal. Everything runs in your browser and saves progress on your device only.</p>
+  {groups.map((g) => (
+    <section class="mt-10" aria-label={g.h}>
+      <h2 class="font-serif text-2xl font-semibold text-dusk">{g.h}</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {g.tools.map(([h, t, d]) => <a href={url(h)} class="card group p-5 hover:border-ember"><span class="font-serif text-xl font-semibold group-hover:text-ember-dark">{t}</span><span class="mt-1 block text-sm text-muted">{d}</span></a>)}
+      </div>
+    </section>
+  ))}
+  <section class="mt-12 rounded-xl border border-line bg-sand/60 p-6" aria-labelledby="bizlab-tools">
+    <p class="eyebrow">Powered by BizLab</p>
+    <h2 id="bizlab-tools" class="mt-1 font-serif text-2xl font-semibold text-dusk">General business tools on our sister site</h2>
+    <p class="mt-1 max-w-2xl text-sm text-muted">BizLab, by the same author, hosts tools for every kind of small business. They open in a new tab.</p>
+    <div class="mt-4 grid gap-3 sm:grid-cols-3">
+      {BIZLAB_TOOLS.map((l) => (
+        <a href={l.href} target="_blank" rel="noopener" class="card group p-4 hover:border-ember">
+          <span class="font-semibold group-hover:text-ember-dark">{l.title} <span aria-hidden="true">↗</span></span>
+          <span class="mt-1 block text-sm text-muted">{l.meta}</span>
+        </a>
+      ))}
+    </div>
+  </section>
 </BaseLayout>

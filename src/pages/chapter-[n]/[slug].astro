@@ -7,6 +7,7 @@ import { getChapter } from '../../lib/book';
 import { casesForSubunit } from '../../data/cases';
 import { questionsForSubunit } from '../../lib/past-questions';
 import { SITE_CONFIG, url } from '../../config/site';
+import { pageSeo } from '../../data/seo';
 
 export async function getStaticPaths() {
   const entries = await getCollection('book', (e) => e.data.order > 0 && e.data.order < 999);
@@ -25,22 +26,25 @@ const allHeadings = [...headings, ...extra.flatMap((x) => x.headings)];
 const cases = casesForSubunit(entry.data.code);
 const questions = questionsForSubunit(entry.data.code);
 const title = `${entry.data.code} ${entry.data.title}`;
+const seo = pageSeo(entry.data.chapter, entry.data.page);
+const description = seo.description ?? entry.data.description;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'LearningResource',
-  name: title,
-  description: entry.data.description,
+  name: seo.title ?? title,
+  description,
   learningResourceType: 'Textbook section',
   educationalLevel: 'Undergraduate',
   inLanguage: 'en',
-  author: { '@type': 'Person', name: SITE_CONFIG.author },
+  author: { '@type': 'Person', name: SITE_CONFIG.author, jobTitle: SITE_CONFIG.authorCredential, url: new URL(url('/about/'), SITE_CONFIG.siteUrl).href },
   isPartOf: { '@type': 'Book', name: SITE_CONFIG.title },
   about: `${SITE_CONFIG.course.code} ${chapter.title}`,
 };
 ---
 <BookLayout
-  title={title}
-  description={entry.data.description}
+  title={seo.title ?? title}
+  exactTitle={Boolean(seo.title)}
+  description={description}
   chapter={chapter.number}
   progressKey={entry.data.code}
   headings={allHeadings}
@@ -54,6 +58,12 @@ const jsonLd = {
     </h1>
   </header>
   <div class="book-prose">
+    {seo.lead && (
+      <div class="lead-answer not-prose mb-8 rounded-xl border-l-4 border-ember bg-ember-soft/60 px-5 py-4">
+        <p class="font-serif text-[1.08rem] leading-relaxed text-ink">{seo.lead}</p>
+        {seo.leadList && <ol class="mt-3 list-decimal space-y-1 pl-5 text-[0.98rem]">{seo.leadList.map((li) => <li>{li}</li>)}</ol>}
+      </div>
+    )}
     <Content />
     {extra.map(({ a, Content: Extra }) => (
       <section class="addition" data-reason={a.data.reason}>
@@ -62,5 +72,17 @@ const jsonLd = {
     ))}
   </div>
   <CaseLinks items={cases} />
+  {seo.bizlab && (
+    <aside class="my-10 rounded-xl border border-line bg-paper p-5" aria-labelledby="bizlab-related">
+      <p class="eyebrow">Same topic, general business examples</p>
+      <h2 id="bizlab-related" class="mt-1 font-sans text-lg font-semibold text-dusk">Continue on BizLab</h2>
+      <p class="mt-1 text-sm text-muted">BizLab is the sister site for BBA and MBA business courses by the same author. These pages cover this topic outside hospitality.</p>
+      <ul class="mt-3 space-y-2">
+        {seo.bizlab.map((l) => (
+          <li><a href={l.href} target="_blank" rel="noopener" class="font-semibold text-ember-dark underline decoration-ember/40 underline-offset-2 hover:decoration-ember">{l.label} ↗</a>{l.note && <span class="block text-sm text-muted">{l.note}</span>}</li>
+        ))}
+      </ul>
+    </aside>
+  )}
   <ExamQuestions questions={questions} />
 </BookLayout>
