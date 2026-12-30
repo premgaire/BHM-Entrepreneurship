@@ -39,7 +39,22 @@ export const SITE_CONFIG = {
     enabled: env.ADSENSE_ENABLED !== 'false',
     publisherId: 'ca-pub-2456507055874040',
   },
+  analytics: {
+    /**
+     * Google Analytics 4. TODO: create a new web stream for bhm.premgaire.com.np in
+     * GA4 property 565811237 (GA4 → Admin → Data streams → Add stream → Web), then
+     * paste its Measurement ID (G-…) here or set GA4_MEASUREMENT_ID at build time.
+     * While this is empty (or not a valid G- ID), no analytics tag is loaded and the
+     * privacy page does not mention Google Analytics.
+     */
+    ga4PropertyId: '565811237',
+    ga4MeasurementId: env.GA4_MEASUREMENT_ID ?? '',
+  },
 } as const;
+
+/** The GA4 Measurement ID to load, or '' when analytics is off (empty, invalid, or not a production build). */
+export const ga4Id = (prod: boolean): string =>
+  prod && /^G-[A-Z0-9]+$/.test(SITE_CONFIG.analytics.ga4MeasurementId) ? SITE_CONFIG.analytics.ga4MeasurementId : '';
 
 /** Prefix a site-relative path with the configured base. */
 export function url(path = '/'): string {

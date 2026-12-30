@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE_CONFIG, url } from '../config/site';
+import { SITE_CONFIG, url, ga4Id } from '../config/site';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import HimalayaScene from '../components/HimalayaScene.astro';
@@ -19,6 +19,7 @@ const { title, description = SITE_CONFIG.description, type = 'website', jsonLd, 
 const fullTitle = exactTitle || title === SITE_CONFIG.shortTitle ? title : `${title} | ${SITE_CONFIG.shortTitle}`;
 const canonical = new URL(Astro.url.pathname, SITE_CONFIG.siteUrl).href;
 const ogImage = new URL(url('/icons/og-image.png'), SITE_CONFIG.siteUrl).href;
+const ga4 = ga4Id(import.meta.env.PROD);
 ---
 <!doctype html>
 <html lang="en">
@@ -51,6 +52,15 @@ const ogImage = new URL(url('/icons/og-image.png'), SITE_CONFIG.siteUrl).href;
         src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE_CONFIG.adsense.publisherId}`}
         crossorigin="anonymous"
       ></script>
+    )}
+    {ga4 && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga4}`} />}
+    {ga4 && (
+      <script is:inline define:vars={{ ga4 }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', ga4, { anonymize_ip: true });
+      </script>
     )}
     <script is:inline define:vars={{ sw: url('/sw.js'), scope: SITE_CONFIG.base }}>
       if ('serviceWorker' in navigator && location.hostname !== 'localhost') {

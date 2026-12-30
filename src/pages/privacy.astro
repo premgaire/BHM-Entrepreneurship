@@ -1,13 +1,22 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_CONFIG } from '../config/site';
+import { SITE_CONFIG, ga4Id } from '../config/site';
+// The analytics section appears only when the GA4 tag is actually loaded.
+const analyticsOn = Boolean(ga4Id(import.meta.env.PROD));
 ---
-<BaseLayout title="Privacy and cookies" description="How the BHM Entrepreneurship portal handles data, cookies and advertising.">
+<BaseLayout title="Privacy and cookies" description="How the BHM Entrepreneurship portal handles data, cookies, analytics and advertising.">
   <article class="book-prose mx-auto mt-8 max-w-3xl">
     <h1>Privacy and cookies</h1>
     <p>This site has no accounts and no sign-up. Your reading progress, quiz scores, flashcard progress and Business Model Canvas are stored only in your own browser (localStorage). They are never sent to us. Clearing your browser data removes them.</p>
     <h2>Offline use</h2>
     <p>A service worker saves pages you visit so the textbook works without internet. It stores files on your device only.</p>
+    {analyticsOn && (
+      <>
+        <h2>Analytics</h2>
+        <p>This site uses Google Analytics 4 to count visits and see which pages and tools are used, so we can improve them. Google Analytics sets cookies and records information such as the pages you view, how long you stay, the type of device and browser you use, and your approximate location (city or region). IP addresses are not stored. The reports we see are aggregated and do not identify you. Your quiz scores, progress and canvases are not sent to Google Analytics.</p>
+        <p>You can block Google Analytics with your browser's cookie settings or with the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>. Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites that use its services</a>.</p>
+      </>
+    )}
     <h2>Advertising</h2>
     <p>This site uses Google AdSense (publisher {SITE_CONFIG.adsense.publisherId}) to show ads that help keep it free. Google and its partners use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising at <a href="https://www.google.com/settings/ads">Google Ads Settings</a>, and learn more at <a href="https://policies.google.com/technologies/ads">How Google uses information from sites that use its services</a>.</p>
     <h2>Hosting</h2>
